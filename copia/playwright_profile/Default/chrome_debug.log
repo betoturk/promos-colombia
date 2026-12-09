@@ -1,0 +1,25 @@
+[1006/085303.323:INFO:CONSOLE:0] "Error with Feature-Policy header: Unrecognized feature: '*'.", source:  (0)
+[1006/085303.706:INFO:CONSOLE:23] "desenmascarar", source:  (23)
+[1006/085303.706:INFO:CONSOLE:32] "enmascarar", source:  (32)
+[1006/085303.709:INFO:CONSOLE:23] "desenmascarar", source:  (23)
+[1006/085303.751:INFO:CONSOLE:1] "Hello from GTM", source:  (1)
+[1006/085303.931:INFO:CONSOLE:204] "[Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications.", source: https://connect.facebook.net/en_US/fbevents.js (204)
+[1006/085304.337:ERROR:net\cert\internal\cert_issuer_source_aia.cc:35] Error parsing cert retrieved from AIA (as DER):
+ERROR: Failed parsing Certificate SEQUENCE
+ERROR: Failed parsing Certificate
+
+[1006/085304.494:INFO:CONSOLE:1] "Mindbehind Log Script Loaded v1.1.0", source: https://cdn.mindbehind.com/sdk/mindbehind-log.js (1)
+[1006/085320.099:INFO:CONSOLE:0] "Error with Feature-Policy header: Unrecognized feature: '*'.", source:  (0)
+[1006/085320.377:INFO:CONSOLE:23] "desenmascarar", source:  (23)
+[1006/085320.377:INFO:CONSOLE:32] "enmascarar", source:  (32)
+[1006/085320.380:INFO:CONSOLE:23] "desenmascarar", source:  (23)
+[1006/085320.419:INFO:CONSOLE:1] "Hello from GTM", source:  (1)
+[1006/085320.946:INFO:CONSOLE:1] "Mindbehind Log Script Loaded v1.1.0", source: https://cdn.mindbehind.com/sdk/mindbehind-log.js (1)
+[1006/085321.008:INFO:CONSOLE:204] "[Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications.", source: https://connect.facebook.net/en_US/fbevents.js (204)
+[1006/085335.065:INFO:CONSOLE:0] "Error with Feature-Policy header: Unrecognized feature: '*'.", source:  (0)
+[1006/085335.399:INFO:CONSOLE:23] "desenmascarar", source:  (23)
+[1006/085335.399:INFO:CONSOLE:32] "enmascarar", source:  (32)
+[1006/085335.402:INFO:CONSOLE:23] "desenmascarar", source:  (23)
+[1006/085335.456:INFO:CONSOLE:1] "Hello from GTM", source:  (1)
+[1006/085336.081:INFO:CONSOLE:204] "[Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications.", source: https://connect.facebook.net/en_US/fbevents.js (204)
+[1006/085336.086:INFO:CONSOLE:1] "Mindbehind Log Script Loaded v1.1.0", source: https://cdn.mindbehind.com/sdk/mindbehind-log.js (1)

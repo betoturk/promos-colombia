@@ -1,0 +1,6 @@
+2026/10/06-10:51:23.801 22f0 Reusing MANIFEST C:\Users\hepf\Downloads\Proyectos\Scrap\playwright_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/06-10:51:23.809 22f0 Recovering log #111
+2026/10/06-10:51:23.811 22f0 Reusing old log C:\Users\hepf\Downloads\Proyectos\Scrap\playwright_profile\Default\Local Storage\leveldb/000111.log 
+2026/10/06-10:51:31.746 92cc Level-0 table #114: started
+2026/10/06-10:51:31.753 92cc Level-0 table #114: 38714 bytes OK
+2026/10/06-10:51:31.755 92cc Delete type=0 #111
