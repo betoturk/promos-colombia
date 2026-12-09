@@ -1,0 +1,9 @@
+# Git ignore
+__pycache__/
+copia/
+playwright_profile/
+.env
+.DS_Store
+*.pyc
+promos_web.db
+*Publicados.json
