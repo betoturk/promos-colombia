@@ -1,5 +1,435 @@
 [
     {
+        "comercio": "Gef",
+        "titulo": "Camisa regular manga larga habana niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oarob-kd-habano-8671-750879_008671-3.jpg?v=1771533652",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro beanie tejido azul niños",
+        "precio_oferta": "$24.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular agodón habana niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larox-kd-habano-8671-749694_008671-1_790a1035-38cf-4a46-a582-42be1e977754.jpg?v=1759259053",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Tenis high-top beige niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/748877-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748877-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/yordi-botas-multicolor-11082-748877_011082-1.jpg?v=1752585327",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jogger regular azul niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luvan-kd-azul-5758-746579_005758-4_390a7f07-f931-4bbe-85d7-84188f1e2a2c.jpg?v=1753296654",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular acolchada negra niño",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loxek-kd-negro-799-747010_000799-4.jpg?v=1772457012",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize negra estampada niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-negro-799-748816_000799-1.jpg?v=1748976922",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular verde estampado niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745677-044147?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745677-044147?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lizir-kd-verde-44147-745677_044147-3.jpg?v=1759779269",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta negra niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/752950-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752950-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lesoletti-kd-negro-799-752950_000799-3.jpg?v=1785853294",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie negro niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lihew-kd-negro-799-748811_000799-4.jpg?v=1767809338",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón tipo cargo negro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/750895-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750895-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemuy-kd-negro-799-750895_000799-4.jpg?v=1767809009",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón azul niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-azul-5758-744479_005758-7.jpg?v=1759259254",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro bordada multicolor niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/pol-gorra-multicolor-39784-750609_039784-1.jpg?v=1771429225",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón crema estampada niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/744474-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744474-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ladis-kd-crema-814-744474_000814-1_24453a19-52e1-44e2-9700-afbc1d2e1779.jpg?v=1737390600",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón rayas niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/labad-kd-cafe-rayas-40207-748814_040207-3.jpg?v=1753152691",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Medias niño tobillera corta pack x3 surtido",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kuguh-kd-x3-surtido-9900-749208_009900-1.jpg?v=1751570053",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta roja niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/audeg-kd-rojo-31767-751683_031767-1_f0632995-4503-4795-9dd0-0a6b4ee1ac5c.jpg?v=1775749525",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón naranja estampada niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/730697-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730697-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laplo-kd-naranja-287-730697_000287-1.jpg?v=1748976572",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular algodón azul niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-azul-5844-725232_005844-7.jpg?v=1759764699",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean cargo gris niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lufuw-kd-denim-gris-40239-748819_040239-4.jpg?v=1774466853",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón verde niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-verde-17239-747011_017239-3.jpg?v=1753363199",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta de baño estampada niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bugoy-kd-azul-estampado-39671-749432_039671-8.jpg?v=1759518772",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize blanca estampada niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-blanco-900-748816_000900-3.jpg?v=1750371558",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Conjunto camiseta + bermuda surtido niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ealag-kd-azul-5758-750871_005758-4.jpg?v=1772459686",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón habano niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-habano-8066-744479_008066-5_8923b6cf-9165-48d7-accf-954d6743d6c2.jpg?v=1759766677",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auker-kd-gris-19053-751963_019053-1.jpg?v=1776446229",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean recto negro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/legus-kd-denim-negro-40246-744478_040246-3_728d3fde-969d-466e-a665-48e27937fee2.jpg?v=1759502757",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo relax algodón negra niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/729707-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729707-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/llani-kd-negro-799-729707_000799-1_66c5fe1c-4f65-47ed-8004-086b99f36380.jpg?v=1761589996",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean baggy índigo oscuro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/siwir-kd-indigo-oscuro-46302-749024_046302-5.jpg?v=1759519162",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie habano niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-habano-8671-726412_008671-1.jpg?v=1723597145",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-gris-47866-726412_047866-1_00c1d697-97d8-41ff-bb96-cae43bbff685.jpg?v=1737390755",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón crema niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-crema-814-747011_000814-1_325bba9e-33c4-4ef1-a6ca-68a3be1d5734.jpg?v=1737391193",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón habana estampada niño",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.gef.co/products/730700-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730700-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-habano-8671-730700_008671-4.jpg?v=1750371797",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta + bermuda de pijama algodón azul niña niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/745678-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745678-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lowot-kd-azul-5758-745678_005758-1_b8b42c3e-2a18-41c8-a48d-8e97624c1652.jpg?v=1759260133",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular denim índigo oscuro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/sazay-kd-indigo-oscuro-46302-749019_046302-3.jpg?v=1756482758",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo control humedad azul estampado niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bobax-kd-azul-bloques-40310-749431_040310-1.jpg?v=1755261466",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta café niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muzum-kd-cafe-16608-742202_016608-1_9f5972d3-91a5-4380-8ac1-cc9b37c7beda.jpg?v=1721275626",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular algodón gris niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-gris-jaspe-7025-725232_007025-5_119c77ee-a6d8-4ca7-883d-dec9f6faeb74.jpg?v=1759259036",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular algodón azul niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luhun-kd-azul-37636-749562_037636-3.jpg?v=1753364604",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie rojo niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luxev-kd-rojo-3315-748815_003315-3.jpg?v=1753364663",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bóxer niño algodón x5unds surtido",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/715336-009807?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/715336-009807?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/uloc-kd-x5-surtido-9807-715336_009807-1.jpg?v=1736439300",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra estampado niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-negro-799-730700_000799-4.jpg?v=1750371670",
+        "fecha": "2026-12-09 13:37:20"
+    },
+    {
         "comercio": "Vélez",
         "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
         "precio_oferta": "$907.960 COP",
@@ -568,435 +998,5 @@
         "url_final": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-verde-20140164/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/906486/image-26c46db4c4ed439883c32a5690faea5e.jpg?v=639114592355700000",
         "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa Moldeable tipo nube Morada",
-        "precio_oferta": "$14.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-morada-20139900/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-morada-20139900/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/905023/image-dd777108f67646adbf0b36f30dcd4b3d.jpg?v=639114493300700000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa Moldeable tipo nube Amarilla",
-        "precio_oferta": "$14.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-amarilla-20139861/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-amarilla-20139861/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904800/image-f0d31d9b7f1742409b433b1eb95b284b.jpg?v=639114491567200000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa elástica Super Stretch Rosada",
-        "precio_oferta": "$4.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-rosada-20139856/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-rosada-20139856/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904772/image-a6a9fc058cba44338f3f123f462bbd8c.jpg?v=639114491547300000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa Moldeable tipo nube Azul",
-        "precio_oferta": "$14.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-azul-20139853/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-azul-20139853/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904754/image-310d546de7b64606a9593edb4752aecf.jpg?v=639114491523430000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa elástica Super Stretch Azul",
-        "precio_oferta": "$4.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-azul-20139852/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-azul-20139852/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904743/image-df55ded3682a44c6bb7bbc8f84e741a9.jpg?v=639114491519630000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa Moldeable tipo nube Rosa",
-        "precio_oferta": "$14.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-rosa-20139849/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-moldeable-tipo-nube-rosa-20139849/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904736/image-a825199d61074a9abb3382a7281cf50c.jpg?v=639114491504230000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa elástica Super Stretch Azul Moldeable",
-        "precio_oferta": "$4.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-azul-moldeable-20139783/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-azul-moldeable-20139783/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904434/image-689844e38a0341a9acc45159a6ea9a66.jpg?v=639114483170000000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Play-Doh Masa elástica Super Stretch Amarilla",
-        "precio_oferta": "$4.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-amarilla-20139780/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/play-doh-masa-elastica-super-stretch-amarilla-20139780/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904417/image-f145f60087cb4cb890b70fa765dbbf05.jpg?v=639114483153930000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Masa Moldeable 6 Latas Play-Doh",
-        "precio_oferta": "$49.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/set-de-masa-moldeable-6-latas-play-doh-20139777/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-masa-moldeable-6-latas-play-doh-20139777/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904403/image-cbe05d73f5ff404a9041d0cb94048338.jpg?v=639114482798800000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Maleta Multifuncional Con Compartimento Multiusos",
-        "precio_oferta": "$144.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/maleta-multifuncional-con-compartimento-multiusos-20128101/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/maleta-multifuncional-con-compartimento-multiusos-20128101/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792584/image-9090ea899f654c0da07b76716b5e26f3.jpg?v=638827443651900000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cartuchera Infantil Con Diseños Organizacion Creativa",
-        "precio_oferta": "$89.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cartuchera-infantil-con-diseños-organizacion-creativa-20102726/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cartuchera-infantil-con-diseños-organizacion-creativa-20102726/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647094/image-85b135be1ffd4f83bb5f12d79e7fff38.jpg?v=638566619049500000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cartuchera Accesorio Infantil unico Portabilidad Y Estilo",
-        "precio_oferta": "$89.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cartuchera-accesorio-infantil-unico-portabilidad-y-estilo-20102653/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cartuchera-accesorio-infantil-unico-portabilidad-y-estilo-20102653/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/646818/image-b8cf408a79b04402aa1c93610da87e42.jpg?v=638566617753830000",
-        "fecha": "2026-12-09 13:31:16"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Bicicleta RoadMaster Rain Rin 26 L Aluminio 7 Vel",
-        "precio_oferta": "$519.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/bicicleta-roadmaster-rain-rin-26-l-aluminio-7-vel-20105416/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/bicicleta-roadmaster-rain-rin-26-l-aluminio-7-vel-20105416/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/671265/image-a955b3ad310746159503749444160f89.jpg?v=638617654635570000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Bicicleta Roadmaster Fire Shimano L R700 18Vel Negro",
-        "precio_oferta": "$1.799.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/bicicleta-roadmaster-fire-shimano-l-r700-18vel-negro-20105299/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/bicicleta-roadmaster-fire-shimano-l-r700-18vel-negro-20105299/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/670828/image-51af14162fed4da1b14e1bdd02135132.jpg?v=638617649322700000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Bicicleta Roadmaster Fire Shimano L R700 18Vel Negro",
-        "precio_oferta": "$1.799.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/bicicleta-roadmaster-fire-shimano-l-r700-18vel-negro-20105267/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/bicicleta-roadmaster-fire-shimano-l-r700-18vel-negro-20105267/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/670720/image-832eed5e6c374e028ade53294ebe6933.jpg?v=638617647456400000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Bicicleta GW Lynx Aluminio Rin 27.5 L 8 Vel Freno Disco",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/bicicleta-gw-lynx-aluminio-rin-27-5-l-8-vel-freno-disco-20105385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/bicicleta-gw-lynx-aluminio-rin-27-5-l-8-vel-freno-disco-20105385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/671139/image-7933c18ffdfc45c6a76e304f80780e54.jpg?v=638617653264230000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Pañalera Multifuncional Cuna Portatil Para Bebe",
-        "precio_oferta": "$161.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/pañalera-multifuncional-cuna-portatil-para-bebe-20142342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pañalera-multifuncional-cuna-portatil-para-bebe-20142342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/928391/image-ca4b6ca124694ba4b0cb9303c370bb54.jpg?v=639160145744670000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Organizadores De Maleta Para Viaje Ahorra Espacio",
-        "precio_oferta": "$57.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/organizadores-de-maleta-para-viaje-ahorra-espacio-20142252/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/organizadores-de-maleta-para-viaje-ahorra-espacio-20142252/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/926405/image-cb530af57f8848389c82355edeae278b.jpg?v=639150542086570000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Velocimetro Biker Digital Con Luz Nocturna Y Odometro",
-        "precio_oferta": "$106.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/velocimetro-biker-digital-con-luz-nocturna-y-odometro-20142251/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/velocimetro-biker-digital-con-luz-nocturna-y-odometro-20142251/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/926399/image-d6f0dac1cc804484b608d3072ad20de0.jpg?v=639150542081400000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Termo Con Tapa Y Pitillo Reutilizable Para Bebidas Frias",
-        "precio_oferta": "$73.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/termo-con-tapa-y-pitillo-reutilizable-para-bebidas-frias-20142225/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/termo-con-tapa-y-pitillo-reutilizable-para-bebidas-frias-20142225/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/926256/image-f6cd6b0b4f3f4400812f432831d3c9e8.jpg?v=639150540734600000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Ejercitador Multifuncion Tonifica Piernas Gluteos Y Brazos",
-        "precio_oferta": "$61.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/ejercitador-multifuncion-tonifica-piernas-gluteos-y-brazos-20133721/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/ejercitador-multifuncion-tonifica-piernas-gluteos-y-brazos-20133721/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850462/image-e8761236284a4cdb830d4728f83ab63e.jpg?v=638942378899770000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Tensor Ajustable Antideslizante Rehabilita Tu Mano",
-        "precio_oferta": "$50.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/tensor-ajustable-antideslizante-rehabilita-tu-mano-20133720/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/tensor-ajustable-antideslizante-rehabilita-tu-mano-20133720/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850458/image-fb3ec32506c7453fa3aa3db8d7c984ca.jpg?v=638942378896000000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lonchera Con Compartimentos Giratorios Manten Todo Fresco",
-        "precio_oferta": "$48.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lonchera-con-compartimentos-giratorios-manten-todo-fresco-20133707/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lonchera-con-compartimentos-giratorios-manten-todo-fresco-20133707/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850412/image-f8679718568a4147bf2d31ca02f4b07c.jpg?v=638942375082100000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Tabla De Pilates Multifuncional Para Un Cuerpo Tonificado",
-        "precio_oferta": "$282.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/tabla-de-pilates-multifuncional-para-un-cuerpo-tonificado-20133702/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/tabla-de-pilates-multifuncional-para-un-cuerpo-tonificado-20133702/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850388/image-1d5fe0685a3c4dffb7eeebd56da2dc96.jpg?v=638942375053570000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Rueda Abdominal Ejercicio En Casa Para Fortalece Abdomen",
-        "precio_oferta": "$111.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/rueda-abdominal-ejercicio-en-casa-para-fortalece-abdomen-20133697/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/rueda-abdominal-ejercicio-en-casa-para-fortalece-abdomen-20133697/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850369/image-7a98936549424285b25551fc803a91d6.jpg?v=638942375022500000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Careta De Buceo Con Snorkel Ajustable Para Nadar",
-        "precio_oferta": "$117.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/careta-de-buceo-con-snorkel-ajustable-para-nadar-20133682/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/careta-de-buceo-con-snorkel-ajustable-para-nadar-20133682/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850305/image-685c2dbbe00f47e099405e08c7ce2981.jpg?v=638942354413370000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Figuras Pokemon Juguete Batalla Mini 5Cm Eeve & Rotom",
-        "precio_oferta": "$11.980 COP",
-        "descuento_percent": 80,
-        "url_product": "https://www.jumbocolombia.com/figuras-pokemon-juguete-batalla-mini-5cm-eeve---rotom-20104262/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/figuras-pokemon-juguete-batalla-mini-5cm-eeve---rotom-20104262/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/664394/image-8bdbbadc86804e1fa380b3a020ced619.jpg?v=638611497696670000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Radio Controlado 4 Funciones Iron Man y Capitán America",
-        "precio_oferta": "$19.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-iron-man-y-capitan-america-393569/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-iron-man-y-capitan-america-393569/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887481/7453008120561-1.jpg?v=639040160765670000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Radio Controlado 4 Funciones Spiderman",
-        "precio_oferta": "$19.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393571/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393571/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887478/7453008120554-1.jpg?v=639040160620570000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Figura De Accion Doom Trooper Articulado Coleccionable Con Accesorios - Fist",
-        "precio_oferta": "$42.475 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/figura-de-accion-doom-trooper-articulado-coleccionable-con-accesorios---fist-20107450/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/figura-de-accion-doom-trooper-articulado-coleccionable-con-accesorios---fist-20107450/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/694581/image-93dec5b049f547fcb50c3c8a220c08a8.jpg?v=638666799135370000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Figura De Accion Doom Sinner Articulado Coleccionable Con Accesorios - Fist",
-        "precio_oferta": "$42.475 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/figura-de-accion-doom-sinner-articulado-coleccionable-con-accesorios---fist-20107448/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/figura-de-accion-doom-sinner-articulado-coleccionable-con-accesorios---fist-20107448/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/694555/image-e24420c34f64491b9b95a95cbfce6270.jpg?v=638666799124900000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Skate Radio Controlado con Muñeco 3D Spiderman",
-        "precio_oferta": "$69.900 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-spiderman-393577/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-spiderman-393577/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887499/7453008122169-1.jpg?v=639040162110230000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Skate Radio Controlado con Muñeco 3D Stitch",
-        "precio_oferta": "$69.900 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-stitch-393572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-stitch-393572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887497/7453008122152-1.jpg?v=639040161846030000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Spiderman",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-spiderman-393574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-spiderman-393574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/915090/7453008120592-1.jpg?v=639120327095370000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Radio Controlado 4 Funciones Spiderman",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393562/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393562/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887484/7453008120578-1.jpg?v=639040160936530000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Marvel Control & Luz - Spiderman",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-marvel-control--luz---spiderman-393567/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-marvel-control--luz---spiderman-393567/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/915094/7453008120639-1.jpg?v=639120327372830000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Capitán América",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393573/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393573/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887495/7453008120646-1.jpg?v=639040161685900000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Iron Man",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-iron-man-393570/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-iron-man-393570/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887493/7453008120615-1.jpg?v=639040161463530000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Capitán América",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393575/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393575/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887490/7453008120608-1.jpg?v=639040161262900000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Pizza",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pizza-390004/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pizza-390004/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889281/7453008123111-1.jpg?v=639051265044170000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Tabla Surf",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-tabla-surf-390007/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-tabla-surf-390007/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889280/7453008123104-1.jpg?v=639051264934100000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Pop Corn",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pop-corn-390006/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pop-corn-390006/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889285/7453008124415-1.jpg?v=639051265501370000",
-        "fecha": "2026-12-09 13:31:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Helado",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-helado-390005/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-helado-390005/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889279/7453008123098-1.jpg?v=639051264827800000",
-        "fecha": "2026-12-09 13:31:15"
     }
 ]
