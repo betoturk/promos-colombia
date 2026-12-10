@@ -1,5 +1,435 @@
 [
     {
+        "comercio": "Gef",
+        "titulo": "Camisa regular manga larga habana niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oarob-kd-habano-8671-750879_008671-3.jpg?v=1771533652",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro beanie tejido azul niños",
+        "precio_oferta": "$24.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular agodón habana niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larox-kd-habano-8671-749694_008671-1_790a1035-38cf-4a46-a582-42be1e977754.jpg?v=1759259053",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Tenis high-top beige niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/748877-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748877-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/yordi-botas-multicolor-11082-748877_011082-1.jpg?v=1752585327",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jogger regular azul niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luvan-kd-azul-5758-746579_005758-4_390a7f07-f931-4bbe-85d7-84188f1e2a2c.jpg?v=1753296654",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular acolchada negra niño",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loxek-kd-negro-799-747010_000799-4.jpg?v=1772457012",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize negra estampada niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-negro-799-748816_000799-1.jpg?v=1748976922",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular verde estampado niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745677-044147?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745677-044147?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lizir-kd-verde-44147-745677_044147-3.jpg?v=1759779269",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta negra niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/752950-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752950-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lesoletti-kd-negro-799-752950_000799-3.jpg?v=1785853294",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie negro niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lihew-kd-negro-799-748811_000799-4.jpg?v=1767809338",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón azul niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-azul-5758-744479_005758-7.jpg?v=1759259254",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro bordada multicolor niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/pol-gorra-multicolor-39784-750609_039784-1.jpg?v=1771429225",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón crema estampada niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/744474-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744474-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ladis-kd-crema-814-744474_000814-1_24453a19-52e1-44e2-9700-afbc1d2e1779.jpg?v=1737390600",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón rayas niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/labad-kd-cafe-rayas-40207-748814_040207-3.jpg?v=1753152691",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Medias niño tobillera corta pack x3 surtido",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kuguh-kd-x3-surtido-9900-749208_009900-1.jpg?v=1751570053",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta roja niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/audeg-kd-rojo-31767-751683_031767-1_f0632995-4503-4795-9dd0-0a6b4ee1ac5c.jpg?v=1775749525",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón naranja estampada niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/730697-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730697-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laplo-kd-naranja-287-730697_000287-1.jpg?v=1748976572",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón tipo cargo habano niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/750895-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750895-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemuy-kd-habano-8066-750895_008066-5.jpg?v=1767808981",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular algodón azul niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-azul-5844-725232_005844-7.jpg?v=1759764699",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean cargo gris niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lufuw-kd-denim-gris-40239-748819_040239-4.jpg?v=1774466853",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón verde niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-verde-17239-747011_017239-3.jpg?v=1753363199",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta de baño estampada niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bugoy-kd-azul-estampado-39671-749432_039671-8.jpg?v=1759518772",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize blanca estampada niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-blanco-900-748816_000900-3.jpg?v=1750371558",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Conjunto camiseta + bermuda surtido niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ealag-kd-azul-5758-750871_005758-4.jpg?v=1772459686",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón habano niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-habano-8066-744479_008066-5_8923b6cf-9165-48d7-accf-954d6743d6c2.jpg?v=1759766677",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auker-kd-gris-19053-751963_019053-1.jpg?v=1776446229",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean recto negro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/legus-kd-denim-negro-40246-744478_040246-3_728d3fde-969d-466e-a665-48e27937fee2.jpg?v=1759502757",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo relax algodón negra niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/729707-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729707-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/llani-kd-negro-799-729707_000799-1_66c5fe1c-4f65-47ed-8004-086b99f36380.jpg?v=1761589996",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean baggy índigo oscuro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/siwir-kd-indigo-oscuro-46302-749024_046302-5.jpg?v=1759519162",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie habano niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-habano-8671-726412_008671-1.jpg?v=1723597145",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-gris-47866-726412_047866-1_00c1d697-97d8-41ff-bb96-cae43bbff685.jpg?v=1737390755",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón crema niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-crema-814-747011_000814-1_325bba9e-33c4-4ef1-a6ca-68a3be1d5734.jpg?v=1737391193",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón habana estampada niño",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.gef.co/products/730700-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730700-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-habano-8671-730700_008671-4.jpg?v=1750371797",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta + bermuda de pijama algodón azul niña niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/745678-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745678-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lowot-kd-azul-5758-745678_005758-1_b8b42c3e-2a18-41c8-a48d-8e97624c1652.jpg?v=1759260133",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular denim índigo oscuro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/sazay-kd-indigo-oscuro-46302-749019_046302-3.jpg?v=1756482758",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo control humedad azul estampado niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bobax-kd-azul-bloques-40310-749431_040310-1.jpg?v=1755261466",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta café niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muzum-kd-cafe-16608-742202_016608-1_9f5972d3-91a5-4380-8ac1-cc9b37c7beda.jpg?v=1721275626",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular algodón gris niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-gris-jaspe-7025-725232_007025-5_119c77ee-a6d8-4ca7-883d-dec9f6faeb74.jpg?v=1759259036",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular algodón azul niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luhun-kd-azul-37636-749562_037636-3.jpg?v=1753364604",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie rojo niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luxev-kd-rojo-3315-748815_003315-3.jpg?v=1753364663",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón naranja niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/744474-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744474-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ladis-kd-naranja-287-744474_000287-1.jpg?v=1748976474",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra estampado niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-negro-799-730700_000799-4.jpg?v=1750371670",
+        "fecha": "2026-12-10 15:17:22"
+    },
+    {
         "comercio": "Vélez",
         "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
         "precio_oferta": "$111.960 COP",
@@ -567,436 +997,6 @@
         "url_product": "https://www.jumbocolombia.com/linterna-recargable-led-alta-potencia-para-aventuras-20130613/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.jumbocolombia.com/linterna-recargable-led-alta-potencia-para-aventuras-20130613/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809904/image-ca93df1fb5d54182a045ca3507ad1aa6.jpg?v=638860338716770000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Compresor De Aire Portatil Para Carro Con Luz Led Integrada",
-        "precio_oferta": "$122.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/compresor-de-aire-portatil-para-carro-con-luz-led-integrada-20130605/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/compresor-de-aire-portatil-para-carro-con-luz-led-integrada-20130605/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809876/image-ad3c2ff640c34dbe973938a2d407d4f3.jpg?v=638860338685370000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Iniciador De Carro Portatil Solucion Rapida Para Emergencias",
-        "precio_oferta": "$279.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/iniciador-de-carro-portatil-solucion-rapida-para-emergencias-20130588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/iniciador-de-carro-portatil-solucion-rapida-para-emergencias-20130588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809800/image-3b5415cc229b49a7a4f34f66d2759edc.jpg?v=638860337169400000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Luz Led Para Capo De Carro Ilumina Cada Rincón Del Motor",
-        "precio_oferta": "$70.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/luz-led-para-capo-de-carro-ilumina-cada-rincon-del-motor-20128202/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/luz-led-para-capo-de-carro-ilumina-cada-rincon-del-motor-20128202/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/793014/image-f9a06447ec5c44c2ac34a2bd360fc1c8.jpg?v=638827447749900000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lampara Solar Exterior con Control Para Iluminar Tu Hogar",
-        "precio_oferta": "$54.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lampara-solar-exterior-con-control-para-iluminar-tu-hogar-20128186/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-solar-exterior-con-control-para-iluminar-tu-hogar-20128186/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792949/image-3f61f073715e47298369130b6a4951e2.jpg?v=638827447369000000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set De Raches Portatil Para Reparar Sin Complicaciones",
-        "precio_oferta": "$64.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/set-de-raches-portatil-para-reparar-sin-complicaciones-20128171/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-raches-portatil-para-reparar-sin-complicaciones-20128171/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792883/image-d75e8a49b97f4e3b96fbb2db2691e02b.jpg?v=638827447290070000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Llavero Mini Recargable Usb Para Emergencias",
-        "precio_oferta": "$38.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-llavero-mini-recargable-usb-para-emergencias-20128166/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-llavero-mini-recargable-usb-para-emergencias-20128166/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792859/image-6e79cbff9dc74ad3a4308b7258784161.jpg?v=638827447268070000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Pistola De Pintura Alta Potencia Acabado Perfecto",
-        "precio_oferta": "$217.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/pistola-de-pintura-alta-potencia-acabado-perfecto-20128161/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pistola-de-pintura-alta-potencia-acabado-perfecto-20128161/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792839/image-ecf1a98362a842f69d60c799ab18483f.jpg?v=638827446803070000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Taser Labial Para Defensa Personal Compacto Recargable",
-        "precio_oferta": "$75.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/taser-labial-para-defensa-personal-compacto-recargable-20128154/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/taser-labial-para-defensa-personal-compacto-recargable-20128154/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792809/image-e50285f69faa424c8cc678d5833aabc2.jpg?v=638827446768070000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Raqueta Electrica Contra Insectos Recargable Con Luz Led",
-        "precio_oferta": "$75.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/raqueta-electrica-contra-insectos-recargable-con-luz-led-20128140/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/raqueta-electrica-contra-insectos-recargable-con-luz-led-20128140/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792748/image-0e14b71479c64005bd786bcfdb36da31.jpg?v=638827446700570000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Compresor Inalambrico Portatil Para Hogar y Carro Multiusos",
-        "precio_oferta": "$192.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/compresor-inalambrico-portatil-para-hogar-y-carro-multiusos-20128094/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/compresor-inalambrico-portatil-para-hogar-y-carro-multiusos-20128094/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792556/image-56bd0d4f6e5043b7a6dac24d54cf0b7a.jpg?v=638827443617870000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna LED Compacta y Recargable Para Uso Diario",
-        "precio_oferta": "$41.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-led-compacta-y-recargable-para-uso-diario-20103582/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-led-compacta-y-recargable-para-uso-diario-20103582/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661118/image-474a5666912d45e185a697200c63436e.jpg?v=638606275060400000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Recargable LED Multiusos",
-        "precio_oferta": "$41.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-recargable-led-multiusos-20103581/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-recargable-led-multiusos-20103581/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661114/image-4c832162065d417f92aadc3c911d923c.jpg?v=638606275055230000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Recargable LED Portatil Uso Domestico",
-        "precio_oferta": "$48.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-recargable-led-portatil-uso-domestico-20103578/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-recargable-led-portatil-uso-domestico-20103578/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661106/image-f9e7ef727c3d4dc292428fb0827d5a77.jpg?v=638606275045970000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Led Recargable",
-        "precio_oferta": "$32.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-led-recargable-20103049/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-led-recargable-20103049/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649863/image-4a9081d1931344c99a9dcc25bc70655a.jpg?v=639124800746300000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Luz Portatil LED Para Noches Al Aire Libre",
-        "precio_oferta": "$43.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/luz-portatil-led-para-noches-al-aire-libre-20103041/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/luz-portatil-led-para-noches-al-aire-libre-20103041/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649830/image-8478bd59e17e42258baceedbdb03c792.jpg?v=639124800169200000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Minera Recargable De Cabeza Manos Libres - M2",
-        "precio_oferta": "$66.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-minera-recargable-de-cabeza-manos-libres---m2-20103037/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-minera-recargable-de-cabeza-manos-libres---m2-20103037/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649808/image-8bd097091fce48609a8345e0f9e23c86.jpg?v=639124799921630000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Minera Recargable De Cabeza Manos Libres",
-        "precio_oferta": "$59.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-minera-recargable-de-cabeza-manos-libres-20103006/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-minera-recargable-de-cabeza-manos-libres-20103006/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649687/image-eb01a91d45814da9a06b443fdd0130c5.jpg?v=639124772220000000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna LED Recargable Alta Potencia",
-        "precio_oferta": "$70.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-led-recargable-alta-potencia-20102991/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-led-recargable-alta-potencia-20102991/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649640/image-5d91404ca58d4e52b7c5452d8c658a67.jpg?v=639124771025300000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lampara LED de Cristal con Control Tactil y Remoto",
-        "precio_oferta": "$70.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lampara-led-de-cristal-con-control-tactil-y-remoto-20102973/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-led-de-cristal-con-control-tactil-y-remoto-20102973/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649542/image-caa3b6a9184a4211accf70f4808780cb.jpg?v=638573602075200000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Taladro Inalambrico Recargable con Accesorios",
-        "precio_oferta": "$504.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/taladro-inalambrico-recargable-con-accesorios-20102972/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/taladro-inalambrico-recargable-con-accesorios-20102972/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649539/image-a2a846c5d51245be884c1b49a048ed77.jpg?v=639124769972630000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Tactica Led Recargable Con Zoom",
-        "precio_oferta": "$49.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-tactica-led-recargable-con-zoom-20102953/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-tactica-led-recargable-con-zoom-20102953/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649458/image-48d30486c07d4c969c0cfd4fe4474c67.jpg?v=639124768720930000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Taladro Inalambrico con Bateria de Litio y Accesorios",
-        "precio_oferta": "$357.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/taladro-inalambrico-con-bateria-de-litio-y-accesorios-20102950/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/taladro-inalambrico-con-bateria-de-litio-y-accesorios-20102950/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649448/image-50f4636bc1d649a4b34268874a19897f.jpg?v=639124768360970000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Taladro Electrico de Alta Potencia con Mango Ergonomico",
-        "precio_oferta": "$302.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/taladro-electrico-de-alta-potencia-con-mango-ergonomico-20102949/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/taladro-electrico-de-alta-potencia-con-mango-ergonomico-20102949/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649437/image-6bc81c9c2d54428cbe59d7645feded89.jpg?v=639124767986870000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Candado Bloqueo Seguridad Con Alarma Para Bicicleta Y Moto",
-        "precio_oferta": "$77.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/candado-bloqueo-seguridad-con-alarma-para-bicicleta-y-moto-20102943/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/candado-bloqueo-seguridad-con-alarma-para-bicicleta-y-moto-20102943/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649336/image-49e26398fed14dc08c3a73996a2f4f4c.jpg?v=639124767760370000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Taladro Inalambrico y pulidora con Bateria Recargable",
-        "precio_oferta": "$974.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/taladro-inalambrico-y-pulidora-con-bateria-recargable-20102922/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/taladro-inalambrico-y-pulidora-con-bateria-recargable-20102922/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649329/image-bd52e2b45fea4e4384abec6f3be70ecc.jpg?v=639124742988370000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Recargable USB Impermeable Y Duradera",
-        "precio_oferta": "$35.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-recargable-usb-impermeable-y-duradera-20102717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-recargable-usb-impermeable-y-duradera-20102717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647110/image-5c3baf86dc744514ba2cadd321d94325.jpg?v=639124713581000000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Torre Carga USB Rapida 2A Para Dispositivos",
-        "precio_oferta": "$138.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/torre-carga-usb-rapida-2a-para-dispositivos-20102710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-carga-usb-rapida-2a-para-dispositivos-20102710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647057/image-a1a9b2486ca54a3abf19afd791a3eb13.jpg?v=639124712908670000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Candado Inteligente Huella Seguro, Recargable Sin Llaves",
-        "precio_oferta": "$133.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/candado-inteligente-huella-seguro-recargable-sin-llaves-20102686/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/candado-inteligente-huella-seguro-recargable-sin-llaves-20102686/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/646979/image-d48690af6ea5494e9e71aaaa02c0e74f.jpg?v=639124711763100000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Linterna Potente USB Ahorro Energetico",
-        "precio_oferta": "$35.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/linterna-potente-usb-ahorro-energetico-20102683/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/linterna-potente-usb-ahorro-energetico-20102683/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/646958/image-2c54de75c9ca497f95e6300b4a7f47bb.jpg?v=639124711423330000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Taladro Atornillador Multifuncional Herramienta Electrico",
-        "precio_oferta": "$398.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/taladro-atornillador-multifuncional-herramienta-electrico-20102623/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/taladro-atornillador-multifuncional-herramienta-electrico-20102623/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/646673/image-8a627ac880804dd5b489b2b47f29ec3b.jpg?v=639124705981900000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Huevo Sorpresa con Plastilina de Colores para Niños",
-        "precio_oferta": "$14.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/huevo-sorpresa-con-plastilina-de-colores-para-niños-20140717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/huevo-sorpresa-con-plastilina-de-colores-para-niños-20140717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/909227/image-ba6f9dbca1a24c1e93ff12333da9d761.jpg?v=639114620118370000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Arena Moldeable Animales de la Selva y Granja Monkey Doh",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-de-arena-moldeable-animales-de-la-selva-y-granja-monkey-doh-20140583/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-arena-moldeable-animales-de-la-selva-y-granja-monkey-doh-20140583/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/908565/image-8bc00bcea58c496991fb300774846acd.jpg?v=639114612197400000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Masa para Helados Monkey Doh",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-de-masa-para-helados-monkey-doh-20140461/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-masa-para-helados-monkey-doh-20140461/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/907939/image-9ef1d62afd5f42978f98a5e272588ff7.jpg?v=639114608475300000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Arena Astronauta con Maletin Space Monkey Doh",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-de-arena-astronauta-con-maletin-space-monkey-doh-20140309/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-arena-astronauta-con-maletin-space-monkey-doh-20140309/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/907171/image-eb1ee137f9e0485f9d2024adf9a77665.jpg?v=639114606731330000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Playset de Plastilina Dentista Cocodrilo Monkey Doh",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/playset-de-plastilina-dentista-cocodrilo-monkey-doh-20140169/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/playset-de-plastilina-dentista-cocodrilo-monkey-doh-20140169/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/906515/image-cf50f275a12544258792178eb027a181.jpg?v=639114592377300000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Playset de Plastilina Pizzería Monkey Doh",
-        "precio_oferta": "$71.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/playset-de-plastilina-pizzeria-monkey-doh-20140062/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/playset-de-plastilina-pizzeria-monkey-doh-20140062/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/905941/image-bd32add96735429c8365c9e172514165.jpg?v=639114587472500000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Arena Moldeable Dinosaurios Monkey Doh",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-de-arena-moldeable-dinosaurios-monkey-doh-20139886/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-arena-moldeable-dinosaurios-monkey-doh-20139886/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904960/image-33386934a6ea467a9613d84c86d9ebf6.jpg?v=639114493234330000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Playset de Plastilina Mesa de Construcción Monkey Doh",
-        "precio_oferta": "$99.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/playset-de-plastilina-mesa-de-construccion-monkey-doh-20139869/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/playset-de-plastilina-mesa-de-construccion-monkey-doh-20139869/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904863/image-63e85f6c771b489ca954300479396d87.jpg?v=639114492580930000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Playset de Plastilina Pastelería Monkey Doh",
-        "precio_oferta": "$99.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/playset-de-plastilina-pasteleria-monkey-doh-20139756/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/playset-de-plastilina-pasteleria-monkey-doh-20139756/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904282/image-6e01703b23f44f2e988d1e1b8d945dc2.jpg?v=639114477156500000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Arena y Agua Fun For Kids",
-        "precio_oferta": "$62.955 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/set-de-arena-y-agua-fun-for-kids-20140353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-arena-y-agua-fun-for-kids-20140353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/907411/image-e425962322224aa287c384fcfd7f07cd.jpg?v=639114607375930000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Balde Plegable de Playa con Moldes Fun For Kids",
-        "precio_oferta": "$35.955 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/balde-plegable-de-playa-con-moldes-fun-for-kids-20140258/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/balde-plegable-de-playa-con-moldes-fun-for-kids-20140258/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/906940/image-bf6f76d52f2c481ea1dcb4a761225a62.jpg?v=639114599672030000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mesa de Arena y Agua Infantil Fun For Kids",
-        "precio_oferta": "$80.955 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/mesa-de-arena-y-agua-infantil-fun-for-kids-20140257/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mesa-de-arena-y-agua-infantil-fun-for-kids-20140257/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/906938/image-1744d3f505b34b9ca7001abba3f03e8a.jpg?v=639114599662630000",
-        "fecha": "2026-12-10 15:11:22"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Wonder Factory Set Masa y Arena Moldeable Multicolor con Herramienta 4 en 1",
-        "precio_oferta": "$9.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/wonder-factory-set-masa-y-arena-moldeable-multicolor-con-herramienta-4-en-1-20145602/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/wonder-factory-set-masa-y-arena-moldeable-multicolor-con-herramienta-4-en-1-20145602/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/968389/image-e85d3b9541b744f4a92012c4cac28292.jpg?v=639283012405900000",
         "fecha": "2026-12-10 15:11:22"
     }
 ]
