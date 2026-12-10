@@ -1,5 +1,135 @@
 [
     {
+        "comercio": "Falabella",
+        "titulo": "Grip Altavoz Bluetooth",
+        "precio_oferta": "$189.900 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/73704116/jbl-grip-btspeaker-naranja?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/73704116/jbl-grip-btspeaker-naranja?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/73704116_1/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Radio Parlante 5 Bandas Alta Sensibilidad AM FM SW",
+        "precio_oferta": "$73.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/123103457/Radio-Parlante-5-Bandas-Alta-Sensibilidad-AM-FM-SW?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/123103457/Radio-Parlante-5-Bandas-Alta-Sensibilidad-AM-FM-SW?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/123103458_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Radio de Bolsillo AMFM Alta Sensibilidad",
+        "precio_oferta": "$60.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/126434670/Radio-de-Bolsillo-AMFM-Alta-Sensibilidad?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/126434670/Radio-de-Bolsillo-AMFM-Alta-Sensibilidad?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/126434674_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Bocina Trek Bluetooth + Audifonos Elio Bluetooth",
+        "precio_oferta": "$79.900 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159263805/bocina-trek-maxell-bluetooth-audifonos-elio-bluetooth?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159263805/bocina-trek-maxell-bluetooth-audifonos-elio-bluetooth?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159263806_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843391/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843391/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843398_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843462/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843462/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843471_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Morral Pechera Bolso Con Parlante Bluetooth Luces Led",
+        "precio_oferta": "$149.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/152670340/morral-pechera-bolso-con-parlante-bluetooth-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/152670340/morral-pechera-bolso-con-parlante-bluetooth-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/152670341_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante inalámbrico GM-05",
+        "precio_oferta": "$99.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/160238704/parlante-inalambrico-igoma-gm-05?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/160238704/parlante-inalambrico-igoma-gm-05?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/160238706_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Portátil Okop KP-309 Con Luces LED 5W",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/151883476/parlante-bluetooth-portatil-okop-kp-309-con-luces-led-5w?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/151883476/parlante-bluetooth-portatil-okop-kp-309-con-luces-led-5w?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/151883478_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843567/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843567/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843568_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843738/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843738/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843745_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843306/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843306/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843314_01/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Nivel Laser 5 Líneas Autonivelante Recargable Trípode Oferta",
+        "precio_oferta": "$229.900 COP",
+        "descuento_percent": 59,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/140216768/Nivel-Laser-5-Lineas-Autonivelante-Recargable-Tripode-Oferta?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/140216768/Nivel-Laser-5-Lineas-Autonivelante-Recargable-Tripode-Oferta?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/140216769_05/public",
+        "fecha": "2026-12-09 19:45:02"
+    },
+    {
         "comercio": "Olímpica",
         "titulo": "Muñeco Bebé Realista de 25 Cm con Ropa Tejida y Manta",
         "precio_oferta": "$89.560 COP",
@@ -867,136 +997,6 @@
         "url_product": "https://www.olimpica.com/peluche-llavero-de-hello-kitty-10-cm---hello-kitty-cono-1002378397/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/peluche-llavero-de-hello-kitty-10-cm---hello-kitty-cono-1002378397/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843906/image-89e5a01fdd3443bfb10d51ebdefc5bff.jpg?v=638810348886800000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero De 10 Cm - Cinnamoroll Cono",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-10-cm---cinnamoroll-cono-1002378395/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-10-cm---cinnamoroll-cono-1002378395/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843895/image-dbb28aa7e6de4830875726c987a1a69d.jpg?v=638810348877400000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set De Construccion Auto Rojo De Hello Kitty 120 Piezas",
-        "precio_oferta": "$43.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-construccion-auto-rojo-de-hello-kitty-120-piezas-1002378394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-construccion-auto-rojo-de-hello-kitty-120-piezas-1002378394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843882/image-81c5bb1262e44a2b8ce308fad8a12fe0.jpg?v=638810348872130000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set De Construccion Moños De Hello Kitty 145 Piezas",
-        "precio_oferta": "$43.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-construccion-moños-de-hello-kitty-145-piezas-1002378390/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-construccion-moños-de-hello-kitty-145-piezas-1002378390/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843852/image-db0277753e4f48a4971c6b0175fe18a3.jpg?v=638810348852770000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero Coleccionable 10 Cm Kuromi Cono",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-coleccionable-10-cm-kuromi-cono-1002378389/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-coleccionable-10-cm-kuromi-cono-1002378389/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843839/image-f736fe824fb544e4a5e6bcf5fd3ab416.jpg?v=638810348848230000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero 10 Cm Hello Kitty Blanco Azul",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-10-cm-hello-kitty-blanco-azul-1002378385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-10-cm-hello-kitty-blanco-azul-1002378385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843797/image-b6cc3efe417246a48b759247079c60ad.jpg?v=638810344864870000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero De 10 Cm - My Melody Cono",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-10-cm---my-melody-cono-1002378381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-10-cm---my-melody-cono-1002378381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843770/image-47a61dfc5bab4e6b872597f532e216b2.jpg?v=638810344546170000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero De Coleccion 10 Cm - Kuromi Lila",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-coleccion-10-cm---kuromi-lila-1002378377/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-coleccion-10-cm---kuromi-lila-1002378377/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843731/image-428ed485b8cc43de877757bcb5c5ca64.jpg?v=638810344526300000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero 10Cm Pompompurin Celeste Amarill",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-10cm-pompompurin-celeste-amarill-1002378372/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-10cm-pompompurin-celeste-amarill-1002378372/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843692/image-00408aaceceb4ca599ef57c01067b4da.jpg?v=638810344503070000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Coleccionable Hello Kitty Red Punks 20 Cm Moño Rojo",
-        "precio_oferta": "$49.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-coleccionable-hello-kitty-red-punks-20-cm-moño-rojo-1002378366/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-coleccionable-hello-kitty-red-punks-20-cm-moño-rojo-1002378366/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843640/image-13e1676e5c584bedb6c48292a3c80d79.jpg?v=638810341923200000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero De Coleccion 10Cm My Melody Rosa",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-coleccion-10cm-my-melody-rosa-1002378358/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-coleccion-10cm-my-melody-rosa-1002378358/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843580/image-023514f753f34bc38aa158f82cba582d.jpg?v=638810341881500000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Manillas y Accesorios para Cabello Barbie",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-manillas-y-accesorios-para-cabello-barbie-1002376620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-manillas-y-accesorios-para-cabello-barbie-1002376620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1828516/image-4d8729ff50414727a2694422cb07bf45.jpg?v=638786158188500000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador De Dardos Xshot Demon Slayer Menace 8 Dardos",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-dardos-xshot-demon-slayer-menace-8-dardos-1002375278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-dardos-xshot-demon-slayer-menace-8-dardos-1002375278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1791262/image-2c91761ef0b94977b1a0c564336f948c.jpg?v=638774924559000000",
-        "fecha": "2026-12-09 19:44:08"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador Agua X-Shot Skins Nano Fast Fill Infierno",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-agua-x-shot-skins-nano-fast-fill-infierno-1002365410/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-agua-x-shot-skins-nano-fast-fill-infierno-1002365410/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1593044/image-fc5bdb710db24da4a0360fb13eb5d9cd.jpg?v=638676502285270000",
         "fecha": "2026-12-09 19:44:08"
     }
 ]
