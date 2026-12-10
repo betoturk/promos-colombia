@@ -1,5 +1,495 @@
 [
     {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
+        "precio_oferta": "$907.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
+        "precio_oferta": "$1.349.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
+        "precio_oferta": "$583.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PELO PRINT VENADO PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304100/1041308-02-02-Chaqueta-de-cuero.jpg?v=639276044288370000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
+        "precio_oferta": "$1.749.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TAROA EN CUERO METALIZADO Y CORDÓN TEJIDO PARA MUJER",
+        "precio_oferta": "$1.439.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305150/1040207-36-01-Chaqueta-de-cuero.jpg?v=639276045304300000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA TIPO GLOBO PARA MUJER BILA",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/321880/1041121-32-01.jpg?v=639222297009870000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA PARA MUJER SERENO",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308207/1040392-32-01-Camisa-manga-corta.jpg?v=639154907806600000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA CON CARGADERAS EN CUERO Y MILLARÉ TRENZADO PARA MUJER CANES",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1037847-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1037847-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/284440/1037847-32-01-Camisa-holgada.jpg?v=638681578695400000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
+        "precio_oferta": "$139.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
+        "precio_oferta": "$184.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
+        "precio_oferta": "$219.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA MUJER CLASSIC 1.0",
+        "precio_oferta": "$209.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309350/1041558-31-01-Tenis-deportivos.jpg?v=639168874435800000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288459/1037850-23-01-Polo.jpg?v=638760063838400000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE XINCA",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312437/1040565-02-01-Polo-tejida.jpg?v=639185253873170000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE ANAM",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312353/1040564-16-01-Polo-tejida.jpg?v=639185252014130000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJUDA PARA HOMBRE CIENAGA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327950/1041062-16-01.jpg?v=639257049331230000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
+        "precio_oferta": "$719.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
+        "precio_oferta": "$1.099.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305772/1041322-00-01-Tenis-deportivos.jpg?v=639112655398800000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
+        "precio_oferta": "$239.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE GAMUZA PARA MUJER SERRANO",
+        "precio_oferta": "$799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302656/1040278-02-01.jpg?v=639276048002030000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA DRACO 2.0 TEJIDA PARA HOMBRE TEXTURIZADA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306198/1037846-23-01-Polo-tejida.jpg?v=639126531540900000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA ESSENTIAL PARA HOMBRE TEXTURA",
+        "precio_oferta": "$84.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1039322-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1039322-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/337122/1039322-25-01.jpg?v=639293272744300000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
+        "precio_oferta": "$679.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA HOMBRE MERIDIAN",
+        "precio_oferta": "$559.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039224-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039224-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300793/1039224-11-01-Chaqueta-de-cuero.jpg?v=639034001939830000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$699.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327633/1040362-11-01.jpg?v=639257034150730000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318089/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295561070000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041478-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041478-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308906/1041478-00-01-Tenis-de-cuero.jpg?v=639162685322670000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO LUCCA MANGA CORTA PARA HOMBRE TEXTURIZADA",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/349588/1037318-25-02.jpg?v=639313135925530000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
+        "fecha": "2026-12-10 14:50:24"
+    },
+    {
         "comercio": "Jumbo",
         "titulo": "Taladro Atornillador Multifuncional Herramienta Electrico",
         "precio_oferta": "$398.900 COP",
@@ -507,496 +997,6 @@
         "url_product": "https://www.jumbocolombia.com/careta-de-buceo-con-snorkel-ajustable-para-nadar-20133682/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.jumbocolombia.com/careta-de-buceo-con-snorkel-ajustable-para-nadar-20133682/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850305/image-685c2dbbe00f47e099405e08c7ce2981.jpg?v=638942354413370000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Figuras Pokemon Juguete Batalla Mini 5Cm Eeve & Rotom",
-        "precio_oferta": "$11.980 COP",
-        "descuento_percent": 80,
-        "url_product": "https://www.jumbocolombia.com/figuras-pokemon-juguete-batalla-mini-5cm-eeve---rotom-20104262/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/figuras-pokemon-juguete-batalla-mini-5cm-eeve---rotom-20104262/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/664394/image-8bdbbadc86804e1fa380b3a020ced619.jpg?v=638611497696670000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Radio Controlado 4 Funciones Iron Man y Capitán America",
-        "precio_oferta": "$19.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-iron-man-y-capitan-america-393569/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-iron-man-y-capitan-america-393569/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887481/7453008120561-1.jpg?v=639040160765670000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Radio Controlado 4 Funciones Spiderman",
-        "precio_oferta": "$19.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393571/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393571/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887478/7453008120554-1.jpg?v=639040160620570000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Figura De Accion Doom Trooper Articulado Coleccionable Con Accesorios - Fist",
-        "precio_oferta": "$42.475 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/figura-de-accion-doom-trooper-articulado-coleccionable-con-accesorios---fist-20107450/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/figura-de-accion-doom-trooper-articulado-coleccionable-con-accesorios---fist-20107450/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/694581/image-93dec5b049f547fcb50c3c8a220c08a8.jpg?v=638666799135370000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Figura De Accion Doom Sinner Articulado Coleccionable Con Accesorios - Fist",
-        "precio_oferta": "$42.475 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/figura-de-accion-doom-sinner-articulado-coleccionable-con-accesorios---fist-20107448/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/figura-de-accion-doom-sinner-articulado-coleccionable-con-accesorios---fist-20107448/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/694555/image-e24420c34f64491b9b95a95cbfce6270.jpg?v=638666799124900000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Skate Radio Controlado con Muñeco 3D Spiderman",
-        "precio_oferta": "$69.900 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-spiderman-393577/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-spiderman-393577/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887499/7453008122169-1.jpg?v=639040162110230000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Skate Radio Controlado con Muñeco 3D Stitch",
-        "precio_oferta": "$69.900 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-stitch-393572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/skate-radio-controlado-con-muñeco-3d-stitch-393572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887497/7453008122152-1.jpg?v=639040161846030000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Spiderman",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-spiderman-393574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-spiderman-393574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/915090/7453008120592-1.jpg?v=639120327095370000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Radio Controlado 4 Funciones Spiderman",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393562/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-radio-controlado-4-funciones-spiderman-393562/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887484/7453008120578-1.jpg?v=639040160936530000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro Marvel Control & Luz - Spiderman",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-marvel-control--luz---spiderman-393567/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-marvel-control--luz---spiderman-393567/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/915094/7453008120639-1.jpg?v=639120327372830000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Capitán América",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393573/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393573/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887495/7453008120646-1.jpg?v=639040161685900000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Iron Man",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-iron-man-393570/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-iron-man-393570/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887493/7453008120615-1.jpg?v=639040161463530000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Carro con Control 4 Funciones y Luz Capitán América",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 71,
-        "url_product": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393575/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/carro-con-control-4-funciones-y-luz-capitan-america-393575/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887490/7453008120608-1.jpg?v=639040161262900000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Pizza",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pizza-390004/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pizza-390004/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889281/7453008123111-1.jpg?v=639051265044170000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Tabla Surf",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-tabla-surf-390007/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-tabla-surf-390007/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889280/7453008123104-1.jpg?v=639051264934100000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Pop Corn",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pop-corn-390006/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-pop-corn-390006/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889285/7453008124415-1.jpg?v=639051265501370000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Helado",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-helado-390005/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-helado-390005/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889279/7453008123098-1.jpg?v=639051264827800000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Angel 18 cm Galleta",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-angel-18-galleta-390003/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-angel-18-galleta-390003/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889283/7453008123135-1.jpg?v=639051265264630000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Chupetin",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-chupetin-390002/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-chupetin-390002/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889284/7453008124408-1.jpg?v=639051265391200000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Stitch 18 cm Donut",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-stitch-18-donut-390001/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-stitch-18-donut-390001/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889278/7453008123081-1.jpg?v=639051264726500000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Peluche Disney Angel 18 cm Donut",
-        "precio_oferta": "$14.900 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/peluche-disney-angel-18-donut-390000/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/peluche-disney-angel-18-donut-390000/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/889282/7453008123128-1.jpg?v=639051265161000000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Dinosaurio Control Remoto Dino Friend con Luces y Sonidos Dinosaurs",
-        "precio_oferta": "$41.970 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/dinosaurio-control-remoto-dino-friend-con-luces-y-sonidos-dinosaurs-20140080/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/dinosaurio-control-remoto-dino-friend-con-luces-y-sonidos-dinosaurs-20140080/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/906023/image-0900bf3185164e0ead366cbadd9b8552.jpg?v=639114587925200000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juguete Montessori 3 en 1 para Bebés Actividades Educativas",
-        "precio_oferta": "$40.170 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/juguete-montessori-3-en-1-para-bebes-actividades-educativas-20140737/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juguete-montessori-3-en-1-para-bebes-actividades-educativas-20140737/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/909310/image-0254fd0992cf4ec7a93b3c3dd7d95c0b.jpg?v=639114621546430000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Tumbler Musical Pingüino Balancín con Luz y Sonido",
-        "precio_oferta": "$28.470 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/tumbler-musical-pinguino-balancin-con-luz-y-sonido-20140618/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/tumbler-musical-pinguino-balancin-con-luz-y-sonido-20140618/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/908740/image-a5d838a3abda4ec39a718d28aab1d940.jpg?v=639114615173700000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Dinosaurio Electronico con Luces Sonido y Vapor Dinosaurs",
-        "precio_oferta": "$38.970 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/dinosaurio-electronico-con-luces-sonido-y-vapor-dinosaurs-20140584/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/dinosaurio-electronico-con-luces-sonido-y-vapor-dinosaurs-20140584/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/908574/image-c4c898347a0145b591d65af293a4eea9.jpg?v=639114612200770000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Dinosaurio Armable con Herramienta Eléctrica Dinosaurs",
-        "precio_oferta": "$35.970 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/dinosaurio-armable-con-herramienta-electrica-dinosaurs-20140493/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/dinosaurio-armable-con-herramienta-electrica-dinosaurs-20140493/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/908092/image-6f478b0f69db4c0697c8f9b091a54e18.jpg?v=639114610989970000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Kit de Sonajeros para Bebés Set X4 Surtidos",
-        "precio_oferta": "$22.470 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/kit-de-sonajeros-para-bebes-set-x4-surtidos-20140450/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/kit-de-sonajeros-para-bebes-set-x4-surtidos-20140450/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/907888/image-eb4675fbd5104814862931730fcafbf5.jpg?v=639114608422100000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Tazas Apilables para Niños con Diseño de Animalitos",
-        "precio_oferta": "$28.770 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/tazas-apilables-para-niños-con-diseño-de-animalitos-20140346/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/tazas-apilables-para-niños-con-diseño-de-animalitos-20140346/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/907359/image-b9dba54bd071443dbda7979a6c006f42.jpg?v=639114607146600000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Organizador Dino Launcher con Carros Diecast Dinosaurs",
-        "precio_oferta": "$38.970 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/organizador-dino-launcher-con-carros-diecast-dinosaurs-20140314/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/organizador-dino-launcher-con-carros-diecast-dinosaurs-20140314/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/907193/image-0546dc446cab4f258afde7cd3164f578.jpg?v=639114606757900000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Tablero Didáctico Montessori con Actividades Sensoriales",
-        "precio_oferta": "$33.870 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/tablero-didactico-montessori-con-actividades-sensoriales-20140078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/tablero-didactico-montessori-con-actividades-sensoriales-20140078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/906013/image-9a163fb993a042da97d7d6720e430d3b.jpg?v=639114587911700000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lámpara de Dormir Infantil Led con Diseño de Pingüino",
-        "precio_oferta": "$26.670 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/lampara-de-dormir-infantil-led-con-diseño-de-pinguino-20139798/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-de-dormir-infantil-led-con-diseño-de-pinguino-20139798/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904498/image-2f9e9fdbd4154125a67a0157ca240e46.jpg?v=639114484801730000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cuatrimoto Recargable Eléctrica Roadmaster 1 A 4 Años Luces morada rosada",
-        "precio_oferta": "$159.900 COP",
-        "descuento_percent": 67,
-        "url_product": "https://www.jumbocolombia.com/cuatrimoto-recargable-electrica-roadmaster-1-a-4-años-luces-morada-rosada-20136285/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cuatrimoto-recargable-electrica-roadmaster-1-a-4-años-luces-morada-rosada-20136285/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/861938/image-1408c24ba43f4635bee962d2848c4243.jpg?v=638953780401830000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Montable Chopper Para Niños Y Niñas Rosado",
-        "precio_oferta": "$174.900 COP",
-        "descuento_percent": 65,
-        "url_product": "https://www.jumbocolombia.com/montable-chopper-para-niños-y-niñas-rosado-20105316/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/montable-chopper-para-niños-y-niñas-rosado-20105316/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/670897/image-41e012a9dbd44320a4492593fd169102.jpg?v=638617650273030000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Moto Eléctrica para Niños Triciclo Trimoto Tipo Harley Chopper Luces",
-        "precio_oferta": "$174.900 COP",
-        "descuento_percent": 65,
-        "url_product": "https://www.jumbocolombia.com/moto-electrica-para-niños-triciclo-trimoto-tipo-harley-chopper-luces-20104210/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/moto-electrica-para-niños-triciclo-trimoto-tipo-harley-chopper-luces-20104210/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/664106/image-bc53b4e8358f40eaba5ea39f1c36f965.jpg?v=638611465882400000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Spiderman Peluche 30 con Sonido Abrazable",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/spiderman-peluche-30-con-sonido-abrazable-390293/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/spiderman-peluche-30-con-sonido-abrazable-390293/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/887502/7453008122206-1.jpg?v=639040162196730000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Moto Eléctrica De 3 ruedas Para Niños Y Niñas 6v Tipo Ducati azul",
-        "precio_oferta": "$259.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/moto-electrica-de-3-ruedas-para-niños-y-niñas-6v-tipo-ducati-azul-20136291/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/moto-electrica-de-3-ruedas-para-niños-y-niñas-6v-tipo-ducati-azul-20136291/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/861950/image-e9e964a170a64a0a990b924e520368b7.jpg?v=638953780431630000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lanzador Agua X-Shot Warfare Verde",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/lanzador-agua-x-shot-warfare-verde-20090943/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lanzador-agua-x-shot-warfare-verde-20090943/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/558769/image-5ba0fa05b17d45db86a23f641506eb5a.jpg?v=638409386494330000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lanzador Agua X-Shot Warfare Azul",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/lanzador-agua-x-shot-warfare-azul-20090574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lanzador-agua-x-shot-warfare-azul-20090574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/555808/image-0fa171235a50444a8aada5ffb6c10b67.jpg?v=638399074326100000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set 80 Dardos X-Shot",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-80-dardos-x-shot-20090965/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-80-dardos-x-shot-20090965/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/558935/image-d37912c3f34b405eb1a9cc5486f818f3.jpg?v=638409390552000000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lanzador Agua X-Shot Warfare Rosa",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/lanzador-agua-x-shot-warfare-rosa-20090552/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lanzador-agua-x-shot-warfare-rosa-20090552/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/555643/image-1c1664dd3fdb43d3a6ef11412dca8dc5.jpg?v=638399070385200000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lanzadardos Xshot Reflex Tambor De 6 Dardos Mas 12 Dardos",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/lanzadardos-xshot-reflex-tambor-de-6-dardos-mas-12-dardos-20142687/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lanzadardos-xshot-reflex-tambor-de-6-dardos-mas-12-dardos-20142687/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/932694/image-3e16924b58194b6fa6ba28090cb6a935.jpg?v=639172372650930000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Kit Creativo para Hacer Pulseras de Colores para Niñas",
-        "precio_oferta": "$9.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/kit-creativo-para-hacer-pulseras-de-colores-para-niñas-20139732/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/kit-creativo-para-hacer-pulseras-de-colores-para-niñas-20139732/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/904147/image-7552edc0dde349678d37705854b3f64e.jpg?v=639114476242430000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "FIFA Juego de Mesa World Cup Trivia Expert Fútbol 2026",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/fifa-juego-de-mesa-world-cup-trivia-expert-futbol-2026-20145603/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/fifa-juego-de-mesa-world-cup-trivia-expert-futbol-2026-20145603/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/968394/image-5f1b1213240a4a00849f4b3332490f45.jpg?v=639283012581500000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de 2 Raquetas deportivas de Juguete + Pelota",
-        "precio_oferta": "$17.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-de-2-raquetas-deportivas-de-juguete---pelota-20145596/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-2-raquetas-deportivas-de-juguete---pelota-20145596/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/968363/image-64085b42f4494685b7bf91fb997d2996.jpg?v=639283007007370000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Avión Planeador de Juguete en Espuma Gigante 83 Cm",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/avion-planeador-de-juguete-en-espuma-gigante-83-cm-20145592/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/avion-planeador-de-juguete-en-espuma-gigante-83-cm-20145592/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/968348/image-355740a1a9dc4f8ea3ce4e019d5fa9ed.jpg?v=639283005682670000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Futbolín Mini Kings Games Juego de Fútbol de Mesa para 2 Jugadores",
-        "precio_oferta": "$55.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/futbolin-mini-kings-games-juego-de-futbol-de-mesa-para-2-jugadores-20145579/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/futbolin-mini-kings-games-juego-de-futbol-de-mesa-para-2-jugadores-20145579/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/968273/image-d509c72b4f8345ddb9fe6ed93c76b577.jpg?v=639283000053900000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "FIFA Rompecabezas Selección Colombia 250 Piezas Fútbol 2026",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/fifa-rompecabezas-seleccion-colombia-250-piezas-futbol-2026-20145567/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/fifa-rompecabezas-seleccion-colombia-250-piezas-futbol-2026-20145567/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/968213/image-f288d5a00a354fdd8f6ff7be05f490ba.jpg?v=639282998521730000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Set de Golf Infantil D-WIN House con Carrito",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/set-de-golf-infantil-d-win-house-con-carrito-20145523/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/set-de-golf-infantil-d-win-house-con-carrito-20145523/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/967953/image-86e4ef8a7ee7456ab58d17acf6814bdc.jpg?v=639282996422530000",
-        "fecha": "2026-12-10 14:44:36"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Limpiador Anti Empañante Para Vidrios Y Espejos",
-        "precio_oferta": "$40.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/limpiador-anti-empañante-para-vidrios-y-espejos-20142343/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/limpiador-anti-empañante-para-vidrios-y-espejos-20142343/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/928393/image-f4a00bd0ca064b188ae15eab3dc20f28.jpg?v=639160145750070000",
         "fecha": "2026-12-10 14:44:36"
     }
 ]
