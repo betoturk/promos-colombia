@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 08:07:08"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 08:07:08"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 08:07:08"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BALETAS PARA NIÑA LUREN",
         "precio_oferta": "$104.950 COP",
@@ -967,36 +997,6 @@
         "url_product": "https://www.bosi.com.co/tenis-para-hombre-gannet-zmqj/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.bosi.com.co/tenis-para-hombre-gannet-zmqj/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2308759/Calzado-ZMQJBL-BLANCO_1.png?v=639259007191800000",
-        "fecha": "2026-12-11 08:05:07"
-    },
-    {
-        "comercio": "Bosi",
-        "titulo": "SANDALIAS PARA NIÑA FELISA",
-        "precio_oferta": "$79.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.bosi.com.co/sandalias-para-nina-felisa-32mp/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.bosi.com.co/sandalias-para-nina-felisa-32mp/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2350502/Calzado-32MPAZ-AZUL_1.png?v=639311519051300000",
-        "fecha": "2026-12-11 08:05:07"
-    },
-    {
-        "comercio": "Bosi",
-        "titulo": "SANDALIAS PARA NIÑA CRYSTAL",
-        "precio_oferta": "$89.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.bosi.com.co/sandalias-para-nina-crystal-32l2/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.bosi.com.co/sandalias-para-nina-crystal-32l2/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275610/Calzado-32L2BL-BLANCO_1.png?v=639246412035530000",
-        "fecha": "2026-12-11 08:05:07"
-    },
-    {
-        "comercio": "Bosi",
-        "titulo": "TENIS PARA HOMBRE RICKMAN",
-        "precio_oferta": "$174.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.bosi.com.co/tenis-para-hombre-rickman-zmo3/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.bosi.com.co/tenis-para-hombre-rickman-zmo3/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2306393/Calzado-ZMO3BL-BLANCO_1.png?v=639258994917930000",
         "fecha": "2026-12-11 08:05:07"
     }
 ]
