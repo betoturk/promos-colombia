@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 15:11:51"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 15:11:51"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 15:11:51"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "CHAQUETA PARA NIÑO RAINING",
         "precio_oferta": "$124.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/minix-figura-coleccionable-merlina-serie-wednesday-1002404655/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/minix-figura-coleccionable-merlina-serie-wednesday-1002404655/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2379120/image-cf0305113755402d927e294a6d248e56.jpg?v=639105181349230000",
-        "fecha": "2026-12-11 15:02:11"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Naruto Saga Mode",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-naruto-saga-mode-1002404647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-naruto-saga-mode-1002404647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2379072/image-7c63394c9ed743f58e98176d1c14b4ad.jpg?v=639105178999900000",
-        "fecha": "2026-12-11 15:02:11"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Naruto en Posición Icónica",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-naruto-en-posicion-iconica-1002404638/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-naruto-en-posicion-iconica-1002404638/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2379029/image-9f3fcc65316b476384469142023ae941.jpg?v=639105143293500000",
-        "fecha": "2026-12-11 15:02:11"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "colchon Pocket Advance king",
-        "precio_oferta": "$2.655.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-pocket-advance-king-1002402994/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-pocket-advance-king-1002402994/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497404/Advance.png?v=639280203572000000",
         "fecha": "2026-12-11 15:02:11"
     }
 ]
