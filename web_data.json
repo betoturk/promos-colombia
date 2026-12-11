@@ -1,5 +1,1135 @@
 [
     {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA LUREN",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-luren-32j5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-luren-32j5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275437/Calzado-32J5BG-BEIGE_1.png?v=639246409434130000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA HOMBRE LUIGI",
+        "precio_oferta": "$279.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-hombre-luigi-bkvr/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-hombre-luigi-bkvr/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2287270/Calzado-BKVRML-MIEL_1.png?v=639258876612000000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO LUFFY",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-luffy-41qx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-luffy-41qx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2142990/Calzado-41QXBL-BLANCO_1.jpg?v=638881112933930000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS PARA BEBÉ DYSON",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/zapatos-para-bebe-dyson-22b0/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-para-bebe-dyson-22b0/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343083/Calzado-22B0CF-CAFE_1.png?v=639299991905500000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA MINJI",
+        "precio_oferta": "$94.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-minji-32nj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-minji-32nj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343368/Calzado-32NJCB-COMBINADO_1.png?v=639299995217000000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TACONES PARA MUJER VALERIE",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tacones-para-mujer-valerie-zpa7/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tacones-para-mujer-valerie-zpa7/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2319618/Calzado-ZPA7CN-CANELA_1.png?v=639259063650500000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "PORTALÁPICES PARA NIÑA UNICORN",
+        "precio_oferta": "$34.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/portalapices-para-nina-unicorn--15gi/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/portalapices-para-nina-unicorn--15gi/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2104105/Accesorio-15GILL-LILA_1.jpg?v=638724874403670000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA NOXA",
+        "precio_oferta": "$99.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-noxa-32lx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-noxa-32lx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343243/Calzado-32LXBG-BEIGE_1.png?v=639299993875800000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA LONAN",
+        "precio_oferta": "$119.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-lonan-41pc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-lonan-41pc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343928/Calzado-41PCBG-BEIGE_1.png?v=639300001292870000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑA DARIANA",
+        "precio_oferta": "$114.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-nina-dariana-0148/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nina-dariana-0148/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2342883/Calzado-0148AZ-AZUL_1.png?v=639299989624770000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA AINARA",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-ainara-32mm/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-ainara-32mm/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2044999/Calzado-32MMCB-COMBINADO_1.jpg?v=638672014931970000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS PARA BEBÉ LABELLA",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/zapatos-para-bebe-labella-22bs/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-para-bebe-labella-22bs/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343168/Calzado-22BSBR-BLxRS_1.png?v=639299992964070000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS COLEGIALES PARA NIÑA NATA",
+        "precio_oferta": "$124.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-colegiales-para-nina-nata-32mi/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-colegiales-para-nina-nata-32mi/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2019367/Colegial-32MIBL-BLANCO_1.jpg?v=638551082188900000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA RUMI",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-rumi-32me/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-rumi-32me/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275645/Calzado-32MENG-NEGRO_1.png?v=639246412771900000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA DAKOTA",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-dakota-32sb/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-dakota-32sb/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2250803/Calzado-32SBBL-BLANCO_1.png?v=639173061079600000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA ATHINA",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-athina-32px/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-athina-32px/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275915/Calzado-32PXAZ-AZUL_1.png?v=639246417088830000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MOCASINES PARA HOMBRE LEHMAN",
+        "precio_oferta": "$249.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/mocasines-para-hombre-lehman-zmug/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/mocasines-para-hombre-lehman-zmug/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2314787/Calzado-ZMUGAZ-AZUL_1.png?v=639259038891130000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA KENNA",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-kenna-32ot/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-kenna-32ot/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2153789/Calzado-32OTPA-PLATA_1.jpg?v=638905231986900000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "PORTALÁPICES PARA NIÑO ASTRONAUT",
+        "precio_oferta": "$34.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/portalapices-para-nino-astronaut-15gj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/portalapices-para-nino-astronaut-15gj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2104115/Accesorio-15GJAZ-AZUL_1.jpg?v=639229242024470000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA ENIT",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-enit-32l9/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-enit-32l9/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2130213/Calzado-32L9TZ-BGxVD_1.jpg?v=638839548014970000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA NICOLE",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-nicole-32mj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-nicole-32mj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275675/Calzado-32MJCB-COMBINADO_1.png?v=639246413256330000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA DANEK",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-danek-32lm/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-danek-32lm/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2041409/Calzado-32LMBN-BLxNG_1.jpg?v=638657306014330000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA LILE",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-lile-32md/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-lile-32md/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343278/Calzado-32MDNG-NEGRO_1.png?v=639299994246730000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑA AVY",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-nina-avy-22bo/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nina-avy-22bo/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343138/Calzado-22BORS-ROSADO_1.png?v=639299992603600000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "CHAQUETA PARA NIÑO RAINING",
+        "precio_oferta": "$124.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/chaqueta-para-nino-raining-11ag/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/chaqueta-para-nino-raining-11ag/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/1955331/Chaqueta-11AGVD-VERDE_1.jpg?v=638509981529470000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA GANESHA",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-ganesha-32j4/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-ganesha-32j4/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275407/Calzado-32J4NG-NEGRO_1.png?v=639246408028170000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS COLEGIALES PARA NIÑO CONNER",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/zapatos-colegiales-para-nino-conner-40rv/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-colegiales-para-nino-conner-40rv/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/1993984/Colegial-40RVNG-NEGRO_1.jpg?v=638510511189330000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "CHAQUETA PARA NIÑO PAOLO",
+        "precio_oferta": "$124.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/chaqueta-para-nino-paolo-11ak/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/chaqueta-para-nino-paolo-11ak/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2202471/Chaqueta-11AKAM-AMARILLO_1.png?v=639065887937930000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑO RAINER",
+        "precio_oferta": "$129.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-nino-rainer-021f/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nino-rainer-021f/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2191159/Calzado-021FVD-VERDE_1.png?v=639026139152270000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MOCASINES PARA NIÑO TOPRAK",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/mocasines-para-nino-toprak-41po/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/mocasines-para-nino-toprak-41po/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2219638/Calzado-41POAZ-AZUL_1.png?v=639100528173170000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "CHAQUETA PARA NIÑO LUKE",
+        "precio_oferta": "$164.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/chaqueta-para-nino-luke-12fn/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/chaqueta-para-nino-luke-12fn/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/1955815/Chaqueta-12FNAZ-AZUL_1.jpg?v=638509994799230000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA HOMBRE NIBALI",
+        "precio_oferta": "$129.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-hombre-nibali-zmqo/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-hombre-nibali-zmqo/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2308944/Calzado-ZMQOAZ-AZUL_1.png?v=639259008109800000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA MOTO DE HOMBRE MERCER2",
+        "precio_oferta": "$187.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/botas-para-moto-de-hombre-mercer2-bksd/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-moto-de-hombre-mercer2-bksd/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2029080/Calzado-BKSDVD-VERDE_1.jpg?v=638604651131400000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA LURA",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-lura-32j2/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-lura-32j2/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2266710/Calzado-32J2RJ-ROJO_1.png?v=639216212905700000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "PORTA BILLETES PARA HOMBRE CHARD",
+        "precio_oferta": "$64.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/porta-billetes-para-hombre-chard-bjzx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/porta-billetes-para-hombre-chard-bjzx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2285373/Billetera-BJZXCF-CAFE_1.png?v=639258867323370000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTINES PARA MUJER JULIETTE",
+        "precio_oferta": "$217.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botines-para-mujer-juliette-bf1i/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botines-para-mujer-juliette-bf1i/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2279913/Calzado-BF1ICF-CAFE_1.png?v=639258837277030000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BILLETERA PARA MUJER GLYNNA",
+        "precio_oferta": "$74.360 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/billetera-para-mujer-glynna-bmop/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/billetera-para-mujer-glynna-bmop/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2288435/Billetera-BMOPML-MIEL_1.png?v=639258882931600000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TARJETERO PARA MUJER DONNY",
+        "precio_oferta": "$54.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tarjetero-para-mujer-donny-bmnh/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tarjetero-para-mujer-donny-bmnh/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2288419/Billetera-BMNHML-MIEL_1.png?v=639258882820400000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MORRAL PORTA CASCO LID",
+        "precio_oferta": "$99.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/morral-porta-casco-lid-rhac/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/morral-porta-casco-lid-rhac/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2093373/Accesorio-RHACAM-AMARILLO_1.jpg?v=638691114507070000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BILLETERA PARA HOMBRE RAMSEI",
+        "precio_oferta": "$54.360 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/billetera-para-hombre-ramsei-bjzj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/billetera-para-hombre-ramsei-bjzj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2285346/Billetera-BJZJCN-CANELA_1.png?v=639293226009470000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTINES PARA MUJER LAURA",
+        "precio_oferta": "$254.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botines-para-mujer-laura-bf2m/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botines-para-mujer-laura-bf2m/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2341225/Calzado-BF2MNG-NEGRO_1.png?v=639283680969500000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS COLEGIALES PARA NIÑO NABOR",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 68,
+        "url_product": "https://www.bosi.com.co/zapatos-colegiales-para-nino-nabor-41pi/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-colegiales-para-nino-nabor-41pi/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2110184/Colegial-41PING-NEGRO_1.jpg?v=638766093048430000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA MUJER AMORA",
+        "precio_oferta": "$178.360 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/tenis-para-mujer-amora-zl2o/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-mujer-amora-zl2o/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2301367/Calzado-ZL2OB5-TAUPE_1.png?v=639258968373200000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BILLETERA PARA HOMBRE AXTON",
+        "precio_oferta": "$67.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/billetera-para-hombre-axton-bjt3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/billetera-para-hombre-axton-bjt3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2285094/Billetera-BJT3CN-CANELA_1.png?v=639258865133700000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "GUANTES CORTOS PARA MOTO DE MUJER FURY",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/guantes-cortos-para-moto-de-mujer-fury-gubc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/guantes-cortos-para-moto-de-mujer-fury-gubc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2234979/Guante-GUBCYA-NGxAM_1.png?v=639186879181400000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "CINTURÓN PARA MUJER 628",
+        "precio_oferta": "$59.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/cinturon-para-mujer-628-cdsx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/cinturon-para-mujer-628-cdsx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2290673/Correa-CDSXML-MIEL_1.png?v=639258898471300000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA DANA",
+        "precio_oferta": "$79.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-dana-32r5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-dana-32r5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2249744/Calzado-32R5CB-COMBINADO_1.png?v=639168888990100000",
+        "fecha": "2026-12-11 11:06:38"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "CORREA PARA NIÑO ROSS",
+        "precio_oferta": "$25.000 COP",
+        "descuento_percent": 72,
+        "url_product": "https://www.bosi.com.co/correa-para-nino-ross-06sw/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/correa-para-nino-ross-06sw/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2266159/Correa-06SWCB-COMBINADO_1.png?v=639216198618030000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS COLEGIALES PARA NIÑO DROIT",
+        "precio_oferta": "$53.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.bosi.com.co/zapatos-colegiales-para-nino-droit-401z/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-colegiales-para-nino-droit-401z/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343693/Colegial-401ZNG-NEGRO_1.png?v=639299998373770000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑA AMAKI",
+        "precio_oferta": "$159.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-nina-amaki-014j/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nina-amaki-014j/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2265602/Calzado-014JML-MIEL_1.png?v=639216183792370000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA GLOWIN",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 65,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-glowin-32lh/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-glowin-32lh/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2267041/Calzado-32LHCB-COMBINADO_1.png?v=639216220709070000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MEDIAS CON SUELA PARA BEBÉ LUV",
+        "precio_oferta": "$27.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/medias-con-suela-para-bebe-luv-05ga/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/medias-con-suela-para-bebe-luv-05ga/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275382/Medias-05GARS-ROSADO_1.png?v=639246407461170000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MEDIAS CON SUELA PARA BEBÉ SKY",
+        "precio_oferta": "$27.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/medias-con-suela-para-bebe-sky-05f9/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/medias-con-suela-para-bebe-sky-05f9/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275357/Medias-05F9AZ-AZUL_1.png?v=639246406855530000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS TIPO BOTA PARA HOMBRE GERIC",
+        "precio_oferta": "$211.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/tenis-tipo-bota-para-hombre-geric-bkuo/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-tipo-bota-para-hombre-geric-bkuo/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2286325/Calzado-BKUOBL-BLANCO_1.png?v=639258871905030000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS PARA MUJER JANET",
+        "precio_oferta": "$154.360 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/zapatos-para-mujer-janet-zd5d/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-para-mujer-janet-zd5d/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2300593/Calzado-ZD5DAZ-AZUL_1.png?v=639258964188300000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑA MOANA",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.bosi.com.co/botas-para-nina-moana-014r/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nina-moana-014r/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2265674/Calzado-014RAZ-AZUL_1.png?v=639216185745730000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "GUAYOS SALAH PARA NIÑOS PASTO SINTÉTICO",
+        "precio_oferta": "$94.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/guayos-salah-para-ninos-pasto-sintetico-41ph/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/guayos-salah-para-ninos-pasto-sintetico-41ph/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2351250/Calzado-41PHBA-BLxAZ_1.png?v=639311526141470000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA PAMELLIA",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-pamellia-32mh/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-pamellia-32mh/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2267331/Calzado-32MHAZ-AZUL_1.png?v=639216228463670000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS PARA BEBÉ GRIFFIN",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.bosi.com.co/zapatos-para-bebe-griffin-22bq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-para-bebe-griffin-22bq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2266322/Calzado-22BQBA-BLxAZ_1.png?v=639216203272230000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑA LORIEN",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.bosi.com.co/botas-para-nina-lorien-22b1/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nina-lorien-22b1/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2266171/Calzado-22B1RS-ROSADO_1.png?v=639216199393730000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA LLUVIA DE NIÑA KIERA",
+        "precio_oferta": "$50.000 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.bosi.com.co/botas-para-lluvia-de-nina-kiera-0130/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-lluvia-de-nina-kiera-0130/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2338344/Calzado-0130RS-ROSADO_1.png?v=639281101108870000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA MUJER CARIOT",
+        "precio_oferta": "$134.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-mujer-cariot-zpfs/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-mujer-cariot-zpfs/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2326303/Calzado-ZPFSEU-NUDE_1.png?v=639259098892770000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA SAKI",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-saki-32pt/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-saki-32pt/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2350837/Calzado-32PTRS-ROSADO_1.png?v=639311522050500000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA NADIRA",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-nadira-32oj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-nadira-32oj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2350607/Calzado-32OJCB-COMBINADO_1.png?v=639311519992170000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS CASUALES PARA HOMBRE CONRAD",
+        "precio_oferta": "$249.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/zapatos-casuales-para-hombre-conrad-zmuf/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-casuales-para-hombre-conrad-zmuf/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2314727/Calzado-ZMUFCN-CANELA_1.png?v=639259038535100000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA HOMBRE LAIAM",
+        "precio_oferta": "$179.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-hombre-laiam-zmsx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-hombre-laiam-zmsx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2312692/Calzado-ZMSXGR-GRIS_1.png?v=639259028004370000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA MUJER LEIA",
+        "precio_oferta": "$184.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-mujer-leia-zpc1/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-mujer-leia-zpc1/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2321718/Calzado-ZPC1BG-BEIGE_1.png?v=639259074527570000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA HOMBRE COWAN",
+        "precio_oferta": "$164.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-hombre-cowan-zmo0/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-hombre-cowan-zmo0/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2306183/Calzado-ZMO0AZ-AZUL_1.png?v=639258993808570000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA TANSY",
+        "precio_oferta": "$129.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-tansy-32p3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-tansy-32p3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2350802/Calzado-32P3CB-COMBINADO_1.png?v=639311521625400000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA MUJER NATHIFA",
+        "precio_oferta": "$324.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-mujer-nathifa-bf5i/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-mujer-nathifa-bf5i/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2283391/Calzado-BF5ICN-CANELA_1.png?v=639258855085230000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS TIPO BOTÍN PARA NIÑA LITA",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-tipo-botin-para-nina-lita-015f/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-tipo-botin-para-nina-lita-015f/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2217063/Calzado-015FCB-COMBINADO_1.png?v=639090268019930000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS CASUALES PARA HOMBRE TRIDENTE",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/zapatos-casuales-para-hombre-tridente-zmuq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-casuales-para-hombre-tridente-zmuq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2315422/Calzado-ZMUQNG-NEGRO_1.png?v=639259042340970000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA HOMBRE BIZENCIO",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-hombre-bizencio-zmr8/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-hombre-bizencio-zmr8/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2309862/Calzado-ZMR8AZ-AZUL_1.png?v=639259012827030000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO IBAI",
+        "precio_oferta": "$134.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-ibai-41qp/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-ibai-41qp/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2351565/Calzado-41QPZB-AZxBL_1.png?v=639311528698470000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA MUNIR",
+        "precio_oferta": "$129.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-munir-32n6/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-munir-32n6/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343313/Calzado-32N6BH-BLXPL_1.png?v=639299994665330000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO TRAVERS",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-travers-41rc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-travers-41rc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2351635/Calzado-41RCAZ-AZUL_1.png?v=639311529467070000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA HOMBRE ZOFF",
+        "precio_oferta": "$219.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-hombre-zoff-bkvq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-hombre-zoff-bkvq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2287210/Calzado-BKVQML-MIEL_1.png?v=639258876289230000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA BRIE",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-brie-32nt/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-brie-32nt/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343398/Calzado-32NTDR-DORADO_1.png?v=639299995574870000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA AISHA",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-aisha-32np/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-aisha-32np/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2112766/Calzado-32NPBL-BLANCO_1.jpg?v=638781694443170000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA NOVA",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-nova-32mx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-nova-32mx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275740/Calzado-32MXCB-COMBINADO_1.png?v=639246414529870000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA NANY",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-nany-32l7/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-nany-32l7/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2350252/Calzado-32L7BG-BEIGE_1.png?v=639311516191200000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA HOMBRE GANNET",
+        "precio_oferta": "$249.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-hombre-gannet-zmqj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-hombre-gannet-zmqj/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2308759/Calzado-ZMQJBL-BLANCO_1.png?v=639259007191800000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA FELISA",
+        "precio_oferta": "$79.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-felisa-32mp/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-felisa-32mp/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2350502/Calzado-32MPAZ-AZUL_1.png?v=639311519051300000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA CRYSTAL",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-crystal-32l2/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-crystal-32l2/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275610/Calzado-32L2BL-BLANCO_1.png?v=639246412035530000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA HOMBRE RICKMAN",
+        "precio_oferta": "$174.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-hombre-rickman-zmo3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-hombre-rickman-zmo3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2306393/Calzado-ZMO3BL-BLANCO_1.png?v=639258994917930000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MOCASINES PARA HOMBRE PIATEK",
+        "precio_oferta": "$239.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/mocasines-para-hombre-piatek-zmpg/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/mocasines-para-hombre-piatek-zmpg/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2307389/Calzado-ZMPGAZ-AZUL_1.png?v=639259000143500000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA HAIMI",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-haimi-32ok/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-haimi-32ok/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2178782/Calzado-32OKAZ-AZUL_1.png?v=638979575844470000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA MEGAN",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-megan-32o4/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-megan-32o4/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343438/Calzado-32O4PA-PLATA_1.png?v=639299996045530000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO BARLET",
+        "precio_oferta": "$124.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-barlet-41qy/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-barlet-41qy/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2344439/Calzado-41QYBV-BLxVD_1.png?v=639300007041770000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO ANGUS",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-angus-41pu/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-angus-41pu/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2133906/Calzado-41PUCB-COMBINADO_1.jpg?v=638846654494730000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "ZAPATOS PARA NIÑA JEWEL",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/zapatos-para-nina-jewel-32nx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/zapatos-para-nina-jewel-32nx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2130318/Calzado-32NXBR-BLxRS_1.jpg?v=638839549281930000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑO CYRUS",
+        "precio_oferta": "$39.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nino-cyrus-41p3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nino-cyrus-41p3/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343823/Calzado-41P3AZ-AZUL_1.png?v=639300000214230000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA LIZZY",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-lizzy-32nu/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-lizzy-32nu/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2112931/Calzado-32NUCB-COMBINADO_1.jpg?v=638781697028400000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA MUJER TIGRIS",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-mujer-tigris-zpaa/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-mujer-tigris-zpaa/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2319693/Calzado-ZPAAB5-TAUPE_1.png?v=639259064032430000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑO ATLAS",
+        "precio_oferta": "$129.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-nino-atlas-021b/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nino-atlas-021b/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343008/Calzado-021BAZ-AZUL_1.png?v=639299991197900000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA LLUVIA DE NIÑA MELY",
+        "precio_oferta": "$79.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-lluvia-de-nina-mely-014a/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-lluvia-de-nina-mely-014a/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2342918/Calzado-014ARS-ROSADO_1.png?v=639299990097500000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO REGGIE",
+        "precio_oferta": "$134.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-reggie-41jx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-reggie-41jx/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343698/Calzado-41JXAZ-AZUL_1.png?v=639299998536270000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO YEN",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-yen-41r7/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-yen-41r7/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2239403/Calzado-41R7GR-GRIS_1.png?v=639155761110330000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MOCASINES PARA NIÑO SERGE",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/mocasines-para-nino-serge-41pq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/mocasines-para-nino-serge-41pq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2344404/Calzado-41PQML-MIEL_1.png?v=639300006632670000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "MOCASINES PARA NIÑO MEDEL",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/mocasines-para-nino-medel-41pp/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/mocasines-para-nino-medel-41pp/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2344369/Calzado-41PPNG-NEGRO_1.png?v=639300006218070000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO AZIEL",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-aziel-41qq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-aziel-41qq/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2211231/Calzado-41QQAZ-AZUL_1.png?v=639082342846330000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA FIORI",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-fiori-32pg/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-fiori-32pg/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2191258/Calzado-32PGCB-COMBINADO_1.png?v=639026143178430000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA LINUS",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-linus-32ol/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-linus-32ol/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2178852/Calzado-32OLNG-NEGRO_1.png?v=638979576651800000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BOTAS PARA NIÑA NALANI",
+        "precio_oferta": "$164.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/botas-para-nina-nalani-015j/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/botas-para-nina-nalani-015j/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2342978/Calzado-015JCB-COMBINADO_1.png?v=639299990713900000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO BRENDEN",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-brenden-41re/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-brenden-41re/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2171577/Calzado-41REAZ-AZUL_1.png?v=638965900516800000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA IVY",
+        "precio_oferta": "$79.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-ivy-32oz/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-ivy-32oz/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275855/Calzado-32OZCB-COMBINADO_1.png?v=639246416265200000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "BALETAS PARA NIÑA NERISSA",
+        "precio_oferta": "$104.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/baletas-para-nina-nerissa-32or/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/baletas-para-nina-nerissa-32or/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343563/Calzado-32ORNG-NEGRO_1.png?v=639299997281500000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA TRINITY",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-trinity-32o5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-trinity-32o5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275785/Calzado-32O5BL-BLANCO_1.png?v=639246415239130000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA BELLAMI",
+        "precio_oferta": "$139.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-bellami-32om/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-bellami-32om/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343498/Calzado-32OMCB-COMBINADO_1.png?v=639299996635500000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑA LINELI",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-para-nina-lineli-32l5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nina-lineli-32l5/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2116342/Calzado-32L5CB-COMBINADO_1.jpg?v=638814550426470000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS PARA NIÑO NEBEN",
+        "precio_oferta": "$80.000 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.bosi.com.co/tenis-para-nino-neben-41oy/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-para-nino-neben-41oy/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2343733/Calzado-41OYAZ-AZUL_1.png?v=639299999316830000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "SANDALIAS PARA NIÑA SPEARS",
+        "precio_oferta": "$89.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/sandalias-para-nina-spears-32k0/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/sandalias-para-nina-spears-32k0/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2275568/Calzado-32K0PA-PLATA_1.png?v=639246411351500000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
+        "comercio": "Bosi",
+        "titulo": "TENIS TIPO BOTA PARA NIÑO DANIKE",
+        "precio_oferta": "$129.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.bosi.com.co/tenis-tipo-bota-para-nino-danike-021i/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.bosi.com.co/tenis-tipo-bota-para-nino-danike-021i/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2184642/Calzado-021IBL-BLANCO_1.png?v=638997677448300000",
+        "fecha": "2026-12-11 11:06:37"
+    },
+    {
         "comercio": "Patprimo",
         "titulo": "Blusa Estampada Corte Amplio Mujer Curvy",
         "precio_oferta": "$64.950 COP",
@@ -3868,1135 +4998,5 @@
         "url_final": "https://www.olimpica.com/lanzador-de-dardos-xshot-demon-slayer-menace-8-dardos-1002375278/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1791262/image-2c91761ef0b94977b1a0c564336f948c.jpg?v=638774924559000000",
         "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador Agua X-Shot Skins Nano Fast Fill Infierno",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-agua-x-shot-skins-nano-fast-fill-infierno-1002365410/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-agua-x-shot-skins-nano-fast-fill-infierno-1002365410/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1593044/image-fc5bdb710db24da4a0360fb13eb5d9cd.jpg?v=638676502285270000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador Agua X-Shot Skins  Nano Fast Fill Hydra",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-agua-x-shot-skins--nano-fast-fill-hydra-1002364321/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-agua-x-shot-skins--nano-fast-fill-hydra-1002364321/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1585628/image-d54da59557eb4baa9baa7cef01c2aa59.jpg?v=638670467844200000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura De Accion Deluxe Eevee 7Cm Color Metalico - Pokemon",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-de-accion-deluxe-eevee-7cm-color-metalico---pokemon-1002364238/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-de-accion-deluxe-eevee-7cm-color-metalico---pokemon-1002364238/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1584904/image-21c7241da2d842e29248c509119fb58d.jpg?v=638670403356530000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Conjunto Mujer Negro Mp 156",
-        "precio_oferta": "$60.000 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/conjunto-mujer-negro-mp-156-1002360427/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/conjunto-mujer-negro-mp-156-1002360427/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1547537/image-3b6b8ce7347c4deea19a34c942e01219.jpg?v=638653942431230000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Monster Truck Sorpresa Smashers",
-        "precio_oferta": "$79.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/monster-truck-sorpresa-smashers-1002359744/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/monster-truck-sorpresa-smashers-1002359744/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1538582/image-0c13f980d048416fa91c7d5bf96cc4ba.jpg?v=638652908810970000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Joyas Sorpresa Pinky Promise x 8 Unds",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/joyas-sorpresa-pinky-promise-x-8-unds-1002359732/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/joyas-sorpresa-pinky-promise-x-8-unds-1002359732/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1538506/image-732600e134ec479d918266195fcae6a4.jpg?v=638652906532230000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Pullback 13 Cm Hot Wheels",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002359656/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002359656/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1537719/image-617e35f63ea3474b9dc53409d37c0b5c.jpg?v=638652343298400000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figuras Pokemon Juguete Batalla Mini 7.5Cm Weavile",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figuras-pokemon-juguete-batalla-mini-7-5cm-weavile-1002353846/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figuras-pokemon-juguete-batalla-mini-7-5cm-weavile-1002353846/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1493125/image-ad856bde886041fa8eaf6cec3faf1770.jpg?v=638635796533800000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figuras Pokemon Juguete Batalla Mini 7.5Cm Primeape",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figuras-pokemon-juguete-batalla-mini-7-5cm-primeape-1002353819/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figuras-pokemon-juguete-batalla-mini-7-5cm-primeape-1002353819/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1492894/image-09d667e5e0fa4a92aa5500608ce4c715.jpg?v=638635768691570000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figuras Pokemon Juguete Batalla Mini 5Cm Pikachu & Lechonk",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figuras-pokemon-juguete-batalla-mini-5cm-pikachu---lechonk-1002353763/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figuras-pokemon-juguete-batalla-mini-5cm-pikachu---lechonk-1002353763/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1492410/image-6419abd7aa374e82b050c6dc26f97f13.jpg?v=638635042805570000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador De Dardos Flux Jurassic - XShot",
-        "precio_oferta": "$29.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-dardos-flux-jurassic---xshot-1002353693/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-dardos-flux-jurassic---xshot-1002353693/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1491773/image-d248016472b34d4e8e9c559df421f245.jpg?v=638634995766070000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Pullback 13 Cm Hot Wheels",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353435/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353435/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489985/image-a018751388d7427582052cf7512eda4b.jpg?v=638628951460400000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Pullback 13 Cm Hot Wheels",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353431/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353431/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489954/image-adbd5de594034d2cbe3e96935e2397a2.jpg?v=638628950187400000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Pullback 13 Cm Hot Wheels",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353422/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353422/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489921/image-d4a3ec3091dd4da4907df5a8bd2688ce.jpg?v=638628942824600000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propio Helicóptero Black+Decker",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propio-helicoptero-black-decker-1002353384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propio-helicoptero-black-decker-1002353384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489790/image-f14a9a4257934b138810725258902123.jpg?v=638628918854200000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propio Carro Black+Decker",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propio-carro-black-decker-1002353382/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propio-carro-black-decker-1002353382/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489776/image-b810afd39fac4ed0b294887161a2d98c.jpg?v=638628918439470000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propio Carro De Carreras Black+Decker",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propio-carro-de-carreras-black-decker-1002353381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propio-carro-de-carreras-black-decker-1002353381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489775/image-dc524ae597ae44e781536d8ccb906adf.jpg?v=638628918308370000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propio Avión Black+Decker",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propio-avion-black-decker-1002353378/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propio-avion-black-decker-1002353378/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489755/image-a697b3638900486a893c970b098c4ecc.jpg?v=638628917542800000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Excavadora y Mezcladora Littles Tikes 2 en 1",
-        "precio_oferta": "$59.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/excavadora-y-mezcladora-littles-tikes-2-en-1-1002353377/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/excavadora-y-mezcladora-littles-tikes-2-en-1-1002353377/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489748/image-e945cbb0f29b40529b195f0814222513.jpg?v=638628917393970000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propia Moto Black+Decker",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propia-moto-black-decker-1002353375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propia-moto-black-decker-1002353375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489741/image-619426d2f9a34d3ebecea02ae156d932.jpg?v=638628916797800000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propia Cuatrimoto Black+Decker",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propia-cuatrimoto-black-decker-1002353373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propia-cuatrimoto-black-decker-1002353373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489725/image-fe07e24927304678ac57b60840a48e62.jpg?v=638628916197130000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Accesorios para el Cabello Toy Logic",
-        "precio_oferta": "$34.360 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-accesorios-para-el-cabello-toy-logic-1002353369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-accesorios-para-el-cabello-toy-logic-1002353369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489711/image-1f8321652bb34393a202d483eb0f2afc.jpg?v=638628914754730000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Joyero Tipo Maleta con Espejo 2 en 1 Toy Logic",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/joyero-tipo-maleta-con-espejo-2-en-1-toy-logic-1002353368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/joyero-tipo-maleta-con-espejo-2-en-1-toy-logic-1002353368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489703/image-f213d6b48d2f43b5a92239e2faf8c013.jpg?v=638628914582370000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Construccion 23 Piezas Builder Deluxe Toy Logic",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-construccion-23-piezas-builder-deluxe-toy-logic-1002353242/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-construccion-23-piezas-builder-deluxe-toy-logic-1002353242/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489005/image-889b28cc1e4c4b28804cde19eb67f873.jpg?v=638627494778630000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Dálmata Sprint Pull Along con Sonido",
-        "precio_oferta": "$63.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-dalmata-sprint-pull-along-con-sonido-1002353230/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-dalmata-sprint-pull-along-con-sonido-1002353230/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1488939/image-c35963dfae49497cb68bf771d6feede5.jpg?v=638627473589870000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mascotas Super Cute Sirenas",
-        "precio_oferta": "$51.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/mascotas-super-cute-sirenas-1002352809/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mascotas-super-cute-sirenas-1002352809/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1486168/image-91591ecfe09e430c96a831f8989ac04c.jpg?v=638618460501900000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set De Cocina 8 Piezas Barbie",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-cocina-8-piezas-barbie-1002352786/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-cocina-8-piezas-barbie-1002352786/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1486066/image-34b52dd33a6241f28578c5e9dc7b84e3.jpg?v=638618446541700000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods DC Mujer Maravilla Super Friends",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-dc-mujer-maravilla-super-friends-1002352727/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-dc-mujer-maravilla-super-friends-1002352727/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485739/image-9fedec6a3e9f409b8a2327ac1d75daac.jpg?v=638618389595470000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods DC Superman Super Friends",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-dc-superman-super-friends-1002352724/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-dc-superman-super-friends-1002352724/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485716/image-d15098fade734ca69a2d75d697e23d9a.jpg?v=638618389157970000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Disney Buzz Lightyear Toy Story",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-disney-buzz-lightyear-toy-story-1002352723/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-disney-buzz-lightyear-toy-story-1002352723/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485712/image-d4b2dfd938924f9a83381bbed386ec06.jpg?v=638618388972570000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Disney Simba El Rey León",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-disney-simba-el-rey-leon-1002352720/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-disney-simba-el-rey-leon-1002352720/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485692/image-5cbe9091f5b94292a883c588bd90e2cb.jpg?v=638618388472670000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Disney Woody Toy Story",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-disney-woody-toy-story-1002352718/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-disney-woody-toy-story-1002352718/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485679/image-312787ce2da84664ac62369b72bb377d.jpg?v=638618388203370000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods DC Batman Super Friends",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-dc-batman-super-friends-1002352717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-dc-batman-super-friends-1002352717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485670/image-0fdedb65829b4d46931087abaf60f5f9.jpg?v=638618388003000000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Harry Potter Snape",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-harry-potter-snape-1002352715/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-harry-potter-snape-1002352715/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485659/image-0666b8b929664270b97a26dca430ff43.jpg?v=638618387611600000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Marvel Iron Man",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-marvel-iron-man-1002352713/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-marvel-iron-man-1002352713/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485646/image-c500f3913d9f46578e8c606c52c86da2.jpg?v=638618387210700000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods DC Joker Super Friends",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-dc-joker-super-friends-1002352711/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-dc-joker-super-friends-1002352711/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485633/image-f13cacb1d13c41b5865fdefdba96070d.jpg?v=638618386850770000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Marvel Black Widow",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-marvel-black-widow-1002352710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-marvel-black-widow-1002352710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485623/image-7a96509aa775486d8f6fd40995eae00a.jpg?v=638618386615970000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Marvel Groot",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-marvel-groot-1002352708/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-marvel-groot-1002352708/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485615/image-5b2014ed34654b2ea4ae8850170bd051.jpg?v=638618386442830000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Marvel Rocket Raccoon",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-marvel-rocket-raccoon-1002352707/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-marvel-rocket-raccoon-1002352707/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485607/image-95ee2abef83b40349a34064a3c160d1e.jpg?v=638618386014100000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Marvel Vision",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-marvel-vision-1002352703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-marvel-vision-1002352703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485585/image-966fd84505684defbb8e32bac50696d7.jpg?v=638618384909500000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador Agua Fast Fill Micro X-Shot",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-agua-fast-fill-micro-x-shot-1002400426/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-agua-fast-fill-micro-x-shot-1002400426/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2325127/image-7c2301fe101d474ab615edc4dfa02aff.jpg?v=639003731849270000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Jirafa de Equilibrio 12 Piezas Apilables King Games",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/jirafa-de-equilibrio-12-piezas-apilables-king-games-1002408354/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/jirafa-de-equilibrio-12-piezas-apilables-king-games-1002408354/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412443/image-95026b3d50c841d6b2e599f1bf04d8a9.jpg?v=639174021109730000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Escaleras y Serpientes 3D con Dado y Fichas King Games",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/escaleras-y-serpientes-3d-con-dado-y-fichas-king-games-1002408353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/escaleras-y-serpientes-3d-con-dado-y-fichas-king-games-1002408353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412440/image-3f407979b5594c02a71f235fcb36155e.jpg?v=639174020938230000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Dibujo con Gafas Pizarra y Marcadores King Games",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/dibujo-con-gafas-pizarra-y-marcadores-king-games-1002408351/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/dibujo-con-gafas-pizarra-y-marcadores-king-games-1002408351/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412426/image-2e5a83b4e81c4577a3e8a1de817d9cbb.jpg?v=639174013983300000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Adivinanzas con Diademas 72 Cartas y Reloj King Games",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/adivinanzas-con-diademas-72-cartas-y-reloj-king-games-1002408350/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/adivinanzas-con-diademas-72-cartas-y-reloj-king-games-1002408350/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412422/image-68992a39de4d4620ba029aae1f90cbd3.jpg?v=639174013581830000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Adivina el Personaje Tableros y Cartas King Games",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/adivina-el-personaje-tableros-y-cartas-king-games-1002408349/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/adivina-el-personaje-tableros-y-cartas-king-games-1002408349/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412420/image-856fa88b6314421e94dbd0644478c50b.jpg?v=639174013349270000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Futbolín Mini Kings Games Juego de Fútbol de Mesa para 2 Jugadores",
-        "precio_oferta": "$55.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/futbolin-mini-kings-games-juego-de-futbol-de-mesa-para-2-jugadores-1002408345/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/futbolin-mini-kings-games-juego-de-futbol-de-mesa-para-2-jugadores-1002408345/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412398/image-2cda3f87207d4cb79809eaa630e1fb6e.jpg?v=639174003401100000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Sakura Haruno Serie Naruto",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-sakura-haruno-serie-naruto-1002408323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-sakura-haruno-serie-naruto-1002408323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412189/image-d0bff3993c064a2d845cbdffc7b4c1e9.jpg?v=639173903289500000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Naruto",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-naruto-1002408322/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-naruto-1002408322/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412180/image-b48898f1036b45579947f922bf0bee16.jpg?v=639173901205030000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Goody Addams Serie Merlina",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-goody-addams-serie-merlina-1002408318/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-goody-addams-serie-merlina-1002408318/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412154/image-2d988192bf3b4ddc93ff612680c01b33.jpg?v=639173898326130000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Jesse Pinkman Serie Breaking Bad",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-jesse-pinkman-serie-breaking-bad-1002408317/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-jesse-pinkman-serie-breaking-bad-1002408317/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412147/image-d32e91163e574cb2b5375c08d11e4c40.jpg?v=639173897868730000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Set de 4 Figuras Coleccionables Naruto",
-        "precio_oferta": "$71.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-set-de-4-figuras-coleccionables-naruto-1002408316/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-set-de-4-figuras-coleccionables-naruto-1002408316/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412140/image-29e0df40e35441de82a31e423e89cfeb.jpg?v=639173895956700000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Kakashi Serie Naruto",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-kakashi-serie-naruto-1002408315/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-kakashi-serie-naruto-1002408315/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412136/image-9670b93d18a44fa7baf75c1d46d9eb47.jpg?v=639173895316370000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Luffy Serie One Piece",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-luffy-serie-one-piece-1002408314/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-luffy-serie-one-piece-1002408314/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412124/image-59b8c191af8b457db55b14c527e85ac1.jpg?v=639173894844270000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Dinosaurio Carnotauro Realidad Aumentada Tobogama",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/dinosaurio-carnotauro-realidad-aumentada-tobogama-1002408252/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/dinosaurio-carnotauro-realidad-aumentada-tobogama-1002408252/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411787/image-877eb9bdade549dda27b530274fea944.jpg?v=639173337758000000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Dinosaurio Velociraptor Realidad Aumentada Tobogama",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/dinosaurio-velociraptor-realidad-aumentada-tobogama-1002408251/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/dinosaurio-velociraptor-realidad-aumentada-tobogama-1002408251/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411782/image-2dfffa9344ba46188a5d03aa2a906247.jpg?v=639173336957600000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Dinosaurio Espinosaurio Realidad Aumentada Tobogama",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/dinosaurio-espinosaurio-realidad-aumentada-tobogama-1002408250/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/dinosaurio-espinosaurio-realidad-aumentada-tobogama-1002408250/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411780/image-ecead2ba2091473ebfd16cf77a068959.jpg?v=639173335483500000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bloques de Construcción CaDA STEM Carro Deportivo de Carreras Azul",
-        "precio_oferta": "$67.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bloques-de-construccion-cada-stem-carro-deportivo-de-carreras-azul-1002408248/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bloques-de-construccion-cada-stem-carro-deportivo-de-carreras-azul-1002408248/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411769/image-5f2598420bf54210b59d7b9128065dc9.jpg?v=639173332894900000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bloques de Construcción CaDA Carro Deportivo de Carreras Rojo con Control Remoto y App",
-        "precio_oferta": "$67.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bloques-de-construccion-cada-carro-deportivo-de-carreras-rojo-con-control-remoto-y-app-1002408244/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bloques-de-construccion-cada-carro-deportivo-de-carreras-rojo-con-control-remoto-y-app-1002408244/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411742/image-1d2277dfabe34779ae0beb63ee0a9f5b.jpg?v=639173244485330000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bloques de Construcción CaDA Vehículo Citroen 2CV",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bloques-de-construccion-cada-vehiculo-citroen-2cv-1002408243/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bloques-de-construccion-cada-vehiculo-citroen-2cv-1002408243/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411736/image-b4231383749b4acd9b53557cca3769f5.jpg?v=639173244480030000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Muñeca Bebé Dulces Sueños Sweet Baby",
-        "precio_oferta": "$55.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-muñeca-bebe-dulces-sueños-sweet-baby-1002408223/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-muñeca-bebe-dulces-sueños-sweet-baby-1002408223/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411546/image-aeab2a5b080e4d77b9e40fac12f6beac.jpg?v=639173227445200000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Muñeca Bebé Silla para Comer Sweet Baby",
-        "precio_oferta": "$55.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-muñeca-bebe-silla-para-comer-sweet-baby-1002408222/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-muñeca-bebe-silla-para-comer-sweet-baby-1002408222/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411543/image-dbed48d3398f49bd89d72fa38fccab94.jpg?v=639173227439630000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Balón de Fútbol N5 D-WIN World Game Azul con Caja",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/balon-de-futbol-n5-d-win-world-game-azul-con-caja-1002407454/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/balon-de-futbol-n5-d-win-world-game-azul-con-caja-1002407454/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2407155/image-b22697e5c342453abac0307378ed44d7.jpg?v=639165423164730000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Balón de Volleyball N5 D-WIN Champion Game Azul con Caja",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/balon-de-volleyball-n5-d-win-champion-game-azul-con-caja-1002407453/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/balon-de-volleyball-n5-d-win-champion-game-azul-con-caja-1002407453/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2407148/image-7e539aa8a3a746b59d458437bb9f08ea.jpg?v=639165423152030000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Rummy Clásico 106 Fichas con Bases King Games",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/rummy-clasico-106-fichas-con-bases-king-games-1002407397/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/rummy-clasico-106-fichas-con-bases-king-games-1002407397/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2406850/image-1fbb1f09654d4e81ae52df2f0f90e519.jpg?v=639162718242200000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Arena Astronauta con Maletin Space Monkey Doh",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-arena-astronauta-con-maletin-space-monkey-doh-1002407320/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-arena-astronauta-con-maletin-space-monkey-doh-1002407320/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2406103/image-fe44be72b8144218a5d9210214282ffe.jpg?v=639160973447900000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Bloques Carro de Carreras F1 Blanco Blox",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-bloques-carro-de-carreras-f1-blanco-blox-1002407319/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-bloques-carro-de-carreras-f1-blanco-blox-1002407319/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2406099/image-04745d3a59224383a7b47473049e2162.jpg?v=639160973438530000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Tapete de Destreza con Ruleta de Colores King Games",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/tapete-de-destreza-con-ruleta-de-colores-king-games-1002407254/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/tapete-de-destreza-con-ruleta-de-colores-king-games-1002407254/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2405242/image-78f5b977d15e4fce9b98f815c4f62ca7.jpg?v=639158350235030000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Bloques Cuerpo de Bomberos Blox",
-        "precio_oferta": "$43.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-bloques-cuerpo-de-bomberos-blox-1002407250/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-bloques-cuerpo-de-bomberos-blox-1002407250/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2405225/image-35b0fbc2871a46a487d7fa3f59cf6f1e.jpg?v=639158347847230000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Coleccionable Minix Mastantuono Argentina 12Cm World Cup",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-coleccionable-minix-mastantuono-argentina-12cm-world-cup-1002405374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-coleccionable-minix-mastantuono-argentina-12cm-world-cup-1002405374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2386832/image-2d7fa6aed53740dd8e5155b7497bceae.jpg?v=639124031915130000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Merlina Serie Wednesday",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-merlina-serie-wednesday-1002404655/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-merlina-serie-wednesday-1002404655/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2379120/image-cf0305113755402d927e294a6d248e56.jpg?v=639105181349230000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Minix Figura Coleccionable Naruto Saga Mode",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/minix-figura-coleccionable-naruto-saga-mode-1002404647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/minix-figura-coleccionable-naruto-saga-mode-1002404647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2379072/image-7c63394c9ed743f58e98176d1c14b4ad.jpg?v=639105178999900000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "colchon Pocket Advance king",
-        "precio_oferta": "$2.655.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-pocket-advance-king-1002402994/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-pocket-advance-king-1002402994/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497404/Advance.png?v=639280203572000000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "colchon Pocket Advance Semidoble",
-        "precio_oferta": "$1.759.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-pocket-advance-semidoble-1002402993/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-pocket-advance-semidoble-1002402993/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497374/Advance.png?v=639280199906330000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "colchon Pocket Advance Doble",
-        "precio_oferta": "$1.935.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-pocket-advance-doble-1002402989/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-pocket-advance-doble-1002402989/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497417/Advance.png?v=639280205387400000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador De Dardos Xshot Dread Demon Slayer 12 Dardos",
-        "precio_oferta": "$63.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-dardos-xshot-dread-demon-slayer-12-dardos-1002400420/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-dardos-xshot-dread-demon-slayer-12-dardos-1002400420/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2325064/image-df29e7be13494392879d55aff02bcc4e.jpg?v=639003723049500000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador Agua X-Shot Skins  Nano Fast Fill Jungle Camo",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-agua-x-shot-skins--nano-fast-fill-jungle-camo-1002400419/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-agua-x-shot-skins--nano-fast-fill-jungle-camo-1002400419/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2325054/image-1439502f6f0b48fda4886557de90be9c.jpg?v=639003722346270000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchon Rollu Doble  - Essenza",
-        "precio_oferta": "$1.341.120 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-rollu-doble----essenza-1002400359/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-rollu-doble----essenza-1002400359/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497578/Rollu.jpg?v=639280234828770000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchon Rollu Sencillo - Essenza",
-        "precio_oferta": "$1.015.520 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-rollu-sencillo---essenza-1002400345/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-rollu-sencillo---essenza-1002400345/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497550/Rollu.jpg?v=639280231573600000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchon Rollu Semidoble  - Essenza",
-        "precio_oferta": "$1.159.120 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-rollu-semidoble----essenza-1002400331/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-rollu-semidoble----essenza-1002400331/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497564/Rollu.jpg?v=639280231905500000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchon Pocket Star Semidoble 1.20M - Essenza",
-        "precio_oferta": "$1.567.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-pocket-star-semidoble-1-20m---essenza-1002400314/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-pocket-star-semidoble-1-20m---essenza-1002400314/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497623/Star.png?v=639280238915100000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchon Medallon - Resorte Bonell 1.00M - Essenza",
-        "precio_oferta": "$1.175.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-medallon---resorte-bonell-1-00m---essenza-1002400313/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-medallon---resorte-bonell-1-00m---essenza-1002400313/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497508/Medallon.png?v=639280225733400000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchon Medallon - Resorte Bonell 1.20M - Essenza",
-        "precio_oferta": "$1.271.920 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-medallon---resorte-bonell-1-20m---essenza-1002400312/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-medallon---resorte-bonell-1-20m---essenza-1002400312/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2497523/Medallon.png?v=639280225968170000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Casa de Muñecas con Sala 2 Mascotas Muñeco y Accesorios",
-        "precio_oferta": "$39.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/casa-de-muñecas-con-sala-2-mascotas-muñeco-y-accesorios-1002386739/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/casa-de-muñecas-con-sala-2-mascotas-muñeco-y-accesorios-1002386739/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160861/image-99f9f8c1247949aa83cb71eed7e926a5.jpg?v=638919854220000000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeco Bebé Realista de 25 Cm con Ropa Tejida y Manta",
-        "precio_oferta": "$89.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeco-bebe-realista-de-25-cm-con-ropa-tejida-y-manta-1002386736/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeco-bebe-realista-de-25-cm-con-ropa-tejida-y-manta-1002386736/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160849/image-833d6144d2f742a9bfb25b3ffe814fd5.jpg?v=638919853969570000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Royal Prince King Arena - Essenza",
-        "precio_oferta": "$6.225.446 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-royal-prince-king-arena---essenza-1002400417/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-royal-prince-king-arena---essenza-1002400417/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390590/image-8129d32c1fe34a30b9558ae857903bd4.jpg?v=639130888355030000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Royal Prince King Gris Claro - Essenza",
-        "precio_oferta": "$6.225.446 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-royal-prince-king-gris-claro---essenza-1002400353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-royal-prince-king-gris-claro---essenza-1002400353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390696/image-9f8e7713a04747f4ad9604bc41df4b0c.jpg?v=639130893872070000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Royal Prince King Gris Oscuro - Essenza",
-        "precio_oferta": "$6.225.446 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-royal-prince-king-gris-oscuro---essenza-1002400323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-royal-prince-king-gris-oscuro---essenza-1002400323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390792/image-afb97e00b3a54b78a0b36326ebf9a181.jpg?v=639130901366900000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Pocket Star Doble Gris Claro - Essenza",
-        "precio_oferta": "$2.918.303 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-doble-gris-claro---essenza-1002400391/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-doble-gris-claro---essenza-1002400391/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2389976/Colchon-Pocket-Star.jpg?v=639130786015230000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Pocket Star Doble Gris Oscuro - Essenza",
-        "precio_oferta": "$2.918.303 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-doble-gris-oscuro---essenza-1002400377/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-doble-gris-oscuro---essenza-1002400377/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390004/Colchon-Pocket-Star.jpg?v=639130788437070000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Pocket Star Doble Arena - Essenza",
-        "precio_oferta": "$2.918.303 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-doble-arena---essenza-1002400328/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-doble-arena---essenza-1002400328/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2389920/image-dda3943b949a4c089b60f38709b90673.jpg?v=639130781303700000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Pocket Star King Arena - Essenza",
-        "precio_oferta": "$5.681.446 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-king-arena---essenza-1002400406/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-king-arena---essenza-1002400406/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390046/image-52ca1d14e5b541c19a7b5f657cdfecb1.jpg?v=639130791093630000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Pocket Star King Gris Oscuro - Essenza",
-        "precio_oferta": "$5.681.446 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-king-gris-oscuro---essenza-1002400380/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-king-gris-oscuro---essenza-1002400380/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390155/image-b004054988044e0da9cb8c938667aede.jpg?v=639130800973700000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Pocket Star King Gris Claro - Essenza",
-        "precio_oferta": "$5.681.446 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-king-gris-claro---essenza-1002400373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-king-gris-claro---essenza-1002400373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390101/image-41a6f9e073814241be557320e944a7a7.jpg?v=639130794917000000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeca Sweet Girl Chef con Accesorios de Cocina",
-        "precio_oferta": "$25.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeca-sweet-girl-chef-con-accesorios-de-cocina-1002386710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeca-sweet-girl-chef-con-accesorios-de-cocina-1002386710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160732/image-4643d7b3304d44bfb1803aaac0442990.jpg?v=638919849134930000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeca Minnie Bonnie con Accesorios",
-        "precio_oferta": "$8.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeca-minnie-bonnie-con-accesorios-1002386709/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeca-minnie-bonnie-con-accesorios-1002386709/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160730/image-1a9a31a7dfd94d4884ebf3efeee7f21a.jpg?v=638919848979530000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeca de Trapo 36 Cm con Vestido Rosa para Niñas",
-        "precio_oferta": "$25.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeca-de-trapo-36-cm-con-vestido-rosa-para-niñas-1002386706/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeca-de-trapo-36-cm-con-vestido-rosa-para-niñas-1002386706/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160721/image-fc3597ccd84b4852b9179cd93658fd25.jpg?v=638919848570430000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeca Bonnie Pink Veterinaria con Accesorios y Mascota",
-        "precio_oferta": "$21.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeca-bonnie-pink-veterinaria-con-accesorios-y-mascota-1002386705/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeca-bonnie-pink-veterinaria-con-accesorios-y-mascota-1002386705/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160719/image-5f19823aa1c2464c86f7da26b7e50f0b.jpg?v=638919848464730000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeca Bonnie Pink con Vestido de Copos de Nieve",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeca-bonnie-pink-con-vestido-de-copos-de-nieve-1002386704/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeca-bonnie-pink-con-vestido-de-copos-de-nieve-1002386704/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160717/image-d33037e9998340209516fd4f5a115fd3.jpg?v=638919848298700000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Muñeca Bailarina Articulada 34 Cm",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/muñeca-bailarina-articulada-34-cm-1002386702/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/muñeca-bailarina-articulada-34-cm-1002386702/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160714/image-fde52e774c60417a9a8a4b07c256f472.jpg?v=638919847741900000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Micrófono Musical para Bebés con Luces y Sonidos",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/microfono-musical-para-bebes-con-luces-y-sonidos-1002386696/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/microfono-musical-para-bebes-con-luces-y-sonidos-1002386696/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160693/image-0fae42212f494b82a40dda35db01dd84.jpg?v=638919846790230000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Pato Sonajero Balancín para Bebés Juguete Sensorial",
-        "precio_oferta": "$13.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/pato-sonajero-balancin-para-bebes-juguete-sensorial-1002386694/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/pato-sonajero-balancin-para-bebes-juguete-sensorial-1002386694/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160689/image-6c48d3570bfe403883d0669fce15710c.jpg?v=638919846462300000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Caminador Didáctico con Sonido, Luces y Pelotas",
-        "precio_oferta": "$51.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/caminador-didactico-con-sonido-luces-y-pelotas-1002386689/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/caminador-didactico-con-sonido-luces-y-pelotas-1002386689/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160676/image-42ee4c19c2a74470b0af7ef21ee23e38.jpg?v=638919845650570000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bola Sonajero para Bebés de Agarre Fácil y Material Flexible",
-        "precio_oferta": "$9.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bola-sonajero-para-bebes-de-agarre-facil-y-material-flexible-1002386688/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bola-sonajero-para-bebes-de-agarre-facil-y-material-flexible-1002386688/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160671/image-15e4c8a2b59946c888432ade51044b71.jpg?v=638919845515930000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Tazas Apilables para Bebés con Sonajero Incluido 10 Piezas",
-        "precio_oferta": "$29.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-tazas-apilables-para-bebes-con-sonajero-incluido-10-piezas-1002386682/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-tazas-apilables-para-bebes-con-sonajero-incluido-10-piezas-1002386682/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160646/image-3d2c08c46baa4f0f900c1e19df8eb3d4.jpg?v=638919844400670000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Juguetes Flotantes para el Baño Animalitos Coloridos",
-        "precio_oferta": "$21.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-juguetes-flotantes-para-el-baño-animalitos-coloridos-1002386681/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-juguetes-flotantes-para-el-baño-animalitos-coloridos-1002386681/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160645/image-2fd36622355f4c758257a0b8db48b606.jpg?v=638919844240200000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Bloques Didácticos Armatodo para Bebés Colores Vivos",
-        "precio_oferta": "$13.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-bloques-didacticos-armatodo-para-bebes-colores-vivos-1002386680/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-bloques-didacticos-armatodo-para-bebes-colores-vivos-1002386680/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160643/image-04ffb087bba2444182c730c3a6461755.jpg?v=638919844099800000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Patico de Juguete para Jalar con Ruedas para Bebés",
-        "precio_oferta": "$37.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/patico-de-juguete-para-jalar-con-ruedas-para-bebes-1002386669/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/patico-de-juguete-para-jalar-con-ruedas-para-bebes-1002386669/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160580/image-84c252b290ce459c848a3836ec676e93.jpg?v=638919842396730000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bloques de construcción Didácticos para Niños 53 Piezas",
-        "precio_oferta": "$27.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bloques-de-construccion-didacticos-para-niños-53-piezas-1002386655/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bloques-de-construccion-didacticos-para-niños-53-piezas-1002386655/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160529/image-2dd3b2ff87e64f328f541215d9ff13ca.jpg?v=638919839811800000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bloques Armatodo para Niños 45 Piezas de construcción",
-        "precio_oferta": "$42.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bloques-armatodo-para-niños-45-piezas-de-construccion-1002386654/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bloques-armatodo-para-niños-45-piezas-de-construccion-1002386654/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160527/image-c5c8f9471eac4971a81b8a2c7add1fd0.jpg?v=638919839625130000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Balanza Didáctica Infantil con Luces y Sonidos Juego Educativo",
-        "precio_oferta": "$53.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/balanza-didactica-infantil-con-luces-y-sonidos-juego-educativo-1002386653/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/balanza-didactica-infantil-con-luces-y-sonidos-juego-educativo-1002386653/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160524/image-c9ad50e5a8f94754a556fe3986200160.jpg?v=638919839439270000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mini Parlante Bluetooth para Ducha con Manos Libres Redlemon",
-        "precio_oferta": "$15.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/mini-parlante-bluetooth-para-ducha-con-manos-libres-redlemon-1002386650/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mini-parlante-bluetooth-para-ducha-con-manos-libres-redlemon-1002386650/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160511/image-7fd4cc482cf741bbb543881d6485bad6.jpg?v=638919838937970000",
-        "fecha": "2026-12-11 10:55:53"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mezclador de Música DJ para Niños con Sonidos y Luces",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/mezclador-de-musica-dj-para-niños-con-sonidos-y-luces-1002386649/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mezclador-de-musica-dj-para-niños-con-sonidos-y-luces-1002386649/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160508/image-79e502902db24a229f7f9b45b68d62d8.jpg?v=638919838729870000",
-        "fecha": "2026-12-11 10:55:53"
     }
 ]
