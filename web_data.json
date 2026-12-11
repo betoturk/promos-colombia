@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 14:13:19"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 14:13:19"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 14:13:19"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "MORRAL PORTA CASCO LID",
         "precio_oferta": "$99.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.patprimo.com/brasier-media-copa-en-encaje/30830029-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.patprimo.com/brasier-media-copa-en-encaje/30830029-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb445b54c/images/hi-res/2022-2023/Ropa-Para-Mujer-30830029-8650_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 14:06:15"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Blusa De Cuello Bote Y Manga Corta Mujer",
-        "precio_oferta": "$54.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.patprimo.com/blusa-de-cuello-bote-y-manga-corta-mujer/14128036-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/blusa-de-cuello-bote-y-manga-corta-mujer/14128036-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw9aa473cb/images/hi-res/modelo/Blusas-De-Mujer-Tallas-14-24-14128036-61348-1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 14:06:15"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Chaqueta Tip Blazer Clásico Para Mujer",
-        "precio_oferta": "$95.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.patprimo.com/chaqueta-tip-blazer-clasico-para-mujer/30080603-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/chaqueta-tip-blazer-clasico-para-mujer/30080603-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw37583c01/images/hi-res/modelo/Chaquetas-Para-Mujer-30080603-8254_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 14:06:15"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Pantalón de Punto Acanalado para Mujer",
-        "precio_oferta": "$71.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.patprimo.com/pantalon-de-punto-acanalado-para-mujer/30072033-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/pantalon-de-punto-acanalado-para-mujer/30072033-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwc3ae1dfc/images/hi-res/modelo/Pantalones-Para-Mujer-30072033-10225_1.jpg?sw=600&sh=720",
         "fecha": "2026-12-11 14:06:15"
     }
 ]
