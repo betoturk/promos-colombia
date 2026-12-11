@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 15:37:35"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 15:37:35"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 15:37:35"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BALETAS PARA NIÑA LUREN",
         "precio_oferta": "$104.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/juego-clasico-atari-de-agua-espacial-1002386629/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/juego-clasico-atari-de-agua-espacial-1002386629/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160431/image-f60bf543ed254252be9eed863c6da642.jpg?v=638919836038230000",
-        "fecha": "2026-12-11 15:26:44"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cocodrilo de Juguete para Armar con destornillador",
-        "precio_oferta": "$15.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cocodrilo-de-juguete-para-armar-con-destornillador-1002386627/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cocodrilo-de-juguete-para-armar-con-destornillador-1002386627/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160423/image-e28e500126f2496dbba4acb2bb5d587f.jpg?v=638919835870330000",
-        "fecha": "2026-12-11 15:26:44"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cámara de Burbujas de Juguete con Sonido Diseño de Aspas",
-        "precio_oferta": "$25.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/camara-de-burbujas-de-juguete-con-sonido-diseño-de-aspas-1002386626/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/camara-de-burbujas-de-juguete-con-sonido-diseño-de-aspas-1002386626/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160422/image-530d75ab2867493d8a8c3df8a9763657.jpg?v=638919835730870000",
-        "fecha": "2026-12-11 15:26:44"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Caja Fuerte electrónica Infantil con Clave",
-        "precio_oferta": "$35.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/caja-fuerte-electronica-infantil-con-clave-1002386625/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/caja-fuerte-electronica-infantil-con-clave-1002386625/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160419/image-845ae2f7c3f14835bb537660d0fdf36e.jpg?v=638919835560430000",
         "fecha": "2026-12-11 15:26:44"
     }
 ]
