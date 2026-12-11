@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 12:34:59"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 12:34:59"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 12:34:59"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "TENIS PARA NIÑO LUFFY",
         "precio_oferta": "$109.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.patprimo.com/blusa-camisera-estampada-manga-corta-para-mujer/30128588.html?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.patprimo.com/blusa-camisera-estampada-manga-corta-para-mujer/30128588.html?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw5e24d688/images/hi-res/modelo/Blusas-De-Mujer-30128588-10020_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 12:26:48"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Camisa Manga Corta Con Bolsillo Mujer",
-        "precio_oferta": "$64.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.patprimo.com/camisa-manga-corta-con-bolsillo-mujer/30018313-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/camisa-manga-corta-con-bolsillo-mujer/30018313-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwc0ce7019/images/hi-res/modelo/Blusas-De-Mujer-30018313-72831_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 12:26:48"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Pantalón Culotte Con Pinzas Frontales Mujer",
-        "precio_oferta": "$69.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.patprimo.com/pantalon-culotte-con-pinzas-frontales-mujer/30078221-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/pantalon-culotte-con-pinzas-frontales-mujer/30078221-50.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw241785aa/images/hi-res/modelo/Pantalones-Para-Mujer-30078221-50981_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 12:26:48"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Top Para Mujer, Estampado",
-        "precio_oferta": "$12.450 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.patprimo.com/top-para-mujer--estampado/30220072.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/top-para-mujer--estampado/30220072.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw762e6ff0/images/hi-res/2022-2023/camisetas-para-mujer-30220072-60073_1.jpg?sw=600&sh=720",
         "fecha": "2026-12-11 12:26:48"
     }
 ]
