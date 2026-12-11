@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 11:38:10"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 11:38:10"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 11:38:10"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BOTAS PARA LLUVIA DE NIÑA MELY",
         "precio_oferta": "$79.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/set-de-cocina-8-piezas-barbie-1002352786/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/set-de-cocina-8-piezas-barbie-1002352786/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1486066/image-34b52dd33a6241f28578c5e9dc7b84e3.jpg?v=638618446541700000",
-        "fecha": "2026-12-11 11:25:56"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods DC Mujer Maravilla Super Friends",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-dc-mujer-maravilla-super-friends-1002352727/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-dc-mujer-maravilla-super-friends-1002352727/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485739/image-9fedec6a3e9f409b8a2327ac1d75daac.jpg?v=638618389595470000",
-        "fecha": "2026-12-11 11:25:56"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods DC Superman Super Friends",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-dc-superman-super-friends-1002352724/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-dc-superman-super-friends-1002352724/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485716/image-d15098fade734ca69a2d75d697e23d9a.jpg?v=638618389157970000",
-        "fecha": "2026-12-11 11:25:56"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Wow Pods Disney Buzz Lightyear Toy Story",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-wow-pods-disney-buzz-lightyear-toy-story-1002352723/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-wow-pods-disney-buzz-lightyear-toy-story-1002352723/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485712/image-d4b2dfd938924f9a83381bbed386ec06.jpg?v=638618388972570000",
         "fecha": "2026-12-11 11:25:56"
     }
 ]
