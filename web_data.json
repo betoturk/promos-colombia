@@ -1,5 +1,495 @@
 [
     {
+        "comercio": "Gef",
+        "titulo": "Camisa regular manga larga habana niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oarob-kd-habano-8671-750879_008671-3.jpg?v=1771533652",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro beanie tejido azul niños",
+        "precio_oferta": "$24.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular agodón habana niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larox-kd-habano-8671-749694_008671-1_790a1035-38cf-4a46-a582-42be1e977754.jpg?v=1759259053",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Tenis high-top beige niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/748877-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748877-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/yordi-botas-multicolor-11082-748877_011082-1.jpg?v=1752585327",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jogger regular azul niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luvan-kd-azul-5758-746579_005758-4_390a7f07-f931-4bbe-85d7-84188f1e2a2c.jpg?v=1753296654",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular acolchada negra niño",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loxek-kd-negro-799-747010_000799-4.jpg?v=1772457012",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize negra estampada niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-negro-799-748816_000799-1.jpg?v=1748976922",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular verde estampado niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745677-044147?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745677-044147?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lizir-kd-verde-44147-745677_044147-3.jpg?v=1759779269",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta negra niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/752950-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752950-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lesoletti-kd-negro-799-752950_000799-3.jpg?v=1785853294",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie negro niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lihew-kd-negro-799-748811_000799-4.jpg?v=1767809338",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón azul niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-azul-5758-744479_005758-7.jpg?v=1759259254",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro bordada multicolor niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/pol-gorra-multicolor-39784-750609_039784-1.jpg?v=1771429225",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón crema estampada niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/744474-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744474-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ladis-kd-crema-814-744474_000814-1_24453a19-52e1-44e2-9700-afbc1d2e1779.jpg?v=1737390600",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón rayas niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/labad-kd-cafe-rayas-40207-748814_040207-3.jpg?v=1753152691",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Medias niño tobillera corta pack x3 surtido",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kuguh-kd-x3-surtido-9900-749208_009900-1.jpg?v=1751570053",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta roja niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/audeg-kd-rojo-31767-751683_031767-1_f0632995-4503-4795-9dd0-0a6b4ee1ac5c.jpg?v=1775749525",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón naranja estampada niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/730697-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730697-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laplo-kd-naranja-287-730697_000287-1.jpg?v=1748976572",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón tipo cargo habano niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/750895-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750895-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemuy-kd-habano-8066-750895_008066-5.jpg?v=1767808981",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular algodón azul niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-azul-5844-725232_005844-7.jpg?v=1759764699",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean cargo gris niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lufuw-kd-denim-gris-40239-748819_040239-4.jpg?v=1774466853",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón verde niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-verde-17239-747011_017239-3.jpg?v=1753363199",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta de baño estampada niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bugoy-kd-azul-estampado-39671-749432_039671-8.jpg?v=1759518772",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize blanca estampada niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-blanco-900-748816_000900-3.jpg?v=1750371558",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Conjunto camiseta + bermuda surtido niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ealag-kd-azul-5758-750871_005758-4.jpg?v=1772459686",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón habano niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-habano-8066-744479_008066-5_8923b6cf-9165-48d7-accf-954d6743d6c2.jpg?v=1759766677",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auker-kd-gris-19053-751963_019053-1.jpg?v=1776446229",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean recto negro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/legus-kd-denim-negro-40246-744478_040246-3_728d3fde-969d-466e-a665-48e27937fee2.jpg?v=1759502757",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean baggy índigo oscuro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/siwir-kd-indigo-oscuro-46302-749024_046302-5.jpg?v=1759519162",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie habano niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-habano-8671-726412_008671-1.jpg?v=1723597145",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-gris-47866-726412_047866-1_00c1d697-97d8-41ff-bb96-cae43bbff685.jpg?v=1737390755",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón crema niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-crema-814-747011_000814-1_325bba9e-33c4-4ef1-a6ca-68a3be1d5734.jpg?v=1737391193",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón habana estampada niño",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.gef.co/products/730700-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730700-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-habano-8671-730700_008671-4.jpg?v=1750371797",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jogger regular tiro medio negro niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 65,
+        "url_product": "https://www.gef.co/products/713317-007003?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/713317-007003?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/nelios-1-kd-negro-7003-713317_007003-1_bfd53a41-996d-4d9a-bfbd-4a23dee732b1.jpg?v=1721275797",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular denim índigo oscuro niño",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/sazay-kd-indigo-oscuro-46302-749019_046302-3.jpg?v=1756482758",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo control humedad azul estampado niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bobax-kd-azul-bloques-40310-749431_040310-1.jpg?v=1755261466",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta café niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muzum-kd-cafe-16608-742202_016608-1_9f5972d3-91a5-4380-8ac1-cc9b37c7beda.jpg?v=1721275626",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular algodón gris niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-gris-jaspe-7025-725232_007025-5_119c77ee-a6d8-4ca7-883d-dec9f6faeb74.jpg?v=1759259036",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular algodón azul niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luhun-kd-azul-37636-749562_037636-3.jpg?v=1753364604",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie rojo niño",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luxev-kd-rojo-3315-748815_003315-3.jpg?v=1753364663",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón naranja niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/744474-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744474-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ladis-kd-naranja-287-744474_000287-1.jpg?v=1748976474",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bóxer niño algodón x5unds surtido",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/715336-009807?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/715336-009807?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/uloc-kd-x5-surtido-9807-715336_009807-1.jpg?v=1736439300",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra estampado niño",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-negro-799-730700_000799-4.jpg?v=1750371670",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bóxer niño algodón x3unds surtido",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/658441-009801?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/658441-009801?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/epoll-kd-x3-surtido-9801-658441_009801-1.jpg?v=1736437984",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón gris niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746651-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746651-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-gris-47866-746651_047866-1_8fbaa0eb-b342-471f-a4a7-6246fc331d0b.jpg?v=1747074096",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda denim regular gris niño",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/743445-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/743445-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lozoz-kd-denim-gris-40239-743445_040239-5.jpg?v=1759259299",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaleco regular algodón gris niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/744475-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744475-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lopaq-kd-gris-jaspe-7880-744475_007880-3_dacde90a-bdbc-47de-ac19-47cc8bc332f8.jpg?v=1764088971",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "3 bóxers corto surtido niño",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/658441-000002?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/658441-000002?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/epoll-kd-x3-surtido-2-658441_000002-1.jpg?v=1774540218",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta + pantalón de pijama algodón surtido niño",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 77,
+        "url_product": "https://www.gef.co/products/750626-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750626-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/linet-kd-gris-jaspe-7880-750626_007880-5.jpg?v=1772459458",
+        "fecha": "2026-12-11 11:22:28"
+    },
+    {
         "comercio": "Vélez",
         "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
         "precio_oferta": "$907.960 COP",
@@ -4507,496 +4997,6 @@
         "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-55-pulgadas-55v6c-4k-uhd-3687369/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-55-pulgadas-55v6c-4k-uhd-3687369/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943250/6921732899387-1.jpg?v=639207634898230000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Minicomponente LG XBOOM RNC7 Negro Torre de Sonido",
-        "precio_oferta": "$1.099.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom-lg--rnc7-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom-lg--rnc7-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952018/8806091958907_1.jpg?v=639237904832330000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Minicomponente LG XBOOM RNC9 Negro Torre de Sonido",
-        "precio_oferta": "$1.299.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952028/8806091958914_1.jpg?v=639237905099670000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 55\" Pulgadas QLED 4K Smart TV 55QD5ESV + Barra de Sonido HS1000",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/televisor-hisense-55-qled-4k-smart-tv-55qd5esv-437662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-hisense-55-qled-4k-smart-tv-55qd5esv-437662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978278/6942351441283-1.jpg?v=639313964863570000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV TCL 75\" Pulgadas 4K UHD 75V6C",
-        "precio_oferta": "$2.799.000 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/982593/6921732899400-1.jpg?v=639322442252600000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 75\" Pulgadas Mini LED 4K Smart TV UN75M75HAKXZL",
-        "precio_oferta": "$3.299.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975643/8806097960874-1.jpg?v=639298454586970000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audífonos Esenses Bt HP 8000 Negro",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/audifonos-esenses-bt-hp-8000-anc-negro-388459/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-esenses-bt-hp-8000-anc-negro-388459/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/834725/7707409101866-1.jpg?v=638918401009570000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor TCL 50\" Pulgadas QLED FHD 50S5K",
-        "precio_oferta": "$1.099.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/televisor-tcl-50-pulgadas-qled-fhd-50s5k-3732170/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-tcl-50-pulgadas-qled-fhd-50s5k-3732170/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943223/6937574810107-1.jpg?v=639207633313830000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV Qned 4K 55\" LG GALLERY AI 55LX7BPSAAWCQ",
-        "precio_oferta": "$2.799.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-qned-4k-55-lg-gallery-ai-55lx7bpsaawcq-438713/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-qned-4k-55-lg-gallery-ai-55lx7bpsaawcq-438713/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/976258/Smart-TV-Qned-4K-55-LG-GALLERY-AI-55LX7BPSAAWCQ.jpg?v=639301931147500000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 50\" Pulgadas QLED FHD Smart TV 50Q4SV",
-        "precio_oferta": "$1.129.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-qled-fhd-50-pulgadas-hisense-50q4sv-3742197/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-qled-fhd-50-pulgadas-hisense-50q4sv-3742197/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/969170/6942351427751-1.jpg?v=639283102873130000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV Qned UHD 4K 65\" Pulgadas LG Gallery AI 65LX7BPSAAWCQ",
-        "precio_oferta": "$3.799.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-qned-uhd-4k-65-pulgadas-lg-gallery-ai-65lx7bpsaawcq-3748551/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-qned-uhd-4k-65-pulgadas-lg-gallery-ai-65lx7bpsaawcq-3748551/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/970879/8806096819319-1.jpg?v=639286243635830000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlantes Gentek Tws 3w Luz Led 2 Piezas",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/parlantes-gentek-tws-3w-luz-led-2-piezas-20089856/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlantes-gentek-tws-3w-luz-led-2-piezas-20089856/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/543594/image-fd9a8a3bbe8d4e75b22ef8a43dc3f6f4.jpg?v=638345716978600000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart Smart TV TCL 43\" Pulgadas 43S5K QLED FHD",
-        "precio_oferta": "$949.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-43-pulgadas-43s5k-qled-fhd-3687365/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-43-pulgadas-43s5k-qled-fhd-3687365/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943214/6921732899356-1.jpg?v=639207631963770000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlante Inalambrico Alexa Bluetooth Con Reloj",
-        "precio_oferta": "$108.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/parlante-inalambrico-alexa-bluetooth-con-reloj-20142259/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlante-inalambrico-alexa-bluetooth-con-reloj-20142259/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/926492/image-9f342ee7e7d84d6eb00e53a5bc3a988b.jpg?v=639313181133600000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cabina De Sonido Portatil Con Microfono Y Luces",
-        "precio_oferta": "$686.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cabina-de-sonido-portatil-con-microfono-y-luces-20144366/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cabina-de-sonido-portatil-con-microfono-y-luces-20144366/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942428/image-372c836fca414c35bc79f3385978ff37.jpg?v=639203289201600000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Antena Tdt Digital Para Tv Hd Señal Clara  Facil De Instalar",
-        "precio_oferta": "$48.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/antena-tdt-digital-para-tv-hd-señal-clara--facil-de-instalar-20131574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/antena-tdt-digital-para-tv-hd-señal-clara--facil-de-instalar-20131574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/828894/image-3f99f2691fcf417c8005175c98ef0563.jpg?v=639098880101700000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra De Sonido Parlante Bluetooth Torre De Sonido 7000 Watt",
-        "precio_oferta": "$481.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-parlante-bluetooth-torre-de-sonido-7000-watt-20102929/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-parlante-bluetooth-torre-de-sonido-7000-watt-20102929/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649339/image-cce82dc204f745e198a84a0e0b275cc8.jpg?v=638573600364300000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Bluetooth Deportivos Con Diseño Tipo Gancho",
-        "precio_oferta": "$86.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/audifonos-bluetooth-deportivos-con-diseño-tipo-gancho-20144375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-bluetooth-deportivos-con-diseño-tipo-gancho-20144375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942484/image-3ae06794b3044e02ae99b56775309a5f.jpg?v=639203291144300000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Bluetooth Inalambricos Con Sonido Estereo HD",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-sonido-estereo-hd-20144374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-sonido-estereo-hd-20144374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942479/image-1146212ddd474113ab2f7e7864cbc74d.jpg?v=639203291140130000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Bluetooth Inalambricos Con Estuche Y Pantalla",
-        "precio_oferta": "$93.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-estuche-y-pantalla-20144372/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-estuche-y-pantalla-20144372/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942473/image-480bb8c8beed4922bb406e235ed0513d.jpg?v=639203291131200000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teatro En Casa De Sonido USB Con Control Remoto",
-        "precio_oferta": "$282.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teatro-en-casa-de-sonido-usb-con-control-remoto-20144371/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teatro-en-casa-de-sonido-usb-con-control-remoto-20144371/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942449/image-8c5dcb6f25e144c2a8fc2719e8f5bb91.jpg?v=639203289226700000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Torre De Sonido Recargable 12 Pulgadas Para Fiesta",
-        "precio_oferta": "$1.101.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-recargable-12-pulgadas-para-fiesta-20144370/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-recargable-12-pulgadas-para-fiesta-20144370/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942448/image-fb347814c32a4cf7882564904a80f56b.jpg?v=639203289221000000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Hub Gamer Usb Kotion Jaltech 11211",
-        "precio_oferta": "$25.107 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/hub-gamer-usb-kotion-jaltech-11211-20137549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/hub-gamer-usb-kotion-jaltech-11211-20137549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875180/image-2b9f9e0cb30446b5965ae2f264415101.jpg?v=638991825039070000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Laptop Stand X1 Jaltech",
-        "precio_oferta": "$12.597 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/laptop-stand-x1-jaltech-20137501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/laptop-stand-x1-jaltech-20137501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/874972/image-64461112f03741778fba5eeacf278d46.jpg?v=638991824233730000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil ASUS Vivobook Go 15 E1504FA-BQ5405W - AMD Ryzen 5 - RAM 8GB - 512GB SSD Military Grade - Negro - 15,6\"",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504fa-bq5405w-438246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504fa-bq5405w-438246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/950345/4711636573627-1.jpg?v=639234520420030000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 7 5700G Memoria RAM 16GB SSD 512GB M.2 Board A520M PRO4 Fuente Janus 400W Monitor 23.8\" 144HZ Windows Preinst",
-        "precio_oferta": "$3.295.800 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-5700g-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-23-8--144hz-windows-preinst-20141703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-5700g-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-23-8--144hz-windows-preinst-20141703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/919805/image-970afa3558b84b839792fd82f5640338.jpg?v=639142193217870000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "PC GAMER AMD R5 5600GT MONITOR ASUS 25 FHD 120HZ 16GB SSD 500GB M.2 Windows Preinstalado",
-        "precio_oferta": "$2.897.859 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-asus-25-fhd-120hz-16gb-ssd-500gb-m-2-windows-preinstalado-20139401/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-asus-25-fhd-120hz-16gb-ssd-500gb-m-2-windows-preinstalado-20139401/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897469/image-1c58a84b427344259994cbb4b57f017c.jpg?v=639083381104530000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "COMPUTADOR GAMER GAMER AMD RYZEN 5 5600GT 16GB SSD 500GB MONITOR ASUS TUF 146HZ GAMING 23.8 Windows Preintalado",
-        "precio_oferta": "$2.899.990 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-gamer-amd-ryzen-5-5600gt-16gb-ssd-500gb-monitor-asus-tuf-146hz-gaming-23-8-windows-preintalado-20139400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-gamer-amd-ryzen-5-5600gt-16gb-ssd-500gb-monitor-asus-tuf-146hz-gaming-23-8-windows-preintalado-20139400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897458/image-28013ce3d429463c8f70fad69edd5b84.jpg?v=639083272506530000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 27\" 144hz Windows Prein",
-        "precio_oferta": "$3.695.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-27--144hz-windows-prein-20141528/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-27--144hz-windows-prein-20141528/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913153/image-6b7b7737152c4e1b9d8ed6489727305a.jpg?v=639116976104300000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor Gamer 27\" 200HZ Windows",
-        "precio_oferta": "$3.895.800 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-27--200hz-windows-20141532/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-27--200hz-windows-20141532/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913157/image-357359ceb10547ea9bcd03ffeae43447.jpg?v=639116976131470000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor GAMER 24\" 200hz",
-        "precio_oferta": "$3.685.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-24--200hz-20141527/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-24--200hz-20141527/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913152/image-b79ba3f850714cdbb59d1e237ecf7027.jpg?v=639116976100200000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "PC GAMER AMD R5 5600GT MONITOR 21.5 FHD 100HZ 16GB RGB SSD 512GB M.2 Windows Preinstalado",
-        "precio_oferta": "$2.699.800 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-21-5-fhd-100hz-16gb-rgb-ssd-512gb-m-2-windows-preinstalado-20139499/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-21-5-fhd-100hz-16gb-rgb-ssd-512gb-m-2-windows-preinstalado-20139499/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899071/image-c0a75c2c506546f0917a0bd5a6f5b0a8.jpg?v=639092901909300000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Mouse Jaltech Usb Led 706 10328",
-        "precio_oferta": "$9.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/mini-mouse-jaltech-usb-led-706-10328-20146676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-mouse-jaltech-usb-led-706-10328-20146676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981447/image-0d9af9d486bf4e8f84058667e1a27599.jpg?v=639319273521030000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador PowerGroup Monitor 22 Pulgadas Procesador AMD RYZEN 5 5600G MEMORIA 16GB Duro SSD 512GB  Sistema Operativo Windows 11 Preinstalado",
-        "precio_oferta": "$2.759.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-5-5600g-memoria-16gb-duro-ssd-512gb--sistema-operativo-windows-11-preinstalado-20102135/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-5-5600g-memoria-16gb-duro-ssd-512gb--sistema-operativo-windows-11-preinstalado-20102135/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/643974/image-d928bcd8eff34fd1aa6fe040ce1d9c86.jpg?v=638557242385930000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 23.8\" 144hz",
-        "precio_oferta": "$3.548.800 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-23-8--144hz-20141533/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-23-8--144hz-20141533/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913158/image-da4e83ef34e84903b277533d994c27f6.jpg?v=639116976132800000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador PowerGroup Monitor 22 Pulgadas Procesador AMD RYZEN 8500G MEMORIA 16GB Disco Duro SSD 1TB  Sistema Operativo Windows 11 Preinstalado",
-        "precio_oferta": "$3.579.800 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-8500g-memoria-16gb-disco-duro-ssd-1tb--sistema-operativo-windows-11-preinstalado-20100078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-8500g-memoria-16gb-disco-duro-ssd-1tb--sistema-operativo-windows-11-preinstalado-20100078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794427/574298279797-1.png?v=638835343566230000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Play Station 5 Lost Soul Aside - Latam",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 72,
-        "url_product": "https://www.jumbocolombia.com/juego-play-station-5-lost-soul-aside-latam-394892/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-play-station-5-lost-soul-aside-latam-394892/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/842474/711719567424-1.jpg?v=638929487187470000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus Amd Ryzen 5 5600Gt Memoria Ram 16Gb Rgb Ssd 512Gb M.2 Board A520M Fuente Janus 400W Monitor Gamer 27\" 200hz",
-        "precio_oferta": "$3.395.700 COP",
-        "descuento_percent": 57,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-512gb-m-2-board-a520m-fuente-janus-400w-monitor-gamer-27--200hz-20139501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-512gb-m-2-board-a520m-fuente-janus-400w-monitor-gamer-27--200hz-20139501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899073/image-993d44caa19e487da90f01b30da9aaa5.jpg?v=639092901923730000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Caja Sata 2.5\" Usb 3.0 BJ2518",
-        "precio_oferta": "$32.076 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/caja-sata-2-5--usb-3-0-bj2518-20137536/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/caja-sata-2-5--usb-3-0-bj2518-20137536/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875126/image-55ce0d38aeba40c183a9e141b68ba135.jpg?v=638991824877530000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "COMPUTADOR GAMER AMD RYZEN 5 5600GT MONITOR 32\" FHD 165HZ 16GB RGB  SSD 500GB M.2 WINDOWS PREINSTALADO",
-        "precio_oferta": "$3.895.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-amd-ryzen-5-5600gt-monitor-32--fhd-165hz-16gb-rgb--ssd-500gb-m-2-windows-preinstalado-20139502/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-amd-ryzen-5-5600gt-monitor-32--fhd-165hz-16gb-rgb--ssd-500gb-m-2-windows-preinstalado-20139502/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899074/image-0ed638b23e46421c95ed92ff64127e7d.jpg?v=639092901937300000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil Asus Vivobook Go 15 E1504TA-BQ318W - Intel® Processor - RAM 8GB - 256GB - Lector de huellas",
-        "precio_oferta": "$1.499.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504ta-bq318w-438247/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504ta-bq318w-438247/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960396/4711636576710-1.jpg?v=639264691221770000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil ASUS Vivobook 15 X1504VA-BQ4607W - Intel Core 3 - RAM 8GB - 512GB SSD - Military Grade - Naranjo - 15,6\"",
-        "precio_oferta": "$1.549.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-15-x1504va-bq4607w-439086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-15-x1504va-bq4607w-439086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/950354/4711636530170-1.jpg?v=639234521097500000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 5600GT Memoria RAM 16GB SSD 512GB M.2 Board A520M PRO4 Fuente Janus 400W Monitor IPS 27\" 144HZ",
-        "precio_oferta": "$3.298.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-ips-27--144hz-20139643/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-ips-27--144hz-20139643/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903033/image-6f45f0647dd54719b5619434ffd4f9aa.jpg?v=639111907559600000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 7 8700G Memoria RAM 16GB RGB DDR5 SSD 512GB M.2 Board B650M-H/M.2 Disipador ARGB Fuente Janus 850W + 80 Gold",
-        "precio_oferta": "$3.799.800 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-8700g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b650m-h-m-2-disipador-argb-fuente-janus-850w---80-gold-20139642/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-8700g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b650m-h-m-2-disipador-argb-fuente-janus-850w---80-gold-20139642/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903032/image-acac72a201c54158b7ed0b84c367a0bd.jpg?v=639111907554500000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 21.5\" 100hz",
-        "precio_oferta": "$3.498.000 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-21-5--100hz-20141530/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-21-5--100hz-20141530/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913155/image-d737eedd7b0f4a6091d4b185d315b7aa.jpg?v=639116976117000000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Monitor Aoc 24 Pulgadas Full Hd Va 75hz 24b3hm Hdmi",
-        "precio_oferta": "$499.800 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/monitor-aoc-24-pulgadas-full-hd-va-75hz-24b3hm-hdmi-20103587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/monitor-aoc-24-pulgadas-full-hd-va-75hz-24b3hm-hdmi-20103587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661141/image-716d5871dd0a450dabf7d7a84239e967.jpg?v=638606280795800000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 5600GT Memoria RAM 16GB SSD 500GB M.2 Board A520M Fuente Janus 400W Monitor 32\" Gamer VA / 240 Hz / 2K",
-        "precio_oferta": "$3.999.700 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-500gb-m-2-board-a520m-fuente-janus-400w-monitor-32--gamer-va---240-hz---2k-20139652/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-500gb-m-2-board-a520m-fuente-janus-400w-monitor-32--gamer-va---240-hz---2k-20139652/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903042/image-81f265d7563d455e8d8f1bed02fd6db6.jpg?v=639111907604000000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "AIO HP 24-CU0031 - Intel Core I3 - RAM 8GB - 512GB SSD - 24\" FHD -Blanco",
-        "precio_oferta": "$2.299.000 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/aio-hp-24-cu0031-intel-corei3-ram-8gb-512gb-431181/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/aio-hp-24-cu0031-intel-corei3-ram-8gb-512gb-431181/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/902429/199896344333-1.jpg?v=639105794411300000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Portátil Lenovo Slim3 - Intel Core 5 IA - RAM 8GB - 512GB SSD - 14\" Oled",
-        "precio_oferta": "$2.399.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-i5-ia-ram-8gb-512gb-447866/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-i5-ia-ram-8gb-512gb-447866/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/945216/199276486547-1.jpg?v=639220500048000000",
-        "fecha": "2026-12-11 11:16:02"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Proyector Laser Portátil Hisense M2 Pro 4K 1300 Lumens",
-        "precio_oferta": "$4.399.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-m2-pro-4k-1300-lumens-446175/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-m2-pro-4k-1300-lumens-446175/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/949507/6942351423036-1.jpg?v=639227475362870000",
         "fecha": "2026-12-11 11:16:02"
     }
 ]
