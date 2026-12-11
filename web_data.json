@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 12:05:24"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 12:05:24"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 12:05:24"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BILLETERA PARA HOMBRE AXTON",
         "precio_oferta": "$67.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/set-peinados-divertidos-con-accesorios-toy-logic-1002352675/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/set-peinados-divertidos-con-accesorios-toy-logic-1002352675/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485443/image-8a850dbc8b814f95aa6f5a93aa89ee75.jpg?v=638618367447630000",
-        "fecha": "2026-12-11 11:54:02"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Accesorios para Crear Manillas Toy Logic",
-        "precio_oferta": "$55.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-accesorios-para-crear-manillas-toy-logic-1002352672/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-accesorios-para-crear-manillas-toy-logic-1002352672/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485429/image-8171e47e0d7a49eeba12b6667ad76fae.jpg?v=638618366801970000",
-        "fecha": "2026-12-11 11:54:02"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Joyero y Trenzador 2 en 1 Toy Logic",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-joyero-y-trenzador-2-en-1-toy-logic-1002352671/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-joyero-y-trenzador-2-en-1-toy-logic-1002352671/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485427/image-db3bfaa2bd4a431facc13b645952fa9f.jpg?v=638618366536600000",
-        "fecha": "2026-12-11 11:54:02"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Accesorios Manillas con Diseño de Sirena Toy Logic",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-accesorios-manillas-con-diseño-de-sirena-toy-logic-1002352670/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-accesorios-manillas-con-diseño-de-sirena-toy-logic-1002352670/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1485418/image-12213728e9c64cab9ed7a318444d03b3.jpg?v=638618366262630000",
         "fecha": "2026-12-11 11:54:02"
     }
 ]
