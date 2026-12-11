@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 16:28:53"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 16:28:53"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 16:28:53"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BALETAS PARA NIÑA RUMI",
         "precio_oferta": "$104.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/peluche-mascota-sprint-unicornio-con-sonidos-1002408456/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/peluche-mascota-sprint-unicornio-con-sonidos-1002408456/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412914/image-847368611f0149b983483e6e6ac8a2a4.jpg?v=639174068213100000",
-        "fecha": "2026-12-11 16:18:13"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Golf Infantil D-WIN House con Carrito",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-golf-infantil-d-win-house-con-carrito-1002408421/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-golf-infantil-d-win-house-con-carrito-1002408421/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412720/image-2d693967e7204af7a07bfdc87f346fee.jpg?v=639174030931530000",
-        "fecha": "2026-12-11 16:18:13"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Basketball Infantil D-WIN con Aro y Balón",
-        "precio_oferta": "$43.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-basketball-infantil-d-win-con-aro-y-balon-1002408420/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-basketball-infantil-d-win-con-aro-y-balon-1002408420/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412711/image-60d083a032794918ba7caec5cd305379.jpg?v=639174029674070000",
-        "fecha": "2026-12-11 16:18:13"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carpa Infantil con Pelotas Dinosaurios Play House",
-        "precio_oferta": "$59.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carpa-infantil-con-pelotas-dinosaurios-play-house-1002408419/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carpa-infantil-con-pelotas-dinosaurios-play-house-1002408419/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412708/image-25742d431f3a412da9f7202a7c840752.jpg?v=639174029204400000",
         "fecha": "2026-12-11 16:18:13"
     }
 ]
