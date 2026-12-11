@@ -1,5 +1,495 @@
 [
     {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
+        "precio_oferta": "$907.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
+        "precio_oferta": "$1.349.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
+        "precio_oferta": "$583.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PELO PRINT VENADO PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304100/1041308-02-02-Chaqueta-de-cuero.jpg?v=639276044288370000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
+        "precio_oferta": "$1.749.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TAROA EN CUERO METALIZADO Y CORDÓN TEJIDO PARA MUJER",
+        "precio_oferta": "$1.439.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305150/1040207-36-01-Chaqueta-de-cuero.jpg?v=639276045304300000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA TIPO GLOBO PARA MUJER BILA",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/321880/1041121-32-01.jpg?v=639222297009870000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA PARA MUJER SERENO",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308207/1040392-32-01-Camisa-manga-corta.jpg?v=639154907806600000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA CON CARGADERAS EN CUERO Y MILLARÉ TRENZADO PARA MUJER CANES",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1037847-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1037847-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/284440/1037847-32-01-Camisa-holgada.jpg?v=638681578695400000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
+        "precio_oferta": "$139.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
+        "precio_oferta": "$184.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
+        "precio_oferta": "$219.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA MUJER CLASSIC 1.0",
+        "precio_oferta": "$209.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309350/1041558-31-01-Tenis-deportivos.jpg?v=639168874435800000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288459/1037850-23-01-Polo.jpg?v=638760063838400000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE XINCA",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312437/1040565-02-01-Polo-tejida.jpg?v=639185253873170000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE ANAM",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312353/1040564-16-01-Polo-tejida.jpg?v=639185252014130000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJUDA PARA HOMBRE CIENAGA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327950/1041062-16-01.jpg?v=639257049331230000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
+        "precio_oferta": "$719.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
+        "precio_oferta": "$1.099.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305772/1041322-00-01-Tenis-deportivos.jpg?v=639112655398800000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
+        "precio_oferta": "$239.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE GAMUZA PARA MUJER SERRANO",
+        "precio_oferta": "$799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302656/1040278-02-01.jpg?v=639276048002030000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA DRACO 2.0 TEJIDA PARA HOMBRE TEXTURIZADA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306198/1037846-23-01-Polo-tejida.jpg?v=639126531540900000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA ESSENTIAL PARA HOMBRE TEXTURA",
+        "precio_oferta": "$84.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1039322-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1039322-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/337122/1039322-25-01.jpg?v=639293272744300000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
+        "precio_oferta": "$679.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA HOMBRE MERIDIAN",
+        "precio_oferta": "$559.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039224-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039224-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300793/1039224-11-01-Chaqueta-de-cuero.jpg?v=639034001939830000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$699.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327633/1040362-11-01.jpg?v=639257034150730000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318089/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295561070000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041478-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041478-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308906/1041478-00-01-Tenis-de-cuero.jpg?v=639162685322670000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO LUCCA MANGA CORTA PARA HOMBRE TEXTURIZADA",
+        "precio_oferta": "$109.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/349588/1037318-25-02.jpg?v=639313135925530000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
+        "fecha": "2026-12-11 09:55:06"
+    },
+    {
         "comercio": "Jumbo",
         "titulo": "Juego De Herramientas Dados Y Puntas En Maletin Portatil",
         "precio_oferta": "$189.900 COP",
@@ -4507,496 +4997,6 @@
         "url_product": "https://www.jumbocolombia.com/laptop-stand-x1-jaltech-20137501/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.jumbocolombia.com/laptop-stand-x1-jaltech-20137501/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/874972/image-64461112f03741778fba5eeacf278d46.jpg?v=638991824233730000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil ASUS Vivobook Go 15 E1504FA-BQ5405W - AMD Ryzen 5 - RAM 8GB - 512GB SSD Military Grade - Negro - 15,6\"",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504fa-bq5405w-438246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504fa-bq5405w-438246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/950345/4711636573627-1.jpg?v=639234520420030000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 7 5700G Memoria RAM 16GB SSD 512GB M.2 Board A520M PRO4 Fuente Janus 400W Monitor 23.8\" 144HZ Windows Preinst",
-        "precio_oferta": "$3.295.800 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-5700g-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-23-8--144hz-windows-preinst-20141703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-5700g-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-23-8--144hz-windows-preinst-20141703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/919805/image-970afa3558b84b839792fd82f5640338.jpg?v=639142193217870000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "PC GAMER AMD R5 5600GT MONITOR ASUS 25 FHD 120HZ 16GB SSD 500GB M.2 Windows Preinstalado",
-        "precio_oferta": "$2.897.859 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-asus-25-fhd-120hz-16gb-ssd-500gb-m-2-windows-preinstalado-20139401/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-asus-25-fhd-120hz-16gb-ssd-500gb-m-2-windows-preinstalado-20139401/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897469/image-1c58a84b427344259994cbb4b57f017c.jpg?v=639083381104530000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "COMPUTADOR GAMER GAMER AMD RYZEN 5 5600GT 16GB SSD 500GB MONITOR ASUS TUF 146HZ GAMING 23.8 Windows Preintalado",
-        "precio_oferta": "$2.899.990 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-gamer-amd-ryzen-5-5600gt-16gb-ssd-500gb-monitor-asus-tuf-146hz-gaming-23-8-windows-preintalado-20139400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-gamer-amd-ryzen-5-5600gt-16gb-ssd-500gb-monitor-asus-tuf-146hz-gaming-23-8-windows-preintalado-20139400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897458/image-28013ce3d429463c8f70fad69edd5b84.jpg?v=639083272506530000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 27\" 144hz Windows Prein",
-        "precio_oferta": "$3.695.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-27--144hz-windows-prein-20141528/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-27--144hz-windows-prein-20141528/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913153/image-6b7b7737152c4e1b9d8ed6489727305a.jpg?v=639116976104300000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor Gamer 27\" 200HZ Windows",
-        "precio_oferta": "$3.895.800 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-27--200hz-windows-20141532/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-27--200hz-windows-20141532/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913157/image-357359ceb10547ea9bcd03ffeae43447.jpg?v=639116976131470000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor GAMER 24\" 200hz",
-        "precio_oferta": "$3.685.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-24--200hz-20141527/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-24--200hz-20141527/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913152/image-b79ba3f850714cdbb59d1e237ecf7027.jpg?v=639116976100200000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "PC GAMER AMD R5 5600GT MONITOR 21.5 FHD 100HZ 16GB RGB SSD 512GB M.2 Windows Preinstalado",
-        "precio_oferta": "$2.699.800 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-21-5-fhd-100hz-16gb-rgb-ssd-512gb-m-2-windows-preinstalado-20139499/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-21-5-fhd-100hz-16gb-rgb-ssd-512gb-m-2-windows-preinstalado-20139499/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899071/image-c0a75c2c506546f0917a0bd5a6f5b0a8.jpg?v=639092901909300000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Mouse Jaltech Usb Led 706 10328",
-        "precio_oferta": "$9.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/mini-mouse-jaltech-usb-led-706-10328-20146676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-mouse-jaltech-usb-led-706-10328-20146676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981447/image-0d9af9d486bf4e8f84058667e1a27599.jpg?v=639319273521030000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador PowerGroup Monitor 22 Pulgadas Procesador AMD RYZEN 5 5600G MEMORIA 16GB Duro SSD 512GB  Sistema Operativo Windows 11 Preinstalado",
-        "precio_oferta": "$2.759.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-5-5600g-memoria-16gb-duro-ssd-512gb--sistema-operativo-windows-11-preinstalado-20102135/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-5-5600g-memoria-16gb-duro-ssd-512gb--sistema-operativo-windows-11-preinstalado-20102135/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/643974/image-d928bcd8eff34fd1aa6fe040ce1d9c86.jpg?v=638557242385930000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 23.8\" 144hz",
-        "precio_oferta": "$3.548.800 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-23-8--144hz-20141533/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-23-8--144hz-20141533/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913158/image-da4e83ef34e84903b277533d994c27f6.jpg?v=639116976132800000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador PowerGroup Monitor 22 Pulgadas Procesador AMD RYZEN 8500G MEMORIA 16GB Disco Duro SSD 1TB  Sistema Operativo Windows 11 Preinstalado",
-        "precio_oferta": "$3.579.800 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-8500g-memoria-16gb-disco-duro-ssd-1tb--sistema-operativo-windows-11-preinstalado-20100078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-8500g-memoria-16gb-disco-duro-ssd-1tb--sistema-operativo-windows-11-preinstalado-20100078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794427/574298279797-1.png?v=638835343566230000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Play Station 5 Lost Soul Aside - Latam",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 72,
-        "url_product": "https://www.jumbocolombia.com/juego-play-station-5-lost-soul-aside-latam-394892/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-play-station-5-lost-soul-aside-latam-394892/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/842474/711719567424-1.jpg?v=638929487187470000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus Amd Ryzen 5 5600Gt Memoria Ram 16Gb Rgb Ssd 512Gb M.2 Board A520M Fuente Janus 400W Monitor Gamer 27\" 200hz",
-        "precio_oferta": "$3.395.700 COP",
-        "descuento_percent": 57,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-512gb-m-2-board-a520m-fuente-janus-400w-monitor-gamer-27--200hz-20139501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-512gb-m-2-board-a520m-fuente-janus-400w-monitor-gamer-27--200hz-20139501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899073/image-993d44caa19e487da90f01b30da9aaa5.jpg?v=639092901923730000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Caja Sata 2.5\" Usb 3.0 BJ2518",
-        "precio_oferta": "$32.076 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/caja-sata-2-5--usb-3-0-bj2518-20137536/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/caja-sata-2-5--usb-3-0-bj2518-20137536/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875126/image-55ce0d38aeba40c183a9e141b68ba135.jpg?v=638991824877530000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "COMPUTADOR GAMER AMD RYZEN 5 5600GT MONITOR 32\" FHD 165HZ 16GB RGB  SSD 500GB M.2 WINDOWS PREINSTALADO",
-        "precio_oferta": "$3.895.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-amd-ryzen-5-5600gt-monitor-32--fhd-165hz-16gb-rgb--ssd-500gb-m-2-windows-preinstalado-20139502/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-amd-ryzen-5-5600gt-monitor-32--fhd-165hz-16gb-rgb--ssd-500gb-m-2-windows-preinstalado-20139502/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899074/image-0ed638b23e46421c95ed92ff64127e7d.jpg?v=639092901937300000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil Asus Vivobook Go 15 E1504TA-BQ318W - Intel® Processor - RAM 8GB - 256GB - Lector de huellas",
-        "precio_oferta": "$1.499.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504ta-bq318w-438247/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504ta-bq318w-438247/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960396/4711636576710-1.jpg?v=639264691221770000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil ASUS Vivobook 15 X1504VA-BQ4607W - Intel Core 3 - RAM 8GB - 512GB SSD - Military Grade - Naranjo - 15,6\"",
-        "precio_oferta": "$1.549.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-15-x1504va-bq4607w-439086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-15-x1504va-bq4607w-439086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/950354/4711636530170-1.jpg?v=639234521097500000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 5600GT Memoria RAM 16GB SSD 512GB M.2 Board A520M PRO4 Fuente Janus 400W Monitor IPS 27\" 144HZ",
-        "precio_oferta": "$3.298.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-ips-27--144hz-20139643/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-ips-27--144hz-20139643/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903033/image-6f45f0647dd54719b5619434ffd4f9aa.jpg?v=639111907559600000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 7 8700G Memoria RAM 16GB RGB DDR5 SSD 512GB M.2 Board B650M-H/M.2 Disipador ARGB Fuente Janus 850W + 80 Gold",
-        "precio_oferta": "$3.799.800 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-8700g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b650m-h-m-2-disipador-argb-fuente-janus-850w---80-gold-20139642/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-8700g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b650m-h-m-2-disipador-argb-fuente-janus-850w---80-gold-20139642/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903032/image-acac72a201c54158b7ed0b84c367a0bd.jpg?v=639111907554500000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 21.5\" 100hz",
-        "precio_oferta": "$3.498.000 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-21-5--100hz-20141530/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-21-5--100hz-20141530/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913155/image-d737eedd7b0f4a6091d4b185d315b7aa.jpg?v=639116976117000000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Monitor Aoc 24 Pulgadas Full Hd Va 75hz 24b3hm Hdmi",
-        "precio_oferta": "$499.800 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/monitor-aoc-24-pulgadas-full-hd-va-75hz-24b3hm-hdmi-20103587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/monitor-aoc-24-pulgadas-full-hd-va-75hz-24b3hm-hdmi-20103587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661141/image-716d5871dd0a450dabf7d7a84239e967.jpg?v=638606280795800000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 5600GT Memoria RAM 16GB SSD 500GB M.2 Board A520M Fuente Janus 400W Monitor 32\" Gamer VA / 240 Hz / 2K",
-        "precio_oferta": "$3.999.700 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-500gb-m-2-board-a520m-fuente-janus-400w-monitor-32--gamer-va---240-hz---2k-20139652/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-500gb-m-2-board-a520m-fuente-janus-400w-monitor-32--gamer-va---240-hz---2k-20139652/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903042/image-81f265d7563d455e8d8f1bed02fd6db6.jpg?v=639111907604000000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "AIO HP 24-CU0031 - Intel Core I3 - RAM 8GB - 512GB SSD - 24\" FHD -Blanco",
-        "precio_oferta": "$2.299.000 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/aio-hp-24-cu0031-intel-corei3-ram-8gb-512gb-431181/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/aio-hp-24-cu0031-intel-corei3-ram-8gb-512gb-431181/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/902429/199896344333-1.jpg?v=639105794411300000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Portátil Lenovo Slim3 - Intel Core 5 IA - RAM 8GB - 512GB SSD - 14\" Oled",
-        "precio_oferta": "$2.399.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-i5-ia-ram-8gb-512gb-447866/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-i5-ia-ram-8gb-512gb-447866/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/945216/199276486547-1.jpg?v=639220500048000000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Proyector Laser Portátil Hisense M2 Pro 4K 1300 Lumens",
-        "precio_oferta": "$4.399.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-m2-pro-4k-1300-lumens-446175/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-m2-pro-4k-1300-lumens-446175/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/949507/6942351423036-1.jpg?v=639227475362870000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Monitor AOC 21.5\" VA LED Full HD 75Hz Base Fija",
-        "precio_oferta": "$439.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/monitor-aoc-21-5--va-led-full-hd-75hz-base-fija-20103586/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/monitor-aoc-21-5--va-led-full-hd-75hz-base-fija-20103586/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661138/image-6a2706bc574d4fbc9739a5a048494cf0.jpg?v=638606280791000000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 8500G Memoria RAM 16GB RGB DDR5 SSD 512GB M.2 Board B840M-B PRO Fuente Janus 850W + 80 BRONZE MONITOR 22\"",
-        "precio_oferta": "$3.897.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b840m-b-pro-fuente-janus-850w---80-bronze-monitor-22--20139651/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b840m-b-pro-fuente-janus-850w---80-bronze-monitor-22--20139651/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903041/image-5f8e2b36ecfc480e85d4edfa36500fce.jpg?v=639111907603930000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Monitor Asus PIVOT 27” Tuf Gaming Ips Fhd 180hz  Procesador AMD RYZEN 5 5600GT 16GB  SSD m.2 500GB Sistema Operativo Windows Preinsta",
-        "precio_oferta": "$3.595.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-monitor-asus-pivot-27”-tuf-gaming-ips-fhd-180hz--procesador-amd-ryzen-5-5600gt-16gb--ssd-m-2-500gb-sistema-operativo-windows-preinsta-20139500/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-monitor-asus-pivot-27”-tuf-gaming-ips-fhd-180hz--procesador-amd-ryzen-5-5600gt-16gb--ssd-m-2-500gb-sistema-operativo-windows-preinsta-20139500/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899072/image-4eef8894a2fc428a98950eddb4378e1e.jpg?v=639092901919130000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mouse Usb Rgb 3d Gaming King Lh107 11680",
-        "precio_oferta": "$23.952 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/mouse-usb-rgb-3d-gaming-king-lh107-11680-20141504/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mouse-usb-rgb-3d-gaming-king-lh107-11680-20141504/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913021/image-e72a57436af64a04bc3ce2446e98e4df.jpg?v=639116857693830000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 5600GT Memoria RAM 16GB RGB SSD 1TB M.2 Board B550M PRO-R4 Fuente Janus 850W + 80 Gold Monitor IPS 23.8\" 14",
-        "precio_oferta": "$3.999.700 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-b550m-pro-r4-fuente-janus-850w---80-gold-monitor-ips-23-8--14-20141538/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-b550m-pro-r4-fuente-janus-850w---80-gold-monitor-ips-23-8--14-20141538/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913163/image-2f5576f1e06044be9d13b35ac75063f8.jpg?v=639116976157030000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gaming Monitor 27\" Compumax  Procesador Amd Ryzen 5 5600GT Memoria 16GB Disco Duro SSD 500GB  Sistema Operativo Linux",
-        "precio_oferta": "$3.299.700 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/computador-gaming-monitor-27--compumax--procesador-amd-ryzen-5-5600gt-memoria-16gb-disco-duro-ssd-500gb--sistema-operativo-linux-20107818/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gaming-monitor-27--compumax--procesador-amd-ryzen-5-5600gt-memoria-16gb-disco-duro-ssd-500gb--sistema-operativo-linux-20107818/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/707797/image-43417e7752e848d5a74e6a603775cc30.jpg?v=638697104458530000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus Amd Ryzen 7 5700G Memoria Ram 16Gb Rgb Ssd 1Tb M.2 Board A520M Fuente Janus 400W MONITOR 23.8\" IPS / 144Hz / FULLHD",
-        "precio_oferta": "$3.797.800 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-7-5700g-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-a520m-fuente-janus-400w-monitor-23-8--ips---144hz---fullhd-20139647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-7-5700g-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-a520m-fuente-janus-400w-monitor-23-8--ips---144hz---fullhd-20139647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903037/image-ec633650c28b43498ad940d78da90024.jpg?v=639111907584200000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Monitor Samsung  24\" IPS Plano FHD 4ms 100GHz FreeSync",
-        "precio_oferta": "$419.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/monitor-samsung--24--ips-plano-fhd-4ms-100ghz-freesync-20139404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/monitor-samsung--24--ips-plano-fhd-4ms-100ghz-freesync-20139404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897518/image-feff72d327614b52b27d7d902499c86a.jpg?v=639084068097270000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Proyector Laser Portátil Hisense C2 Ultra 4K",
-        "precio_oferta": "$9.399.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-c2-ultra-4k-446169/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-c2-ultra-4k-446169/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/969032/6942351409405-1.jpg?v=639283095676230000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gaming Amd Ryzen 7 8700F 16GB RGB Ddr4  500GB SSD RTX 3050 6GB Monitor ACER 23.8\" Windows Preinstalado",
-        "precio_oferta": "$4.849.700 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/computador-gaming-amd-ryzen-7-8700f-16gb-rgb-ddr4--500gb-ssd-rtx-3050-6gb-monitor-acer-23-8--windows-preinstalado-20139498/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gaming-amd-ryzen-7-8700f-16gb-rgb-ddr4--500gb-ssd-rtx-3050-6gb-monitor-acer-23-8--windows-preinstalado-20139498/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899070/image-b7381071a6d64a6fb277613d46d5297b.jpg?v=639092901899430000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus INTEL CORE I5 12400 Memoria RAM 16GB SSD 512GB M.2 Board H610M-A PRO Fuente Janus 400W",
-        "precio_oferta": "$3.389.800 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-intel-core-i5-12400-memoria-ram-16gb-ssd-512gb-m-2-board-h610m-a-pro-fuente-janus-400w-20139648/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-intel-core-i5-12400-memoria-ram-16gb-ssd-512gb-m-2-board-h610m-a-pro-fuente-janus-400w-20139648/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903038/image-92aa4d755be04172b9d07d26df90beb4.jpg?v=639111907589730000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Intercomunicador Inalambrico Con Bluetooth Para Moto Modelo 1",
-        "precio_oferta": "$111.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/intercomunicador-inalambrico-con-bluetooth-para-moto-modelo-1-20102753/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/intercomunicador-inalambrico-con-bluetooth-para-moto-modelo-1-20102753/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647227/image-6bc1e4fec2104fdfbf5d8d6f9d6fc9d6.jpg?v=638566619907900000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Raton Mouse Ergonomico Mouse Vertical Usb",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/raton-mouse-ergonomico-mouse-vertical-usb-20102003/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/raton-mouse-ergonomico-mouse-vertical-usb-20102003/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/643420/image-696a3014e8af4ddfbf3b29cea818dcdc.jpg?v=638557220989000000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mouse Inalambrico Comodo y compacto",
-        "precio_oferta": "$45.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/mouse-inalambrico-comodo-y-compacto-20146694/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mouse-inalambrico-comodo-y-compacto-20146694/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981542/image-2a339fb421fe4928ae244a0c910c53b7.jpg?v=639319273619730000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Microfono Con Cable Para Parlante Y Karaoke",
-        "precio_oferta": "$86.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/microfono-con-cable-para-parlante-y-karaoke-20146549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/microfono-con-cable-para-parlante-y-karaoke-20146549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/980933/image-57d47cf66a5a4e2aba04fc1386946636.jpg?v=639319272772930000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Microfono Inalambrico Doble Para Celular Y Videos",
-        "precio_oferta": "$86.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/microfono-inalambrico-doble-para-celular-y-videos-20146474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/microfono-inalambrico-doble-para-celular-y-videos-20146474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/980515/image-95e3e57b28474cb4b4c64d21f166a45d.jpg?v=639319272291200000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teclado Y Mouse Gamer Retroiluminado Para Precision Y Estilo",
-        "precio_oferta": "$111.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teclado-y-mouse-gamer-retroiluminado-para-precision-y-estilo-20144385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teclado-y-mouse-gamer-retroiluminado-para-precision-y-estilo-20144385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942527/image-962a40236281453280ef42ddb154ea88.jpg?v=639203292429930000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teclado Y Mouse Alambrico Escribe Y Navega Con Precision",
-        "precio_oferta": "$66.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teclado-y-mouse-alambrico-escribe-y-navega-con-precision-20144384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teclado-y-mouse-alambrico-escribe-y-navega-con-precision-20144384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942522/image-85580a3fd93a446f8fba2af9fbae0a32.jpg?v=639203292426930000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Diadema Inalambrica Con Luces LED Y Sonido Potente",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/diadema-inalambrica-con-luces-led-y-sonido-potente-20144378/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/diadema-inalambrica-con-luces-led-y-sonido-potente-20144378/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942499/image-b9e9552c997f4755b311757a3181dc70.jpg?v=639203291160000000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Campana Extractora Electrolux  empotrable de pared 60cm 3 velocidades Negro DE6SB",
-        "precio_oferta": "$239.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/campana-extractora-electrolux--empotrable-de-pared-60cm-3-velocidades-negro-de6sb-20145256/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/campana-extractora-electrolux--empotrable-de-pared-60cm-3-velocidades-negro-de6sb-20145256/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964540/image-94a810d6eaa646c690ba3c81f5943018.jpg?v=639281001561500000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas Electrolux 20L Recetas Programadas Negro EMDZ20S8GAB",
-        "precio_oferta": "$219.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-recetas-programadas-negro-emdz20s8gab-20145114/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-recetas-programadas-negro-emdz20s8gab-20145114/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962945/image-6dc54929d0d9471cbe43e82fe77627a7.jpg?v=639279740252800000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Aspiradora Vertical con Cable Electrolux 1450W 2 en 1 Filtro HEPA Azul STK14",
-        "precio_oferta": "$119.900 COP",
-        "descuento_percent": 57,
-        "url_product": "https://www.jumbocolombia.com/aspiradora-vertical-con-cable-electrolux-1450w-2-en-1-filtro-hepa-azul-stk14-20145096/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/aspiradora-vertical-con-cable-electrolux-1450w-2-en-1-filtro-hepa-azul-stk14-20145096/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962799/image-5fce3a1b5f814861bdf019b230ef8b4e.jpg?v=639277775726130000",
-        "fecha": "2026-12-11 08:55:29"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cepillo Voluminizador Vivitar PG7250 Alisa y Ondula Fucsia",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/cepillo-voluminizador-vivitar-pg7250-alisa-y-ondula-fucsia-20087627/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cepillo-voluminizador-vivitar-pg7250-alisa-y-ondula-fucsia-20087627/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/524785/image-a0eca0c674e34a36a08b9f06cc8453c8.jpg?v=638309998731970000",
         "fecha": "2026-12-11 08:55:29"
     }
 ]
