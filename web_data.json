@@ -1,5 +1,525 @@
 [
     {
+        "comercio": "Vélez",
+        "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA OVERSIZE PARA MUJER SAVIA",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041076-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041076-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324368/1041076-23-01.jpg?v=639237830846000000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
+        "precio_oferta": "$139.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
+        "precio_oferta": "$184.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA MUJER SAVANNA GRAIN STITCH",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041305-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041305-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308892/1041305-00-01-Tenis-de-cuero.jpg?v=639162678798900000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
+        "precio_oferta": "$219.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA MUJER CLASSIC 1.0",
+        "precio_oferta": "$209.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309350/1041558-31-01-Tenis-deportivos.jpg?v=639168874435800000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIDO CON TEXTURA PARA HOMBRE CAYENA",
+        "precio_oferta": "$144.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1041043-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1041043-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318040/1041043-32-01-Polo-tejida.jpg?v=639203291152100000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288459/1037850-23-01-Polo.jpg?v=638760063838400000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
+        "precio_oferta": "$719.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
+        "precio_oferta": "$1.099.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305772/1041322-00-01-Tenis-deportivos.jpg?v=639112655398800000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS DE CUERO PARA HOMBRE HALO",
+        "precio_oferta": "$211.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300604/1040333-02-01-Tenis-de-cuero.jpg?v=639032275117730000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
+        "precio_oferta": "$239.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/322822/1040886-11-01.jpg?v=639226660245070000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
+        "precio_oferta": "$679.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318089/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295561070000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EBRO DE CUERO PARA HOMBRE SILUETA TRUCKER",
+        "precio_oferta": "$1.799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/290162/1035983-02-01-Chaqueta-de-cuero.jpg?v=638790363332370000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO ENVEJECIDO PARA HOMBRE",
+        "precio_oferta": "$999.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307827/1041861-11-01-Chaqueta-de-cuero.jpg?v=639149072700930000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$559.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310377/1040362-58-01-Chaqueta-de-cuero.jpg?v=639177402098400000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA ARON EN GAMUZA PARA HOMBRE DETALLE CUERO",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/326833/1036543-33-01.jpg?v=639255919288100000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS CABERNET 2.0 EN CUERO PARA HOMBRE",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/313333/1040110-23-01-Tenis-de-cuero.jpg?v=639185352048830000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA MUJER FLAIR",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041477-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041477-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308608/1041477-32-01-Tenis-de-cuero.jpg?v=639155821563000000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$699.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300924/1040362-00-01-Chaqueta-de-cuero.jpg?v=639035672995200000",
+        "fecha": "2026-12-11 13:31:43"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
+        "precio_oferta": "$907.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
+        "precio_oferta": "$1.349.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
+        "precio_oferta": "$583.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PELO PRINT VENADO PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304100/1041308-02-02-Chaqueta-de-cuero.jpg?v=639276044288370000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
+        "precio_oferta": "$1.749.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TAROA EN CUERO METALIZADO Y CORDÓN TEJIDO PARA MUJER",
+        "precio_oferta": "$1.439.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305150/1040207-36-01-Chaqueta-de-cuero.jpg?v=639276045304300000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA ATACAMA MANGA LARGA PARA MUJER FIT HOLGADA",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308106/1040295-32-01-Camisa-manga-larga.jpg?v=639153244291500000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA TIPO GLOBO PARA MUJER BILA",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/321880/1041121-32-01.jpg?v=639222297009870000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA PARA MUJER SERENO",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308207/1040392-32-01-Camisa-manga-corta.jpg?v=639154907806600000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE GAMUZA PARA MUJER SERRANO",
+        "precio_oferta": "$799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302656/1040278-02-01.jpg?v=639276048002030000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
+        "fecha": "2026-12-11 13:31:42"
+    },
+    {
         "comercio": "Falabella",
         "titulo": "Radio de Bolsillo AMFM Alta Sensibilidad",
         "precio_oferta": "$60.900 COP",
@@ -4478,525 +4998,5 @@
         "url_final": "https://www.olimpica.com/mi-set-de-belleza-barbie-1002415588/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2499321/image-f471511703e340e9a14f4e42a5e3cb36.jpg?v=639280404341930000",
         "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Belleza Tatto & Nails Art Toy Logic",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-belleza-tatto---nails-art-toy-logic-1002415587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-belleza-tatto---nails-art-toy-logic-1002415587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2499316/image-00e72864dfc247989aeda95b4ddfa75a.jpg?v=639280404215270000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Piano Infantil Mediano Barbie Musicales En Casa",
-        "precio_oferta": "$59.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/piano-infantil-mediano-barbie-musicales-en-casa-1002415572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/piano-infantil-mediano-barbie-musicales-en-casa-1002415572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2499253/image-55471843271743058949dda78d901be8.jpg?v=639280402331670000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "FIFA Rompecabezas 16 Equipos y Mascota 42 Piezas Fútbol 2026",
-        "precio_oferta": "$7.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/fifa-rompecabezas-16-equipos-y-mascota-42-piezas-futbol-2026-1002408404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/fifa-rompecabezas-16-equipos-y-mascota-42-piezas-futbol-2026-1002408404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412641/image-16e86e1d7b494ab08c3bc8177e829a2d.jpg?v=639174025427700000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Control Remoto Super Stunt Recargable con Control Motion Speed Race",
-        "precio_oferta": "$91.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-control-remoto-super-stunt-recargable-con-control-motion-speed-race-1002407442/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-control-remoto-super-stunt-recargable-con-control-motion-speed-race-1002407442/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2407058/image-5cebc2bd8e794f9cb8dec3a3e20fa643.jpg?v=639163810244030000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Trompeta Musical Infantil con Luces y Sonidos Divertidos",
-        "precio_oferta": "$21.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/trompeta-musical-infantil-con-luces-y-sonidos-divertidos-1002386700/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/trompeta-musical-infantil-con-luces-y-sonidos-divertidos-1002386700/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160708/image-c952fa333c9b4bd4a6a52361b8e4935e.jpg?v=638919847407000000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Secador de Cabello Profesional 5 en 1 RE-2051",
-        "precio_oferta": "$60.000 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-secador-de-cabello-profesional-5-en-1-re-2051-1002418709/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-secador-de-cabello-profesional-5-en-1-re-2051-1002418709/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2529293/image-40550b7831e34408950cc5f130b44859.jpg?v=639318355128530000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Porta Plato Navideño Rojo 33 x 33 x 2 Cm",
-        "precio_oferta": "$5.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-rojo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-rojo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254850/XM25171-508-.jpg?v=638943297751330000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Campana para Colgar 6 x 6 x 6 Cm",
-        "precio_oferta": "$8.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/campana-p-colgar-6x6x6cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/campana-p-colgar-6x6x6cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254829/200-2000404.jpg?v=638943284938800000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura De Accion Deluxe Piplup 7Cm Color Metalico - Pokemon",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-de-accion-deluxe-piplup-7cm-color-metalico---pokemon-1002364237/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-de-accion-deluxe-piplup-7cm-color-metalico---pokemon-1002364237/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1584902/image-7a1e3ab9543f4d8d8843796f9ea14482.jpg?v=638670403168930000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Organizador Metálico 4 Muñecas Barbie and Friends Estuche de Colección",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/organizador-metalico-4-muñecas-barbie-and-friends-estuche-de-coleccion-1002415434/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/organizador-metalico-4-muñecas-barbie-and-friends-estuche-de-coleccion-1002415434/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2498612/image-2784e960c20b4a8e8b50c924c764f093.jpg?v=639280350336270000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Santa Decorativo Golden 23 x 15 x 40,5 Cm",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/santa-decor-23x15x40-5cm-golden/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/santa-decor-23x15x40-5cm-golden/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485538/160-4503950sm.jpg?v=639265680388330000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Vaso Navideño Nieve",
-        "precio_oferta": "$3.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/vaso-navideño-nieve/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/vaso-navideño-nieve/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254861/NB25171-80-.jpg?v=638943304802200000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Control Remoto Súper Velocidad Speed Race",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-control-remoto-super-velocidad-speed-race-1002410584/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-control-remoto-super-velocidad-speed-race-1002410584/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2430779/image-87c61248499245a58e601e62c005b4f5.jpg?v=639210232670900000",
-        "fecha": "2026-12-11 12:50:21"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Televisor Caixun 55 Pulgadas Qled UHD WHALEOS Tv C55Kaugq",
-        "precio_oferta": "$1.442.961 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm--google-tv-qled-uhd-c55kaugq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm--google-tv-qled-uhd-c55kaugq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411353/C55KAUZQ_0.jpg?v=639173217754870000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cabecera Doble Phoenix Nogal",
-        "precio_oferta": "$244.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cabecera-doble-phoenix-nogal-1002319287/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cabecera-doble-phoenix-nogal-1002319287/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1150887/image-480e420b59ab43858d8569cfac53d7ce.jpg?v=638296908500200000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cabecera Doble Phoenix Blanco",
-        "precio_oferta": "$244.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cabecera-doble-phoenix-blanco-1002318697/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cabecera-doble-phoenix-blanco-1002318697/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1147485/image-d7d4a589ee354ffba8168f397da6a2a2.jpg?v=638296144387200000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Essen Almendra/Blanco",
-        "precio_oferta": "$112.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-essen-almendra-blanco-1002319353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-essen-almendra-blanco-1002319353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1151357/image-6eed64177a0849b0924e3858b0466e68.jpg?v=638296912206700000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Queen Sleep Sense Colchones Relax 160x190x35cm  Resortado Firmeza Intermedia",
-        "precio_oferta": "$1.149.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-queen-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325987/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-queen-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325987/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1225822/image-f4d8f64dd5a34ce494152c962b2113c7.jpg?v=638352535908430000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Escritorio Bonn - Almendra",
-        "precio_oferta": "$128.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/escritorio-bonn---almendra-1002378782/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/escritorio-bonn---almendra-1002378782/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1847510/image-5f24df30ff174dd8aef779259037cc6a.jpg?v=638816217195100000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Doble Easy Life Colchones Relax 140x190x22cm  Resortado Firmeza Suave",
-        "precio_oferta": "$619.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-doble-easy-life-colchones-relax-140x190x22cm-resortado-firmeza-suave-1002326030/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-easy-life-colchones-relax-140x190x22cm-resortado-firmeza-suave-1002326030/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226284/image-9648761f15014ed5ac4a8c6c8ab5847b.jpg?v=638352547616170000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Parlante Lg Xboom Bounce 30 Watts Bluetooth Altavoz",
-        "precio_oferta": "$506.961 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/parlante-lg-xboom-bounce-bluetooth-altavoz-30-watts/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/parlante-lg-xboom-bounce-bluetooth-altavoz-30-watts/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2354559/8806096327234_1.jpg?v=639071070358070000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Micrófonos Set X2 K9 Para Celular 30541",
-        "precio_oferta": "$22.971 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/microfonos-set-x2-k9-para-celular-30541-1002384193/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/microfonos-set-x2-k9-para-celular-30541-1002384193/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2147120/image-ceb33e3cfd3140839db1e0b324cabc25.jpg?v=638907842484930000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Colchones Relax Sleep Sense Doble con Base Cama 140 x 190 x 35 Cm",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-doble-con-base-cama-sleep-sense-colchones-relax-140x190x35cm-resortado-firmeza-intermedia-1002326601/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-con-base-cama-sleep-sense-colchones-relax-140x190x35cm-resortado-firmeza-intermedia-1002326601/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1236005/image-61304ad2c01b4751a3e39034effad368.jpg?v=638360880835400000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Sofacama  Sabath Tela Azul",
-        "precio_oferta": "$859.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/sofacama--sabath-tela-azul-1002316676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/sofacama--sabath-tela-azul-1002316676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1130331/image-f38449ae53a145459eb07d4eba78e37e.jpg?v=638264018581970000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Sofacama  Sabath Tela Rojo",
-        "precio_oferta": "$859.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/sofacama--sabath-tela-rojo-1002312620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/sofacama--sabath-tela-rojo-1002312620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1111040/image-5b8333ff9f7a41e393d4b902340ff4ad.jpg?v=638219490650430000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Sofacama  Sabath Tela Gris",
-        "precio_oferta": "$859.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/sofacama--sabath-tela-gris-1002312588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/sofacama--sabath-tela-gris-1002312588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1110884/image-868e1ba126834344916aa0b6edb5aaf9.jpg?v=638219490122170000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón King Sleep Sense Colchones Relax 200x200x35cm  Resortado Firmeza Intermedia + 2 Almohadas",
-        "precio_oferta": "$1.429.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-king-sleep-sense-colchones-relax-200x200x35cm-resortado-firmeza-intermedia---2-almohadas-1002326016/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-king-sleep-sense-colchones-relax-200x200x35cm-resortado-firmeza-intermedia---2-almohadas-1002326016/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226123/image-977f4cda6ea64fd6bc48ceb26da02c51.jpg?v=638352543107200000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Queen con Base Cama Sleep Sense Colchones Relax 160x190x35cm  Resortado Firmeza Intermedia",
-        "precio_oferta": "$1.599.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-queen-con-base-cama-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325997/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-queen-con-base-cama-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325997/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1225930/image-83e67b4fce634723b811fc5b30db5546.jpg?v=638352538092270000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuna + Cómoda Luna Blanco",
-        "precio_oferta": "$548.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cuna---comoda-luna-blanco-1002412014/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuna---comoda-luna-blanco-1002412014/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2455024/image-df14648832db42669741d6e2016360f1.jpg?v=639245604879600000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Doble  Vital Air Colchones Relax 140x190x22cm  Resortado Firmeza Suave + 2 Almohadas + 1 Protector",
-        "precio_oferta": "$749.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-doble--vital-air-colchones-relax-140x190x22cm-resortado-firmeza-suave---2-almohadas---1-protector-1002326035/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble--vital-air-colchones-relax-140x190x22cm-resortado-firmeza-suave---2-almohadas---1-protector-1002326035/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226334/image-3a417f5911be4f91884a43721bd5bd3c.jpg?v=638352548533200000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Automóvil Eléctrico Tipo BMW Montable Eléctrico Niños",
-        "precio_oferta": "$588.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/automovil-electrico-tipo-bmw-montable-electrico-niños-1002348229/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/automovil-electrico-tipo-bmw-montable-electrico-niños-1002348229/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1449089/image-f47addf8f9fa4b0aa6367867ac3262de.jpg?v=638537414976600000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Essen - Blanco/Almendra",
-        "precio_oferta": "$113.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-essen---blanco-almendra-1002409039/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-essen---blanco-almendra-1002409039/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2417174/image-939e7b8e0f614ebcbd5929208566ae27.jpg?v=639180882328330000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Essen Almendra",
-        "precio_oferta": "$117.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-essen-almendra-1002319284/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-essen-almendra-1002319284/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1150860/image-7eb7a43014cd47ce9601255090dc89e2.jpg?v=638296908497470000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo 2 mesas de noche con puerta Essen - Almendra",
-        "precio_oferta": "$235.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/combo-2-mesas-de-noche-con-puerta-essen---almendra-1002378785/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-2-mesas-de-noche-con-puerta-essen---almendra-1002378785/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1847538/image-aa1fce972e8646528d133cc5f48238a2.jpg?v=638816222502530000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cama doble Kaia - Almendra/Blanco",
-        "precio_oferta": "$394.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cama-doble-kaia---almendra-blanco-1002239201/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cama-doble-kaia---almendra-blanco-1002239201/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/736968/image-437cfabfc32642589a9b18d01fff8cbe.jpg?v=637783752635430000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Escritorio Gamer Osaka Negro/Azul",
-        "precio_oferta": "$260.990 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/escritorio-gamer-osaka-negro-azul-1002318698/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/escritorio-gamer-osaka-negro-azul-1002318698/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1153118/Gamer.jpg?v=638297890025000000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Escritorio Seattle Blanco",
-        "precio_oferta": "$156.990 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/escritorio-seattle-blanco-1002330146/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/escritorio-seattle-blanco-1002330146/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1287307/image-488731a1b3824882aeffb8304a3411a9.jpg?v=638415547490000000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Relax Tamaño Queen 160x190x28cm  VitaRest Con Resortes Firmeza Intermedia Confortable Con Pillow Top",
-        "precio_oferta": "$949.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-relax-tamaño-queen-160x190x28cm--vitarest-con-resortes-firmeza-intermedia-confortable-con-pillow-top-1002381760/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-relax-tamaño-queen-160x190x28cm--vitarest-con-resortes-firmeza-intermedia-confortable-con-pillow-top-1002381760/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1887154/image-8cd9df72b03b4f229f923c05e804412f.jpg?v=638881285560630000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Aro de Luz VTA 12\" 3 Tonos de Luz",
-        "precio_oferta": "$49.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/aro-de-luz-vta-12--3-tonos-de-luz-1002376646/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/aro-de-luz-vta-12--3-tonos-de-luz-1002376646/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1828636/image-b051cf3caf55458a884d236ebd2d9226.jpg?v=638786173568700000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Parlante Jbl Partybox 130 Bluetooth 200 W Rms",
-        "precio_oferta": "$1.189.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/parlante-jbl-partybox-130-bluetooth-200-w-rms-1002407524/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/parlante-jbl-partybox-130-bluetooth-200-w-rms-1002407524/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2407421/image-4865f281a8ed46c4a2a590dc53a99338.jpg?v=639166228676070000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Sencillo Vital Air Colchones Relax 100x190x22cm  Resortado Firmeza Suave",
-        "precio_oferta": "$559.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-sencillo-vital-air-colchones-relax-100x190x22cm-resortado-firmeza-suave-1002326031/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-sencillo-vital-air-colchones-relax-100x190x22cm-resortado-firmeza-suave-1002326031/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226303/image-f88f0bc47d8147d9bd39a2b3d6c02468.jpg?v=638352547807000000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mueble de Baño con Lavamanos Graz Almendra/Blanco",
-        "precio_oferta": "$308.990 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/mueble-de-baño-con-lavamanos-graz-almendra-blanco-1002381488/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mueble-de-baño-con-lavamanos-graz-almendra-blanco-1002381488/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1882731/image-700d20f71a9c4efda59759a6ee6fe136.jpg?v=638875853750600000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Flotante Roma Natural/Blanco Apagado 30X20X33,6",
-        "precio_oferta": "$134.990 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-flotante-roma---natural-blanco-apagado-1000034113/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-flotante-roma---natural-blanco-apagado-1000034113/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/680481/image-03267a4d84ca48718fa9dd260a3d1474.jpg?v=637668211662800000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cama sencilla Viena - Almendra/Blanco",
-        "precio_oferta": "$277.990 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cama-sencilla-viena---almendra-blanco-1002239199/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cama-sencilla-viena---almendra-blanco-1002239199/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/736961/image-78d74065b5db465f926dd92d81156846.jpg?v=637783752026500000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa auxiliar Arlo Negro",
-        "precio_oferta": "$197.990 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/mesa-auxiliar-arlo-negro-1002412007/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-auxiliar-arlo-negro-1002412007/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2454638/image-bffae3bd805647eca9c04f130431fdbb.jpg?v=639244796223300000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cepillo Voluminizador Vivitar PG7250 Alisa y Ondula Fucsia",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cepillo-voluminizador-vivitar-pg7250-alisa-y-ondula-fucsia-1002316398/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cepillo-voluminizador-vivitar-pg7250-alisa-y-ondula-fucsia-1002316398/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1129267/image-2e0b1a842df8417f830a83118cbed0ef.jpg?v=638259759128970000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Camara Web Vivitar VWC101 360º Microsoft Y Mac USB 3.5 mm",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/camara-web-vivitar-vwc101-360-microsoft-y-mac-usb-3-5-mm-1002316394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/camara-web-vivitar-vwc101-360-microsoft-y-mac-usb-3-5-mm-1002316394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1129257/image-c48f45f5c1b44792a7f3234458f262cc.jpg?v=638259759125530000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Doble Confort Plus 140x190",
-        "precio_oferta": "$999.000 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-doble-confort-plus-140x190-1002409680/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-confort-plus-140x190-1002409680/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2423688/image-ab8cfd587a6247cf83518da4e33ffebc.jpg?v=639196517670800000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Controlador Casa Inteligente Zigbee VTA+ WiFi 2.4 GHz Para Hasta 50 Dispositivos Zigbee",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/controlador-casa-inteligente-zigbee-vta--wifi-2-4-ghz-para-hasta-50-dispositivos-zigbee-1002405318/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/controlador-casa-inteligente-zigbee-vta--wifi-2-4-ghz-para-hasta-50-dispositivos-zigbee-1002405318/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2386577/image-5b192a8cea0a4a7085132baf765f19ff.jpg?v=639124006854630000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "reloj casio F-91WM-3A verde unisex retro",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/reloj-casio-f-91wm-3a-verde-unisex-retro-1002249826/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/reloj-casio-f-91wm-3a-verde-unisex-retro-1002249826/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/793171/image-795e15e5a80245d7a21b426d2cf641c5.jpg?v=637824426195200000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Pizarra Electrónica Xiaomi LCD Writing Tablet 13.5? (Color Edition)",
-        "precio_oferta": "$119.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/pizarra-electronica-xiaomi-lcd-writing-tablet-13-5?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/pizarra-electronica-xiaomi-lcd-writing-tablet-13-5?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1834551/image-5b1bf3d581bb4296bb255abf048448d1.jpg?v=638792203997900000",
-        "fecha": "2026-12-11 12:50:20"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Par de Pesas Hexagonales 20 lbs Encauchetadas 40 Lbs en Total",
-        "precio_oferta": "$199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/par-de-pesas-hexagonales-20-lbs-encauchetadas-40-lbs-en-total-1002415070/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/par-de-pesas-hexagonales-20-lbs-encauchetadas-40-lbs-en-total-1002415070/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2491302/image-2f81a292ff5c462bb8a6995c1bc25196.jpg?v=639275164439200000",
-        "fecha": "2026-12-11 12:50:20"
     }
 ]
