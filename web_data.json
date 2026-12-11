@@ -1,5 +1,915 @@
 [
     {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón en Encaje",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-en-encaje/30071934-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-en-encaje/30071934-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw716fdac7/images/hi-res/modelo/Pantalones-Para-Mujer-30071934-10020_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Estampada Manga Corta, Escote Redondo, Con Recogidos En Hombros Y Laterales.",
+        "precio_oferta": "$20.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-estampada-manga-corta--escote-redondo--con-recogidos-en-hombros-y-laterales./30093504-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-estampada-manga-corta--escote-redondo--con-recogidos-en-hombros-y-laterales./30093504-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwe7dd7e48/images/hi-res/modelo/Camisetas-Para-Mujer-30093504-4186_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Estampada.",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-estampada./30123357-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-estampada./30123357-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw5b8ec2eb/images/hi-res/modelo/Blusas-De-Mujer-30123357-51_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Bermuda Paper Bag con Cinturón",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/bermuda-paper-bag-con-cinturon/30100363-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/bermuda-paper-bag-con-cinturon/30100363-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw3e19bf09/images/hi-res/modelo/Bermudas-Para-Mujer-30100363-80385_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Unicolor Con Cruce",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-unicolor-con-cruce/30123292-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-unicolor-con-cruce/30123292-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwa9f618da/images/hi-res/modelo/Blusas-De-Mujer-30123292-30176_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Con Escote En V, Mangas Con Volado Y Entorchado En Centro Frente",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-con-escote-en-v--mangas-con-volado-y-entorchado-en-centro-frente/30123190-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-con-escote-en-v--mangas-con-volado-y-entorchado-en-centro-frente/30123190-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw38db5a74/images/hi-res/modelo/blusas-de-mujer-30123190-61324_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Capri Con Bolsillos Laterales",
+        "precio_oferta": "$32.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-capri-con-bolsillos-laterales/30071535.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-capri-con-bolsillos-laterales/30071535.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw263c2274/images/hi-res/modelo/pantalones-para-mujer-30071535-10225_2.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camisa Cuello Resort",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camisa-cuello-resort/30010630-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camisa-cuello-resort/30010630-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw2a71a507/images/hi-res/modelo/Blusas-De-Mujer-30010630-60628_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Con Cuello Doble Escote En V",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-con-cuello-doble-escote-en-v/30123205-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-con-cuello-doble-escote-en-v/30123205-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw6e8d7e6a/images/hi-res/modelo/blusas-de-mujer-30123205-5128_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Estampada En Degrade",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-estampada-en-degrade/30123289-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-estampada-en-degrade/30123289-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwcfae5c78/images/hi-res/modelo/Blusas-De-Mujer-30123289-30176_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Manga 3/4 Estampada",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-manga-3%2F4-estampada/30123153-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-manga-3%2F4-estampada/30123153-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb01e46eb/images/hi-res/modelo/blusas-de-mujer-30123153-5723_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Capri Tiro Alto",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-capri-tiro-alto/30071773.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-capri-tiro-alto/30071773.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwafd222fc/images/hi-res/modelo/pantalones-para-mujer-30071773-61261_2.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:54"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pareo Estampado",
+        "precio_oferta": "$26.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pareo-estampado/30470139-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pareo-estampado/30470139-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw86fe028f/images/hi-res/2022-2023/Accesorios-Para-Mujer-30470139-4015_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Gafas de Sol Ovaladas para Mujer",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/gafas-de-sol-ovaladas-para-mujer/30490165-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/gafas-de-sol-ovaladas-para-mujer/30490165-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dweba6f123/images/hi-res/2022-2023/Accesorios-Para-Mujer-30490165-10_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Monedero Texturizado en Efecto Cuero",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/monedero-texturizado-en-efecto-cuero/30560022.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/monedero-texturizado-en-efecto-cuero/30560022.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw493d454e/images/hi-res/2022-2023/Accesorios-Para-Mujer-30560022-0097_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Para Mujer Curvy Manga Sisa",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-para-mujer-curvy-manga-sisa/14091435-PER-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-para-mujer-curvy-manga-sisa/14091435-PER-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwa4c5f234/images/hi-res/modelo/Camisetas-Para-Mujer-Tallas-14-24-14091435-52334_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Para Mujer",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-para-mujer/30071900-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-para-mujer/30071900-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwaadafd73/images/hi-res/modelo/Pantalones-Para-Mujer-30071900-197_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon estampado con cinturón incluido y hebilla para mujer",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-con-cinturon-incluido-y-hebilla-para-mujer/30071982-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-con-cinturon-incluido-y-hebilla-para-mujer/30071982-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw6d30c7fe/images/hi-res/modelo/Pantalones-Para-Mujer-30071982-8868_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Bermuda Corta Casual",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/bermuda-corta-casual/30100371-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/bermuda-corta-casual/30100371-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwcf991fee/images/hi-res/modelo/Bermudas-Para-Mujer-30100371-60558_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Chaleco Largo Unicolor",
+        "precio_oferta": "$44.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/chaleco-largo-unicolor/30250045-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/chaleco-largo-unicolor/30250045-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb41d1f81/images/hi-res/modelo/Chaquetas-Para-Mujer-30250045-78090_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Vestido Estampado",
+        "precio_oferta": "$50.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/vestido-estampado/30171041-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/vestido-estampado/30171041-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwafb95ae3/images/hi-res/modelo/Vestidos-Para-Mujer-30171041-74899_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon fluido estampado",
+        "precio_oferta": "$53.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-fluido-estampado/30072065-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-fluido-estampado/30072065-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw431f8bbe/images/hi-res/modelo/Pantalones-Para-Mujer-30072065-1021_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón a Rayas",
+        "precio_oferta": "$44.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-a-rayas/30072004-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-a-rayas/30072004-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwe9b8e79d/images/hi-res/modelo/Pantalones-Para-Mujer-30072004-10176_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Texturizado Unicolor",
+        "precio_oferta": "$56.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-texturizado-unicolor/30072074-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-texturizado-unicolor/30072074-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw8a1096a2/images/hi-res/modelo/Pantalones-Para-Mujer-30072074-0001_2.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Con Pedrería Cuello V Para Mujer",
+        "precio_oferta": "$44.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-con-pedreria-cuello-v-para-mujer/30123408-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-con-pedreria-cuello-v-para-mujer/30123408-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb3e45f4a/images/hi-res/modelo/Blusas-De-Mujer-30123408-20163_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camisa Estampada Manga Larga",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camisa-estampada-manga-larga/30010737-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camisa-estampada-manga-larga/30010737-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwa0d682da/images/hi-res/modelo/Blusas-De-Mujer-30010737-1021_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Falda estampada",
+        "precio_oferta": "$50.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/falda-estampada/30140406-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/falda-estampada/30140406-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwfc012b43/images/hi-res/modelo/Faldas-De-Moda-30140406-217_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon capri estampado",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-capri-estampado/30072062-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-capri-estampado/30072062-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw8d25db4c/images/hi-res/modelo/Pantalones-Para-Mujer-30072062-78987_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Estampado Capri",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-capri/30071625-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-capri/30071625-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw226c006b/images/hi-res/modelo/pantalones-para-mujer-30071625-51896_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Panty Cachetero En Encaje Unicolor",
+        "precio_oferta": "$5.370 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/panty-cachetero-en-encaje-unicolor/30800017.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/panty-cachetero-en-encaje-unicolor/30800017.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwdbd6c69d/images/hi-res/modelo/ropa-para-mujer-30800017-71718_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Chaleco Unicolor",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/chaleco-unicolor/30250041-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/chaleco-unicolor/30250041-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw5148d699/images/hi-res/modelo/Chaquetas-Para-Mujer-30250041-80605_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Vestido Estampado con Anudado",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/vestido-estampado-con-anudado/30171020-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/vestido-estampado-con-anudado/30171020-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwba86e07a/images/hi-res/modelo/Vestidos-Para-Mujer-30171020-197_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Set X 3 Anillos",
+        "precio_oferta": "$26.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/set-x-3-anillos/30450110-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/set-x-3-anillos/30450110-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw4db65431/images/hi-res/2022-2023/Accesorios-Para-Mujer-30450110-0072_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Chaleco Largo Con Aberturas Laterales",
+        "precio_oferta": "$50.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/chaleco-largo-con-aberturas-laterales/30250024-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/chaleco-largo-con-aberturas-laterales/30250024-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw6858eeed/images/hi-res/modelo/chaquetas-para-mujer-30250024-10020_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Chaleco estampado con botones martillados para mujer",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/chaleco-estampado-con-botones-martillados-para-mujer/30250037-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/chaleco-estampado-con-botones-martillados-para-mujer/30250037-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw4dd0621e/images/hi-res/modelo/Chaquetas-Para-Mujer-30250037-8868_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Vestido estampado manga corta",
+        "precio_oferta": "$59.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/vestido-estampado-manga-corta/30171046-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/vestido-estampado-manga-corta/30171046-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw2b208c86/images/hi-res/modelo/Vestidos-Para-Mujer-30171046-217_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Formal a Cuadros",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-formal-a-cuadros/30071962-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-formal-a-cuadros/30071962-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw900675d4/images/hi-res/modelo/Pantalones-Para-Mujer-30071962-80080_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Estampado Beatriz Camacho",
+        "precio_oferta": "$56.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-beatriz-camacho/30071911-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-beatriz-camacho/30071911-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw21d9650c/images/hi-res/modelo/Pantalones-Para-Mujer-30071911-8604_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Vestido Corto Drapeado Lateral Para Mujer",
+        "precio_oferta": "$26.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/vestido-corto-drapeado-lateral-para-mujer/30171066.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/vestido-corto-drapeado-lateral-para-mujer/30171066.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwe8e3c380/images/hi-res/modelo/Vestidos-Para-Mujer-30171066-78265_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Saco Tejido con Lurex",
+        "precio_oferta": "$29.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/saco-tejido-con-lurex/30330589-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/saco-tejido-con-lurex/30330589-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw2f239402/images/hi-res/modelo/Sacos-Para-Mujer-30330589-3532_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Saco unicolor para mujer",
+        "precio_oferta": "$29.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/saco-unicolor-para-mujer/30330632-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/saco-unicolor-para-mujer/30330632-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw353ca983/images/hi-res/modelo/Sacos-Para-Mujer-30330632-71024_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Saco Manga Larga Con Lurex",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/saco-manga-larga-con-lurex/30330594-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/saco-manga-larga-con-lurex/30330594-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw798949cf/images/hi-res/modelo/Sacos-Para-Mujer-30330594-10_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Casual con Prenses",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-casual-con-prenses/30071841.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-casual-con-prenses/30071841.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw933f1d6a/images/hi-res/modelo/Pantalones-Para-Mujer-30071841-5959_2.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Estampada Manga Corta Con Ruche",
+        "precio_oferta": "$17.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-estampada-manga-corta-con-ruche/30093341.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-estampada-manga-corta-con-ruche/30093341.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw6099002a/images/hi-res/2022-2023/camisetas-para-mujer-30093341-61358_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Manga Corta Corrida En Satin Para Mujer",
+        "precio_oferta": "$29.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-manga-corta-corrida-en-satin-para-mujer/30123492-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-manga-corta-corrida-en-satin-para-mujer/30123492-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw70e8d003/images/hi-res/modelo/Blusas-De-Mujer-30123492-40085_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Con Manga Acampanada Para Mujer",
+        "precio_oferta": "$29.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-con-manga-acampanada-para-mujer/30123527-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-con-manga-acampanada-para-mujer/30123527-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw9759adfe/images/hi-res/modelo/Blusas-De-Mujer-30123527-1700_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Bota Ancha",
+        "precio_oferta": "$53.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-bota-ancha/30071902-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-bota-ancha/30071902-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw3c582835/images/hi-res/2022-2023/Pantalones-Para-Mujer-30071902-8853_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Formal Tiro Alto",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-formal-tiro-alto/30071956-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-formal-tiro-alto/30071956-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwf5448790/images/hi-res/modelo/Pantalones-Para-Mujer-30071956-51964_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Chino Estampado Con Cinturón",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-chino-estampado-con-cinturon/30071536.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-chino-estampado-con-cinturon/30071536.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw19b2a5e7/images/hi-res/modelo/pantalones-para-mujer-30071536-8262_2.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Estampado Beatriz Camacho",
+        "precio_oferta": "$56.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-beatriz-camacho/30071912-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-beatriz-camacho/30071912-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwf27b408f/images/hi-res/modelo/Pantalones-Para-Mujer-30071912-52339_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Tiro Alto Unicolor",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-tiro-alto-unicolor/30071887-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-tiro-alto-unicolor/30071887-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw0abb2ef4/images/hi-res/modelo/Pantalones-Para-Mujer-30071887-60094_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Casual con Doblez",
+        "precio_oferta": "$53.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-casual-con-doblez/30071933-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-casual-con-doblez/30071933-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw6c0390bc/images/hi-res/modelo/Pantalones-Para-Mujer-30071933-20147_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Recto Estampado",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-recto-estampado/30071833-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-recto-estampado/30071833-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw240a43da/images/hi-res/2022-2023/pantalones-para-mujer-30071833-80370_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Estampado Floral",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-floral/30071961-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-floral/30071961-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw04f1be01/images/hi-res/modelo/Pantalones-Para-Mujer-30071961-51_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalón Moda Bota Recta",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-moda-bota-recta/30071798-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-moda-bota-recta/30071798-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw422e62cf/images/hi-res/modelo/pantalones-para-mujer-30071798-5128_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Emanga Globo Estampada",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-emanga-globo-estampada/30123596-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-emanga-globo-estampada/30123596-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwa533183c/images/hi-res/modelo/Blusas-De-Mujer-30123596-3441_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Panty Chatero Estampado Invisible",
+        "precio_oferta": "$5.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/panty-chatero-estampado-invisible/30800022-60.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/panty-chatero-estampado-invisible/30800022-60.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb47c881f/images/hi-res/modelo/ropa-para-mujer-30800022-10215_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Manga Corta Estampada",
+        "precio_oferta": "$17.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-manga-corta-estampada/30093644-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-manga-corta-estampada/30093644-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw0846db58/images/hi-res/modelo/Camisetas-Para-Mujer-30093644-60689_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta manga sisa unicolor para mujer",
+        "precio_oferta": "$29.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-manga-sisa-unicolor-para-mujer/30093714-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-manga-sisa-unicolor-para-mujer/30093714-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw64f0ce70/images/hi-res/modelo/Camisetas-Para-Mujer-30093714-8977_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Cuello Redondo, Manga Corta Y Cinturon",
+        "precio_oferta": "$20.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-cuello-redondo--manga-corta--y-cinturon/30093561-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-cuello-redondo--manga-corta--y-cinturon/30093561-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw7ea9bf5f/images/hi-res/modelo/Camisetas-Para-Mujer-30093561-51_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Estampado Fluido",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-fluido/14070703-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-fluido/14070703-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwbb085a9f/images/hi-res/modelo/Pantalones-Para-Mujer-14070703-61333_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Estampada con Ruche",
+        "precio_oferta": "$17.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-estampada-con-ruche/30093287.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-estampada-con-ruche/30093287.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw7b6a434a/images/hi-res/modelo/camisetas-para-mujer-30093287-10113_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon En Satin Para Mujer",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-en-satin-para-mujer/14070725-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-en-satin-para-mujer/14070725-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw4b4e1159/images/hi-res/modelo/Pantalones-Para-Mujer-14070725-197_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Estampada Manga Corta Al Codo",
+        "precio_oferta": "$20.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-estampada-manga-corta-al-codo/30093566-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-estampada-manga-corta-al-codo/30093566-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw1add7882/images/hi-res/modelo/Camisetas-Para-Mujer-30093566-20391_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Body Unicolor En Encaje",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/body-unicolor-en-encaje/30200009-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/body-unicolor-en-encaje/30200009-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw3bae0110/images/hi-res/modelo/Camisetas-Para-Mujer-30200009-52339_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Saco Tela De Textura Abierto Con Botones",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/saco-tela-de-textura-abierto-con-botones/30330537-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/saco-tela-de-textura-abierto-con-botones/30330537-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw9145b8da/images/hi-res/modelo/sacos-para-mujer-30330537-9498_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Saco Manga Larga Con Textura Escote Ojal",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/saco-manga-larga-con-textura-escote-ojal/14330219-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/saco-manga-larga-con-textura-escote-ojal/14330219-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw81a1e081/images/hi-res/modelo/sacos-para-mujer-tallas-14-24-14330219-80106_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Pantalon Estampado Recto",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/pantalon-estampado-recto/14070699-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/pantalon-estampado-recto/14070699-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw8c688906/images/hi-res/modelo/Pantalones-Para-Mujer-14070699-2315_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Resortada",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-resortada/30123506-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-resortada/30123506-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw17787bf8/images/hi-res/modelo/Blusas-De-Mujer-30123506-60202_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Saco texturizado con detalle",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/saco-texturizado-con-detalle/30330645-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/saco-texturizado-con-detalle/30330645-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwefb114f9/images/hi-res/modelo/Sacos-Para-Mujer-30330645-10225_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Con Volantes En Mangas Y Escote Unicolor",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-con-volantes-en-mangas-y-escote-unicolor/30123253-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-con-volantes-en-mangas-y-escote-unicolor/30123253-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwbbeae96b/images/hi-res/2022-2023/blusas-de-mujer-30123253-60202_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Chaqueta Kimono Estampado",
+        "precio_oferta": "$50.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/chaqueta-kimono-estampado/30080562-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/chaqueta-kimono-estampado/30080562-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwf40838c5/images/hi-res/modelo/Chaquetas-Para-Mujer-30080562-197_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Chaleco Casual",
+        "precio_oferta": "$47.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/chaleco-casual/30250032-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/chaleco-casual/30250032-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw9695b3e2/images/hi-res/2022-2023/Chaquetas-Para-Mujer-30250032-9011_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Sobrecamisa Masculina",
+        "precio_oferta": "$62.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/sobrecamisa-masculina/44013117-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/sobrecamisa-masculina/44013117-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw3ad253de/images/hi-res/modelo/Camisas-Para-Hombre-44013117-5787_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blazer Unicolor Para Mujer",
+        "precio_oferta": "$68.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blazer-unicolor-para-mujer/30400120.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blazer-unicolor-para-mujer/30400120.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw2c4d8445/images/hi-res/modelo/chaquetas-para-mujer-30400120-6763_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta en Encaje",
+        "precio_oferta": "$26.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-en-encaje/30093677-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-en-encaje/30093677-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw78c2dbe5/images/hi-res/2022-2023/Camisetas-Para-Mujer-30093677-52339_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camisa Unicolor Con Manga Bombacha",
+        "precio_oferta": "$44.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camisa-unicolor-con-manga-bombacha/14010190-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camisa-unicolor-con-manga-bombacha/14010190-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw28fb9e49/images/hi-res/modelo/Blusas-De-Mujer-Tallas-14-24-14010190-10020_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Manga Corta Estampada Campaña Beatriz Camacho",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-manga-corta-estampada-campana-beatriz-camacho/30093578-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-manga-corta-estampada-campana-beatriz-camacho/30093578-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw631f27df/images/hi-res/modelo/Camisetas-Para-Mujer-30093578-20147_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Manga Sisa Con Alforzas Y Cinturon",
+        "precio_oferta": "$38.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-manga-sisa-con-alforzas-y-cinturon/30123281-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-manga-sisa-con-alforzas-y-cinturon/30123281-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwac15ac2e/images/hi-res/modelo/Blusas-De-Mujer-30123281-40261_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Escote Cuadrado",
+        "precio_oferta": "$20.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-escote-cuadrado/30093565-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-escote-cuadrado/30093565-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb7fcfa0e/images/hi-res/modelo/Camisetas-Para-Mujer-30093565-51222_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Blusa Estampada Escote En V",
+        "precio_oferta": "$29.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/blusa-estampada-escote-en-v/30123546-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/blusa-estampada-escote-en-v/30123546-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw144d1a51/images/hi-res/modelo/Blusas-De-Mujer-30123546-217_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Falda Texturizada Con Abertura",
+        "precio_oferta": "$35.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/falda-texturizada-con-abertura/30140409-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/falda-texturizada-con-abertura/30140409-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb04ad08f/images/hi-res/modelo/Faldas-De-Moda-30140409-20444_2.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Manga Corta Estampada",
+        "precio_oferta": "$20.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-manga-corta-estampada/30093547-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-manga-corta-estampada/30093547-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw4fc684de/images/hi-res/modelo/Camisetas-Para-Mujer-30093547-30123_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta con Anudado",
+        "precio_oferta": "$17.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-con-anudado/30093544.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-con-anudado/30093544.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb5e8129f/images/hi-res/modelo/Camisetas-Para-Mujer-30093544-60094_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Bermuda Larga Guarda Polvo Tono Negro",
+        "precio_oferta": "$23.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/bermuda-larga-guarda-polvo-tono-negro/30100343-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/bermuda-larga-guarda-polvo-tono-negro/30100343-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwa43cb263/images/hi-res/modelo/bermudas-para-mujer-30100343-10_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Estampado Botánico",
+        "precio_oferta": "$20.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-estampado-botanico/30093554-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-estampado-botanico/30093554-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwad490c94/images/hi-res/modelo/Camisetas-Para-Mujer-30093554-197_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Manga Corta Unicolor",
+        "precio_oferta": "$14.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-manga-corta-unicolor/30092580-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-manga-corta-unicolor/30092580-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw45c19e88/images/hi-res/modelo/camisetas-para-mujer-30092580-50654_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Vestido Camisero Estampado Beatriz Camacho",
+        "precio_oferta": "$74.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/vestido-camisero-estampado-beatriz-camacho/30170996-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/vestido-camisero-estampado-beatriz-camacho/30170996-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw441dfaf4/images/hi-res/modelo/Vestidos-Para-Mujer-30170996-52339_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Tacones Gamuzados",
+        "precio_oferta": "$41.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/tacones-gamuzados/30710034-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/tacones-gamuzados/30710034-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw7841392d/images/hi-res/2022-2023/Zapatos-Para-Mujer-30710034-10_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Mangas con Ruche",
+        "precio_oferta": "$17.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-mangas-con-ruche/30093545.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-mangas-con-ruche/30093545.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwb408aecc/images/hi-res/modelo/Camisetas-Para-Mujer-30093545-71060_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
+        "comercio": "Patprimo",
+        "titulo": "Camiseta Manga Corta en Ruche",
+        "precio_oferta": "$17.970 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.patprimo.com/camiseta-manga-corta-en-ruche/30093334.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.patprimo.com/camiseta-manga-corta-en-ruche/30093334.html?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw0c20c854/images/hi-res/2022-2023/camisetas-para-mujer-30093334-61358_1.jpg?sw=600&sh=720",
+        "fecha": "2026-12-11 15:55:53"
+    },
+    {
         "comercio": "Falabella",
         "titulo": "Grip Altavoz Bluetooth",
         "precio_oferta": "$189.900 COP",
@@ -4088,915 +4998,5 @@
         "url_final": "https://www.olimpica.com/masa-moldeable-hey-clay-cerdito-x-5-colores-1002415508/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2498935/image-51b393f7ed4b45d28102523123f25d88.jpg?v=639280363549000000",
         "fecha": "2026-12-11 15:53:05"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Santa Decorativo Golden 23 x 15 x 40,5 Cm",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/santa-decor-23x15x40-5cm-golden/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/santa-decor-23x15x40-5cm-golden/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485538/160-4503950sm.jpg?v=639265680388330000",
-        "fecha": "2026-12-11 15:53:05"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Camara Web Vivitar VWC101 360º Microsoft Y Mac USB 3.5 mm",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/camara-web-vivitar-vwc101-360-microsoft-y-mac-usb-3-5-mm-1002316394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/camara-web-vivitar-vwc101-360-microsoft-y-mac-usb-3-5-mm-1002316394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1129257/image-c48f45f5c1b44792a7f3234458f262cc.jpg?v=638259759125530000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Doble Confort Plus 140x190",
-        "precio_oferta": "$999.000 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-doble-confort-plus-140x190-1002409680/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-confort-plus-140x190-1002409680/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2423688/image-ab8cfd587a6247cf83518da4e33ffebc.jpg?v=639196517670800000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Controlador Casa Inteligente Zigbee VTA+ WiFi 2.4 GHz Para Hasta 50 Dispositivos Zigbee",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/controlador-casa-inteligente-zigbee-vta--wifi-2-4-ghz-para-hasta-50-dispositivos-zigbee-1002405318/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/controlador-casa-inteligente-zigbee-vta--wifi-2-4-ghz-para-hasta-50-dispositivos-zigbee-1002405318/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2386577/image-5b192a8cea0a4a7085132baf765f19ff.jpg?v=639124006854630000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "reloj casio F-91WM-3A verde unisex retro",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/reloj-casio-f-91wm-3a-verde-unisex-retro-1002249826/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/reloj-casio-f-91wm-3a-verde-unisex-retro-1002249826/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/793171/image-795e15e5a80245d7a21b426d2cf641c5.jpg?v=637824426195200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Pizarra Electrónica Xiaomi LCD Writing Tablet 13.5? (Color Edition)",
-        "precio_oferta": "$119.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/pizarra-electronica-xiaomi-lcd-writing-tablet-13-5?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/pizarra-electronica-xiaomi-lcd-writing-tablet-13-5?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1834551/image-5b1bf3d581bb4296bb255abf048448d1.jpg?v=638792203997900000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Par de Pesas Hexagonales 20 lbs Encauchetadas 40 Lbs en Total",
-        "precio_oferta": "$199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/par-de-pesas-hexagonales-20-lbs-encauchetadas-40-lbs-en-total-1002415070/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/par-de-pesas-hexagonales-20-lbs-encauchetadas-40-lbs-en-total-1002415070/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2491302/image-2f81a292ff5c462bb8a6995c1bc25196.jpg?v=639275164439200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Colchones Relax Vital Air Doble con Base Cama 140 x 190 x 22 Cm + 2 Almohadas + 1 Protector",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-doble-con-base-cama-vital-air-colchones-relax-140x190x22cm-resortado-firmeza-suave---2-almohadas---1-protector-1002326001/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-con-base-cama-vital-air-colchones-relax-140x190x22cm-resortado-firmeza-suave---2-almohadas---1-protector-1002326001/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1225955/image-645db77a228743e5a61f9eb271b72116.jpg?v=639057603109070000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Hotel Dreams  (120x190 cm ) Serenium Semidoble 120x190 cm Ortopedico Firmeza Media",
-        "precio_oferta": "$1.109.619 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-hotel-dreams---120x190-cm---serenium-semidoble-120x190-cm-ortopedico-firmeza-media-1002410118/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-hotel-dreams---120x190-cm---serenium-semidoble-120x190-cm-ortopedico-firmeza-media-1002410118/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427255/image-8af42e329cc34ea6a8f9855a2e828ef4.jpg?v=639207614526930000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Colchón Hotel Dreams  Calm  Queen 160x190 cm + Protector de Colchon + 2 almohadas",
-        "precio_oferta": "$1.411.949 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-hotel-dreams--calm--queen-160x190-cm---protector-de-colchon---2-almohadas-1002410134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-hotel-dreams--calm--queen-160x190-cm---protector-de-colchon---2-almohadas-1002410134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427576/image-6bda3cb88fa8415e88e8df3de5b7b42c.jpg?v=639207624787600000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Colchón Hotel Dreams  Calm  Semidoble 120x190 cm  + Protector de Colchon + 1 almohada",
-        "precio_oferta": "$1.062.626 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-hotel-dreams--calm--semidoble-120x190-cm----protector-de-colchon---1-almohada-1002410132/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-hotel-dreams--calm--semidoble-120x190-cm----protector-de-colchon---1-almohada-1002410132/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427544/image-6b174218ac8847b8ad8c0456476229d5.jpg?v=639207624535370000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Hotel Dreams  (200x200 cm ) Calm King 200x200 cm Ortopedico Firmeza Media",
-        "precio_oferta": "$1.615.291 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-hotel-dreams---200x200-cm---calm-king-200x200-cm-ortopedico-firmeza-media-1002410139/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-hotel-dreams---200x200-cm---calm-king-200x200-cm-ortopedico-firmeza-media-1002410139/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427641/image-74064dfa63844ef9ac3d12f268b152ed.jpg?v=639207625505030000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Cabecero + Basecama Element Semidoble - Gris Oscuro - Essenza",
-        "precio_oferta": "$1.402.628 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-cabecero---basecama-element-semidoble---gris-oscuro---essenza-1002400350/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-cabecero---basecama-element-semidoble---gris-oscuro---essenza-1002400350/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324063/image-e47914623ae74aa29816adcfd7e994a3.jpg?v=639003153628100000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Cabecero + Basecama Element Doble - Gris Oscuro - Essenza",
-        "precio_oferta": "$1.476.914 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-cabecero---basecama-element-doble---gris-oscuro---essenza-1002400414/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-cabecero---basecama-element-doble---gris-oscuro---essenza-1002400414/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324971/image-72d0f114c99d43b3bc21d57cd6579de9.jpg?v=639003704422930000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Colchón Hotel Dreams  Serenium Sencillo 100x190 cm + Protector de Colchon + 1 almohada",
-        "precio_oferta": "$1.013.623 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-hotel-dreams--serenium-sencillo-100x190-cm---protector-de-colchon---1-almohada-1002410120/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-hotel-dreams--serenium-sencillo-100x190-cm---protector-de-colchon---1-almohada-1002410120/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427260/image-9b26ee9ec88343708dd1c8b37a4b6049.jpg?v=639207614965930000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Cabecero + Basecama Element King - Gris Oscuro - Essenza",
-        "precio_oferta": "$2.042.628 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-cabecero---basecama-element-king---gris-oscuro---essenza-1002400390/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-cabecero---basecama-element-king---gris-oscuro---essenza-1002400390/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324636/image-8c4d774d84014f9f8196b9912072b8d7.jpg?v=639003692843670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base Cama + Cabecero Royal Doble - Gris Oscuro - Essenza",
-        "precio_oferta": "$2.276.914 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base-cama---cabecero-royal-doble---gris-oscuro---essenza-1002400403/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base-cama---cabecero-royal-doble---gris-oscuro---essenza-1002400403/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324821/image-72df58e824684423b68cd8cff0389c36.jpg?v=639003700523700000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base Cama + Cabecero Royal Doble - Arena - Essenza",
-        "precio_oferta": "$2.276.914 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base-cama---cabecero-royal-doble---arena---essenza-1002400326/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base-cama---cabecero-royal-doble---arena---essenza-1002400326/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2323754/image-644094c0ed6a47059097156777b6b375.jpg?v=639003152653170000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Colchón Hotel Dreams  Siesta  Semidoble 120x190 cm  + Basecama + Protector de Colchon + 1 almohada",
-        "precio_oferta": "$1.570.519 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-hotel-dreams--siesta--semidoble-120x190-cm----basecama---protector-de-colchon---1-almohada-1002410143/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-hotel-dreams--siesta--semidoble-120x190-cm----basecama---protector-de-colchon---1-almohada-1002410143/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427699/image-ea1d7abe60b84427877449052181ea46.jpg?v=639207626057130000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base Cama + Cabecero Royal King Dividido  - Gris Oscuro - Essenza",
-        "precio_oferta": "$3.236.914 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base-cama---cabecero-royal-king-dividido----gris-oscuro---essenza-1002400387/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base-cama---cabecero-royal-king-dividido----gris-oscuro---essenza-1002400387/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324604/image-a7d662bb971944e9a5bdc33c406cb0d7.jpg?v=639003690826970000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base Cama + Cabecero Royal King Dividido  - Arena - Essenza",
-        "precio_oferta": "$3.236.914 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base-cama---cabecero-royal-king-dividido----arena---essenza-1002400361/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base-cama---cabecero-royal-king-dividido----arena---essenza-1002400361/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324207/image-2f4020848481433eb664e015eab0c287.jpg?v=639003154376170000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base Cama + Cabecero Royal King Dividido  - Gris Claro - Essenza",
-        "precio_oferta": "$3.236.914 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base-cama---cabecero-royal-king-dividido----gris-claro---essenza-1002400333/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base-cama---cabecero-royal-king-dividido----gris-claro---essenza-1002400333/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2323835/image-32a131405c434a85811da0ecf7bc4503.jpg?v=639003152688830000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Medallon King Gris Oscuro  - Essenza",
-        "precio_oferta": "$3.610.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-medallon-king-gris-oscuro----essenza-1002400360/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-medallon-king-gris-oscuro----essenza-1002400360/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2324187/image-44d424bcb4dd431bb1452f52ed0d3821.jpg?v=639003154373170000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Pocket Star Doble Gris Claro - Essenza",
-        "precio_oferta": "$4.080.874 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-doble-gris-claro---essenza-1002400375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-doble-gris-claro---essenza-1002400375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390083/image-258d40811a6147ca9d6b6a647ed81702.jpg?v=639130793289430000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Pocket Star Doble Gris Oscuro - Essenza",
-        "precio_oferta": "$4.080.874 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-doble-gris-oscuro---essenza-1002400369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-doble-gris-oscuro---essenza-1002400369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390137/image-4c9894b9dcf7491fbfed2d945b62a27b.jpg?v=639130799246100000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Cabecero + Colchón Prime Pocket Star Doble Arena - Essenza",
-        "precio_oferta": "$4.080.874 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-doble-arena---essenza-1002400342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---cabecero---colchon-prime-pocket-star-doble-arena---essenza-1002400342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2323948/image-dcd43ded132945a395fbf70e7ef3bcae.jpg?v=639003153586400000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Pocket Star King Arena - Essenza",
-        "precio_oferta": "$4.558.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-king-arena---essenza-1002400400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-king-arena---essenza-1002400400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2389948/image-6eb27727edbb4cd0a3493f1c965bd7d4.jpg?v=639130781966300000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Pocket Star King Gris Oscuro - Essenza",
-        "precio_oferta": "$4.558.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-king-gris-oscuro---essenza-1002400395/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-king-gris-oscuro---essenza-1002400395/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390032/image-099b8ea3c8f0454ea45c8ceb8fdd439a.jpg?v=639130790013670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Pocket Star King Gris Claro - Essenza",
-        "precio_oferta": "$4.558.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-king-gris-claro---essenza-1002400321/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-pocket-star-king-gris-claro---essenza-1002400321/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2389990/image-a746ad04840246a2a27e9f5f604d5e18.jpg?v=639130787149600000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Royal Prince King Arena - Essenza",
-        "precio_oferta": "$5.102.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-royal-prince-king-arena---essenza-1002400384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-royal-prince-king-arena---essenza-1002400384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390382/image-1244eea496de4fc398f685c36ae6da01.jpg?v=639130877857430000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Royal Prince King Gris Claro - Essenza",
-        "precio_oferta": "$5.102.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-royal-prince-king-gris-claro---essenza-1002400383/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-royal-prince-king-gris-claro---essenza-1002400383/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390463/image-4a6f988fea424b85842e361a94e87aee.jpg?v=639130883026770000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Base + Colchón Essencial Royal Prince King Gris Oscuro - Essenza",
-        "precio_oferta": "$5.102.588 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-base---colchon-essencial-royal-prince-king-gris-oscuro---essenza-1002400347/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-base---colchon-essencial-royal-prince-king-gris-oscuro---essenza-1002400347/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2390560/image-a2603c1b82db4ecc9c13ca2c1934d263.jpg?v=639130886780670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Colchón Hotel Dreams  Siesta  Queen 160x190 cm  + Basecama + Protector de Colchon + 2 almohada",
-        "precio_oferta": "$2.163.854 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-hotel-dreams--siesta--queen-160x190-cm----basecama---protector-de-colchon---2-almohada-1002410141/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-hotel-dreams--siesta--queen-160x190-cm----basecama---protector-de-colchon---2-almohada-1002410141/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2427665/image-f4beaee6fbd94e2aa4f1abdf8c745af6.jpg?v=639207625789570000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Spring Colchón Zen Semidoble 120 x 190 x 30 Cm + Almohada + Protector",
-        "precio_oferta": "$1.303.988 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-spring-zen-semidoble-120-x-190-x-30-cm---almohada---protector/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-spring-zen-semidoble-120-x-190-x-30-cm---almohada---protector/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2474155/1.jpg?v=639250109151470000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Aire Acondicionado Olimpo Mini Split Inverter 12000 BTU H 220V Clase E",
-        "precio_oferta": "$999.600 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/aire-acondicionado-mini-split-olimpo-12000btu-h-air-conditioner-inverter/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/aire-acondicionado-mini-split-olimpo-12000btu-h-air-conditioner-inverter/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2373769/23424431.jpg?v=639100674010500000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Computador Portatil Hp 15-Fd0131La Core I3-N305 8Gb 512Gb Ssd 15.6 Fhd Tactil Windows 11",
-        "precio_oferta": "$1.999.600 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/computador-portatil-hp-15-fd0131la-core-i3-n305-8gb-512gb-ssd-15-6-fhd-tactil-windows-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/computador-portatil-hp-15-fd0131la-core-i3-n305-8gb-512gb-ssd-15-6-fhd-tactil-windows-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2521966/198990787213-1.jpg?v=639305476103200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Juego Esferas Rojas Brillante Mate Esc Tubo Pdq 8 Cm X12 Unds",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/jgo--12-esferas-rojas--8cm-brill-mate-esc-tubo-pdq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/jgo--12-esferas-rojas--8cm-brill-mate-esc-tubo-pdq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2252106/831XB022R.jpg?v=638941534256300000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set X 2 Velas Nav Rojas Material: Parafina",
-        "precio_oferta": "$9.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-x-2-velas-nav-rojas-material--parafina/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-x-2-velas-nav-rojas-material--parafina/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1595022/QD2405-213.jpg?v=638678209049730000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Pick Berrie Surtido Multicolor 23 Cm",
-        "precio_oferta": "$3.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/pick-berrie-surt-pdq-23cm-multicolor/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/pick-berrie-surt-pdq-23cm-multicolor/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2479090/7450206461960-1.jpg?v=639258205221770000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Pick Berry 30 Cm",
-        "precio_oferta": "$9.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/pick-de-berry-30cms/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/pick-de-berry-30cms/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2479597/140-5703001.jpg?v=639258825773400000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Porta Plato Navideño Champaña 33 x 33 x 2 Cm",
-        "precio_oferta": "$5.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-champaña-1/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-champaña-1/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254851/XM25171-510-.jpg?v=638943298347370000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Juego Esferas Dorado Brillante Mate Esc 8 Cm X12 Unds",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/jgo--12-esferas-dorados-8cm-brill-mate-esc-pvc-caj/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/jgo--12-esferas-dorados-8cm-brill-mate-esc-pvc-caj/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2252155/831XB021-25I2.jpg?v=638941550823400000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Juego 12 Esferas 8Cm Dorado Brillantes Tub Pdq",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/juego-12-esferas-8cm-dorado-brillantes-tub-pdq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/juego-12-esferas-8cm-dorado-brillantes-tub-pdq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1594440/831XB022G.jpg?v=638677994069500000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set 80 Dardos X-Shot",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-80-dardos-x-shot-1002354095/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-80-dardos-x-shot-1002354095/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1494476/image-99406c4fee9048939ce654b92cb25a4e.jpg?v=638639140556300000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Tazas Santini Surtidas 11 Oz X4 Unds",
-        "precio_oferta": "$5.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/tazas-11oz-4-surt11ml-8-2x8-2x/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/tazas-11oz-4-surt11ml-8-2x8-2x/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2486474/180-1000117.jpg?v=639269108646130000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Santa Dorado 24 x 14 x 80 Cm",
-        "precio_oferta": "$71.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-santa-dorado-24x14x80cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-santa-dorado-24x14x80cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485565/150-8101192.jpg?v=639265697259200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Santa Dorado 20 x 14 x 60 Cm",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-santa--20x14x60cm-dorado/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-santa--20x14x60cm-dorado/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485562/150-8101189.jpg?v=639265696187670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lazo Colgante Burgundy 23 Cm",
-        "precio_oferta": "$8.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lazo-colgante-23cm-burgundy/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lazo-colgante-23cm-burgundy/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2479578/7450209680078_1.jpg?v=639258815064800000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cobertor de Silla Hombre de Nieve Rojo/Verde 48 x 59 Cm",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cobertor-d-silla-h-nieve48x59cm--rojo---verde/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cobertor-d-silla-h-nieve48x59cm--rojo---verde/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2486467/831325-2609B.jpg?v=639269102609430000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Pick Hojas Navideñas Rojo 65 Cm",
-        "precio_oferta": "$6.360 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/pick-hojas-navideñas-65cm-rojo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/pick-hojas-navideñas-65cm-rojo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2479612/7453125137107_1.jpg?v=639258833049200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Ángel Decorativo Burgundy",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/angel-decorativo-burgundy/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/angel-decorativo-burgundy/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485552/160-4504235.jpg?v=639265687007370000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Luces Blancas con Transformador Incluido 7,85 Mts Iluminados + 3 Mts Cable",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/luces-blancas-con-transformador-incluido-7-85-mts-iluminados---3-m-cable/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/luces-blancas-con-transformador-incluido-7-85-mts-iluminados---3-m-cable/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2486490/BLANCA-CON-FONDO.jpg?v=639311612597400000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Luces Cálidas con Transformador Incluido 7,85 Mts Iluminados + 3 Mts Cable",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/luces-calidas-con-transformador-incluido-7-85-mts-iluminados---3-m-cable/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/luces-calidas-con-transformador-incluido-7-85-mts-iluminados---3-m-cable/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2486493/CALIDA-CON-FONDO.jpg?v=639311612809070000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Reloj Inteligente Olimpo Sw-1.38 Pulgadas Plus Negro",
-        "precio_oferta": "$99.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/reloj-inteligente-olimpo-sw-1-38--plus-negro/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/reloj-inteligente-olimpo-sw-1-38--plus-negro/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2403626/2341895_01.jpg?v=639154243513570000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Porta Plato Navideño Dorado 33 x 33 x 2 Cm",
-        "precio_oferta": "$7.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-dorado-2/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-dorado-2/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254848/XM25171-506-.jpg?v=638943297162730000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Barra de Sonido Samsung 20 Watts RMS Negro Hw-B400F/Zl",
-        "precio_oferta": "$222.360 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/barra-sonido-samsung-2ch-20w-hw-b400f-zl/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/barra-sonido-samsung-2ch-20w-hw-b400f-zl/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2377327/w-1200h-1200fit-pad.jpg?v=639104874041670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Slime Sweet Helado Slimy",
-        "precio_oferta": "$15.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/slime-sweet-helado-slimy-1002415516/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/slime-sweet-helado-slimy-1002415516/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2498967/image-c0d73927443f4a57b83e3c28ad86bd8e.jpg?v=639280364722030000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Lanzadores Monstruo 8 Dardos Espuma y 2 Objetivos Fast Shots",
-        "precio_oferta": "$17.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-lanzadores-monstruo-8-dardos-espuma-y-2-objetivos-fast-shots-1002415390/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-lanzadores-monstruo-8-dardos-espuma-y-2-objetivos-fast-shots-1002415390/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2498378/image-c00725039d2b4fab8a70bd772428dc34.jpg?v=639280304187400000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Control Remoto Fast Line con Humo y Luces Speed Race",
-        "precio_oferta": "$51.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-control-remoto-fast-line-con-humo-y-luces-speed-race-1002410588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-control-remoto-fast-line-con-humo-y-luces-speed-race-1002410588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2430804/image-08821acaf02e432a9980f1e0359ba5cf.jpg?v=639210233186770000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Control Remoto Roller Road Acrobático Speed Race",
-        "precio_oferta": "$67.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-control-remoto-roller-road-acrobatico-speed-race-1002410586/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-control-remoto-roller-road-acrobatico-speed-race-1002410586/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2430792/image-371d34d3fd0047b98abc46cc06bd3dee.jpg?v=639210232932730000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzadardos Xshot Reflex Tambor De 6 Dardos Mas 12 Dardos",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzadardos-xshot-reflex-tambor-de-6-dardos-mas-12-dardos-1002375277/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzadardos-xshot-reflex-tambor-de-6-dardos-mas-12-dardos-1002375277/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1791255/image-c47d688848394744bfa5d32c10b5f215.jpg?v=638774924077200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Pullback 13 Cm Hot Wheels",
-        "precio_oferta": "$11.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353389/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-pullback-13-cm-hot-wheels-1002353389/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489827/image-5872565098ed4e81bf59208c8759e236.jpg?v=638628919892000000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bandeja Roja 26X23X2.5Cm",
-        "precio_oferta": "$5.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bandeja-roja-26x23x2-5cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bandeja-roja-26x23x2-5cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1193940/Bandeja-Nav-Verde-Arbol--26Cms-Ref-180-7900200.jpg?v=638340135049600000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Individual Nav Dorado  38Cms Ref Nb2319-2622",
-        "precio_oferta": "$5.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/individual-nav-dorado--38cms-ref-nb2319-2622/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/individual-nav-dorado--38cms-ref-nb2319-2622/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1193905/Individual-Nav-Dorado--38Cms-Ref-Nb2319-2622.jpg?v=638340134652270000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Figura Muñeco de Nieve Dorado 21 x 12 x 57 Cm",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/figura-muñeco-d-nieve--21x12x57cm-dorado/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/figura-muñeco-d-nieve--21x12x57cm-dorado/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485561/150-8101188.jpg?v=639265695740800000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cojín Santa Rojo/Verde 36 Cm",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cojin-santa-36cm-rojo---verde/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cojin-santa-36cm-rojo---verde/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2486468/831325-2608B.jpg?v=639269103339600000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Santa Decorativo Burgundy 23 x 15 x 40,5 Cm",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/santa-decor-23x15x40-5cm-burgundy/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/santa-decor-23x15x40-5cm-burgundy/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2485548/160-4504228sm.jpg?v=639265684910500000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Reloj Inteligente Olimpo Sw-1.38 Pulgadas Plus Rosado",
-        "precio_oferta": "$99.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/reloj-inteligente-olimpo-sw-1-38--plus-rosado/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/reloj-inteligente-olimpo-sw-1-38--plus-rosado/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2403641/2341897_01.jpg?v=639154245442530000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Reloj Inteligente Olimpo Sw-1.38 Pulgadas Plus Gris",
-        "precio_oferta": "$99.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/reloj-inteligente-olimpo-sw-1-38--plus-gris/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/reloj-inteligente-olimpo-sw-1-38--plus-gris/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2403634/2341896_01.jpg?v=639154244000030000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Spring Colchón Zen Doble 140 x 190 x 30 Cm + Almohadas + Protector",
-        "precio_oferta": "$1.403.984 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/combo-colchon-spring-zen-doble-140-x-190-x-30-cm---almohadas---protector/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-spring-zen-doble-140-x-190-x-30-cm---almohadas---protector/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2474161/1.jpg?v=639250114361470000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Punta de Árbol Roja 23 x 9 x 4 Cm",
-        "precio_oferta": "$7.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/punta--de-arbol-roja-23x9x4cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/punta--de-arbol-roja-23x9x4cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254202/130-0701025.jpg?v=638943179205100000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Juego 12 Esferas 8Cm Doradas Brill-Mate-Esc",
-        "precio_oferta": "$15.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/juego-12-esferas-8cm-doradas-brill-mate-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/juego-12-esferas-8cm-doradas-brill-mate-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1594483/831XB021-24H.jpg?v=638677997471270000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "FIFA Juego de Mesa World Cup Trivia Expert Fútbol 2026",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/fifa-juego-de-mesa-world-cup-trivia-expert-futbol-2026-1002408359/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/fifa-juego-de-mesa-world-cup-trivia-expert-futbol-2026-1002408359/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412469/image-363b9c130c234af4ba3605919492c772.jpg?v=639174023287500000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bingo Familiar Tómbola 90 Bolas King Games",
-        "precio_oferta": "$17.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/bingo-familiar-tombola-90-bolas-king-games-1002407258/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bingo-familiar-tombola-90-bolas-king-games-1002407258/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2405258/image-c5283e072a0442c6930bc784a1c11c77.jpg?v=639158449839530000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador Dardos X-Shot Griefer (12 dardos) Game Over",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-dardos-x-shot-griefer--12-dardos--game-over-1002378467/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-dardos-x-shot-griefer--12-dardos--game-over-1002378467/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1844738/image-c071f86c274044e6971537f713602c1e.jpg?v=638810410294670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador De Dardos Micro Version 2.0  +8 Dardos - XShot",
-        "precio_oferta": "$13.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-dardos-micro-version-2-0---8-dardos---xshot-1002353706/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-dardos-micro-version-2-0---8-dardos---xshot-1002353706/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1491907/image-8decbe340e8d45b4931c351d059a4275.jpg?v=638634997807500000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Papel de Regalo Navideño en Rollo",
-        "precio_oferta": "$4.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/papel-de-regalo-navideño-en-rollo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/papel-de-regalo-navideño-en-rollo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254838/NB2525-22-.jpg?v=638943286880030000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Piano Infantil Mediano Barbie Musicales En Casa",
-        "precio_oferta": "$59.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/piano-infantil-mediano-barbie-musicales-en-casa-1002415572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/piano-infantil-mediano-barbie-musicales-en-casa-1002415572/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2499253/image-55471843271743058949dda78d901be8.jpg?v=639280402331670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "FIFA Rompecabezas 16 Equipos y Mascota 42 Piezas Fútbol 2026",
-        "precio_oferta": "$7.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/fifa-rompecabezas-16-equipos-y-mascota-42-piezas-futbol-2026-1002408404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/fifa-rompecabezas-16-equipos-y-mascota-42-piezas-futbol-2026-1002408404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2412641/image-16e86e1d7b494ab08c3bc8177e829a2d.jpg?v=639174025427700000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Control Remoto Super Stunt Recargable con Control Motion Speed Race",
-        "precio_oferta": "$91.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-control-remoto-super-stunt-recargable-con-control-motion-speed-race-1002407442/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-control-remoto-super-stunt-recargable-con-control-motion-speed-race-1002407442/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2407058/image-5cebc2bd8e794f9cb8dec3a3e20fa643.jpg?v=639163810244030000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Porta Plato Navideño Rojo 33 x 33 x 2 Cm",
-        "precio_oferta": "$5.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-rojo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/porta-plato-nav-33x33x2cm-rojo/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254850/XM25171-508-.jpg?v=638943297751330000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Campana para Colgar 6 x 6 x 6 Cm",
-        "precio_oferta": "$8.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/campana-p-colgar-6x6x6cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/campana-p-colgar-6x6x6cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254829/200-2000404.jpg?v=638943284938800000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Organizador Metálico 4 Muñecas Barbie and Friends Estuche de Colección",
-        "precio_oferta": "$39.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/organizador-metalico-4-muñecas-barbie-and-friends-estuche-de-coleccion-1002415434/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/organizador-metalico-4-muñecas-barbie-and-friends-estuche-de-coleccion-1002415434/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2498612/image-2784e960c20b4a8e8b50c924c764f093.jpg?v=639280350336270000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Vaso Navideño Nieve",
-        "precio_oferta": "$3.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/vaso-navideño-nieve/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/vaso-navideño-nieve/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2254861/NB25171-80-.jpg?v=638943304802200000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Control Remoto Súper Velocidad Speed Race",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-control-remoto-super-velocidad-speed-race-1002410584/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-control-remoto-super-velocidad-speed-race-1002410584/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2430779/image-87c61248499245a58e601e62c005b4f5.jpg?v=639210232670900000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Espumados Cronos Top Pedic Doble 140 x 190 x 30 Cm",
-        "precio_oferta": "$1.079.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-cronos-top-pedic-140x190x30/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-cronos-top-pedic-140x190x30/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2391918/09.jpg?v=639135256199130000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Espumados Cronos Top Pedic Sencillo 100 x 190 x 30 Cm",
-        "precio_oferta": "$799.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-cronos-top-pedic-100x190x30/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-cronos-top-pedic-100x190x30/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2391900/09.jpg?v=639135240996330000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Espumados Cronos Top Pedic 200 X 200 X 30 Cm",
-        "precio_oferta": "$1.479.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/colchon-romance-relax-cronos-top-pedic-200-x-200-x-30-cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-romance-relax-cronos-top-pedic-200-x-200-x-30-cm/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2391930/09.jpg?v=639135259076670000",
-        "fecha": "2026-12-11 15:53:04"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Televisor Caixun 55 Pulgadas Qled UHD WHALEOS Tv C55Kaugq",
-        "precio_oferta": "$1.442.961 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm--google-tv-qled-uhd-c55kaugq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm--google-tv-qled-uhd-c55kaugq/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2411353/C55KAUZQ_0.jpg?v=639173217754870000",
-        "fecha": "2026-12-11 15:53:03"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo Spring Colchón Zen Sencillo 100 x 190 x 30 Cm + Almohada + Protector",
-        "precio_oferta": "$1.097.989 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.olimpica.com/combo-colchon-spring-zen-sencillo-100-x-190-x-30-cm---almohada---protector/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-colchon-spring-zen-sencillo-100-x-190-x-30-cm---almohada---protector/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2474149/1.jpg?v=639250107354330000",
-        "fecha": "2026-12-11 15:53:03"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Moto Eléctrica De 3 ruedas Para Niños Y Niñas 6v Tipo Ducati azul",
-        "precio_oferta": "$235.990 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.olimpica.com/moto-electrica-de-3-ruedas-para-niños-y-niñas-6v-tipo-ducati-azul-1002400662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/moto-electrica-de-3-ruedas-para-niños-y-niñas-6v-tipo-ducati-azul-1002400662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2328854/image-aec2a541d1c44e48bcde7c49093fa8a0.jpg?v=639014336680600000",
-        "fecha": "2026-12-11 15:53:03"
     }
 ]
