@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Arturo Calle",
+        "titulo": "Camiseta Estampada para Hombre 13366",
+        "precio_oferta": "$19.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13366/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13366/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/667289/HOMBRE-CAMISETA-80013366-AZUL-790_1.jpg?v=638666115723300000",
+        "fecha": "2026-12-11 08:15:16"
+    },
+    {
+        "comercio": "Arturo Calle",
+        "titulo": "Camiseta Estampada para Hombre 13218",
+        "precio_oferta": "$19.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/667232/HOMBRE-CAMISETA-80013218-BLANCO-000_1.jpg?v=638666115470800000",
+        "fecha": "2026-12-11 08:15:16"
+    },
+    {
+        "comercio": "Arturo Calle",
+        "titulo": "Camiseta Estampada para Hombre 13225",
+        "precio_oferta": "$19.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/690779/HOMBRE-CAMISETA-80013225-VERDE-830_1.jpg?v=638744003751100000",
+        "fecha": "2026-12-11 08:15:16"
+    },
+    {
         "comercio": "Pepe Ganga",
         "titulo": "Colgante Navideño Joy - Ikhome",
         "precio_oferta": "$4.410 COP",
@@ -967,36 +997,6 @@
         "url_product": "https://www.pepeganga.com/blusa-manga-sisa-blanco-ninas-carters-1p450310/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.pepeganga.com/blusa-manga-sisa-blanco-ninas-carters-1p450310/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/961383-300-300?v=639174981010130000&width=300&height=300&aspect=true",
-        "fecha": "2026-12-11 08:12:26"
-    },
-    {
-        "comercio": "Pepe Ganga",
-        "titulo": "Silla Bouncer para Bebé Estampado León Bebe Rosa - Priori",
-        "precio_oferta": "$89.991 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.pepeganga.com/silla-bouncer-para-bebe-estampado-leon-bebe-rosa-priori-pb2002/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.pepeganga.com/silla-bouncer-para-bebe-estampado-leon-bebe-rosa-priori-pb2002/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1347735-300-300?v=639166176031570000&width=300&height=300&aspect=true",
-        "fecha": "2026-12-11 08:12:26"
-    },
-    {
-        "comercio": "Pepe Ganga",
-        "titulo": "Silla Bouncer para Bebé Estampado Ballena Bebe Rosa - Priori",
-        "precio_oferta": "$89.991 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.pepeganga.com/silla-bouncer-para-bebe-estampado-ballena-bebe-rosa-priori-pb2001/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.pepeganga.com/silla-bouncer-para-bebe-estampado-ballena-bebe-rosa-priori-pb2001/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1347725-300-300?v=639162940118530000&width=300&height=300&aspect=true",
-        "fecha": "2026-12-11 08:12:26"
-    },
-    {
-        "comercio": "Pepe Ganga",
-        "titulo": "Camiseta Manga Corta Estampada Azul Niñas - Disney Princesas",
-        "precio_oferta": "$22.455 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.pepeganga.com/camiseta-manga-corta-estampada-azul-ninas-disney-princesas-mlpg012/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.pepeganga.com/camiseta-manga-corta-estampada-azul-ninas-disney-princesas-mlpg012/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1225138-300-300?v=638792795210270000&width=300&height=300&aspect=true",
         "fecha": "2026-12-11 08:12:26"
     }
 ]
