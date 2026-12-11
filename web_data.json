@@ -1,5 +1,525 @@
 [
     {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
+        "precio_oferta": "$907.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
+        "precio_oferta": "$1.349.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
+        "precio_oferta": "$583.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PELO PRINT VENADO PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304100/1041308-02-02-Chaqueta-de-cuero.jpg?v=639276044288370000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
+        "precio_oferta": "$1.749.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TAROA EN CUERO METALIZADO Y CORDÓN TEJIDO PARA MUJER",
+        "precio_oferta": "$1.439.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305150/1040207-36-01-Chaqueta-de-cuero.jpg?v=639276045304300000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA ATACAMA MANGA LARGA PARA MUJER FIT HOLGADA",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308106/1040295-32-01-Camisa-manga-larga.jpg?v=639153244291500000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA TIPO GLOBO PARA MUJER BILA",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/321880/1041121-32-01.jpg?v=639222297009870000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA PARA MUJER SERENO",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308207/1040392-32-01-Camisa-manga-corta.jpg?v=639154907806600000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA OVERSIZE PARA MUJER SAVIA",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041076-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041076-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324368/1041076-23-01.jpg?v=639237830846000000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
+        "precio_oferta": "$139.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
+        "precio_oferta": "$184.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA MUJER SAVANNA GRAIN STITCH",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041305-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041305-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308892/1041305-00-01-Tenis-de-cuero.jpg?v=639162678798900000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
+        "precio_oferta": "$219.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA MUJER CLASSIC 1.0",
+        "precio_oferta": "$209.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309350/1041558-31-01-Tenis-deportivos.jpg?v=639168874435800000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIDO CON TEXTURA PARA HOMBRE CAYENA",
+        "precio_oferta": "$144.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1041043-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1041043-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318040/1041043-32-01-Polo-tejida.jpg?v=639203291152100000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288459/1037850-23-01-Polo.jpg?v=638760063838400000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
+        "precio_oferta": "$719.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
+        "precio_oferta": "$1.099.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305772/1041322-00-01-Tenis-deportivos.jpg?v=639112655398800000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS DE CUERO PARA HOMBRE HALO",
+        "precio_oferta": "$211.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300604/1040333-02-01-Tenis-de-cuero.jpg?v=639032275117730000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
+        "precio_oferta": "$239.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/322822/1040886-11-01.jpg?v=639226660245070000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE GAMUZA PARA MUJER SERRANO",
+        "precio_oferta": "$799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302656/1040278-02-01.jpg?v=639276048002030000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
+        "precio_oferta": "$679.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318089/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295561070000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EBRO DE CUERO PARA HOMBRE SILUETA TRUCKER",
+        "precio_oferta": "$1.799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/290162/1035983-02-01-Chaqueta-de-cuero.jpg?v=638790363332370000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO ENVEJECIDO PARA HOMBRE",
+        "precio_oferta": "$999.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307827/1041861-11-01-Chaqueta-de-cuero.jpg?v=639149072700930000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$559.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310377/1040362-58-01-Chaqueta-de-cuero.jpg?v=639177402098400000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA ARON EN GAMUZA PARA HOMBRE DETALLE CUERO",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/326833/1036543-33-01.jpg?v=639255919288100000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS CABERNET 2.0 EN CUERO PARA HOMBRE",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/313333/1040110-23-01-Tenis-de-cuero.jpg?v=639185352048830000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA MUJER FLAIR",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041477-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041477-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308608/1041477-32-01-Tenis-de-cuero.jpg?v=639155821563000000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$699.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300924/1040362-00-01-Chaqueta-de-cuero.jpg?v=639035672995200000",
+        "fecha": "2026-12-11 12:18:08"
+    },
+    {
         "comercio": "Jumbo",
         "titulo": "Lampara Mata Mosquitos Electrica Para Hogar",
         "precio_oferta": "$57.900 COP",
@@ -4478,525 +4998,5 @@
         "url_final": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-8-kg-doble-tina-wp8wmr-blanco/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626920/8806084696762-1.jpg?v=638509532420830000",
         "fecha": "2026-12-11 12:12:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavavajillas 70 piezas Electrolux Higienizador de Compras Gris EHFE14T6MSBUS",
-        "precio_oferta": "$1.899.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/lavavajillas-70-piezas-electrolux-higienizador-de-compras-gris-ehfe14t6msbus-20145134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavavajillas-70-piezas-electrolux-higienizador-de-compras-gris-ehfe14t6msbus-20145134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963129/image-594f22f6edc042868358e34f365a1580.jpg?v=639279752590300000",
-        "fecha": "2026-12-11 12:12:15"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Pulidor Portatil Anticallos Disfruta Pies Suaves En Minutos",
-        "precio_oferta": "$66.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/pulidor-portatil-anticallos-disfruta-pies-suaves-en-minutos-20130608/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pulidor-portatil-anticallos-disfruta-pies-suaves-en-minutos-20130608/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809885/image-b2456cad4c714be19b9d25affde91726.jpg?v=638860338694100000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Extractor De Polvo Para Uñas Portatil De Facil Uso",
-        "precio_oferta": "$178.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/extractor-de-polvo-para-uñas-portatil-de-facil-uso-20130603/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/extractor-de-polvo-para-uñas-portatil-de-facil-uso-20130603/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809862/image-6ddf418994c94ab0a79cc7f48cb50eb1.jpg?v=638860337243170000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lampara Manicure Pedicure LED USB Potente Facil Uso",
-        "precio_oferta": "$219.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lampara-manicure-pedicure-led-usb-potente-facil-uso-20130600/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-manicure-pedicure-led-usb-potente-facil-uso-20130600/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809849/image-81d2da2d5138481ea193be7df093f5b0.jpg?v=638860337228600000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Removedor De Callos Portatil Ideal Para Manos Y Pies Suaves",
-        "precio_oferta": "$182.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/removedor-de-callos-portatil-ideal-para-manos-y-pies-suaves-20128208/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/removedor-de-callos-portatil-ideal-para-manos-y-pies-suaves-20128208/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/793038/image-b43c3ed5dade4c989afbd82c438ee770.jpg?v=638827447779570000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Repuestos De Lija Para Removedor Electrico De Callos",
-        "precio_oferta": "$57.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/repuestos-de-lija-para-removedor-electrico-de-callos-20128197/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/repuestos-de-lija-para-removedor-electrico-de-callos-20128197/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792994/image-73e0308b77594734a6ad6154b0b651e0.jpg?v=638827447726170000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Limpiador Facial Recargable Para Exfoliacion Y Hidratacion",
-        "precio_oferta": "$52.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/limpiador-facial-recargable-para-exfoliacion-y-hidratacion-20128188/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/limpiador-facial-recargable-para-exfoliacion-y-hidratacion-20128188/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792955/image-c61443dfc8ad49128827ee9ef21478a2.jpg?v=639219693804270000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lampara De Uñas Portatil LED UV Secado Rapido Gel",
-        "precio_oferta": "$106.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lampara-de-uñas-portatil-led-uv-secado-rapido-gel-20128187/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-de-uñas-portatil-led-uv-secado-rapido-gel-20128187/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792951/image-e27a8f50a7c64daf90c228010299facd.jpg?v=638827447374000000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lampara LED UV Para Uñas Perfectas En Minutos",
-        "precio_oferta": "$115.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lampara-led-uv-para-uñas-perfectas-en-minutos-20128173/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-led-uv-para-uñas-perfectas-en-minutos-20128173/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792892/image-f37cbfef45914fe7a6b0fa4b164452b5.jpg?v=638827447300900000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lampara Para Uñas Gel LED UV Manicure y Pedicure",
-        "precio_oferta": "$120.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lampara-para-uñas-gel-led-uv-manicure-y-pedicure-20128162/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lampara-para-uñas-gel-led-uv-manicure-y-pedicure-20128162/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792842/image-e96fcb58bd744ddf98232ef07ac53bf5.jpg?v=638827446808600000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Limpia Brochas Electrico Portatil Rapido Y Facil",
-        "precio_oferta": "$61.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/limpia-brochas-electrico-portatil-rapido-y-facil-20128146/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/limpia-brochas-electrico-portatil-rapido-y-facil-20128146/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792775/image-e9372d524ac5410c9b5319d26a1de215.jpg?v=638827446729300000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Extractor Espinillas Limpia Poros Y Suaviza La Piel",
-        "precio_oferta": "$103.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/extractor-espinillas-limpia-poros-y-suaviza-la-piel-20128142/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/extractor-espinillas-limpia-poros-y-suaviza-la-piel-20128142/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792755/image-2ccd67489f6f480897bd06d2704d009e.jpg?v=638827446707130000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Dermapen Electrico Ajustable Para Rejuvenecimiento Facial",
-        "precio_oferta": "$178.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/dermapen-electrico-ajustable-para-rejuvenecimiento-facial-20128130/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/dermapen-electrico-ajustable-para-rejuvenecimiento-facial-20128130/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792706/image-cbb1684584eb49a384a8aca5f0809fe4.jpg?v=638827446017630000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cepillo Capilar Con Radiofrecuencia Para Crecimiento",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cepillo-capilar-con-radiofrecuencia-para-crecimiento-20128097/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cepillo-capilar-con-radiofrecuencia-para-crecimiento-20128097/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/792570/image-1417a6ab497e48e0af640dc70756e5f1.jpg?v=638827443634870000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Manicura Perfecta Con Lampara Inteligente",
-        "precio_oferta": "$126.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/manicura-perfecta-con-lampara-inteligente-20103053/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/manicura-perfecta-con-lampara-inteligente-20103053/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649880/image-15e3df1deb754a968842e2ebbd50d888.jpg?v=638573609212430000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 11 128Gb Apple",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 84,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-128gb-apple-20100496/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-128gb-apple-20100496/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626099/image-6c9220ff5634473c9d6e49d194e5ae5a.jpg?v=638508826859030000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 11 128Gb Apple",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 84,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-128gb-apple-20100465/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-128gb-apple-20100465/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626045/image-c9d697b5f3d148a39b512521dd873239.jpg?v=638508826592600000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone XS Max 64Gb Apple",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 83,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-xs-max-64gb-apple-20101227/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-xs-max-64gb-apple-20101227/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/634542/image-9d5a0643a7954cf58f675011b09e2f47.jpg?v=638543405339230000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 64Gb blanco Apple",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 83,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-64gb-blanco-apple-20099886/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-64gb-blanco-apple-20099886/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/616387/image-acb0e2ba699d433c8b0f6b168b6f553d.jpg?v=638485405935800000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 11 256Gb Apple",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 82,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20102859/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20102859/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647948/image-658b3f9b886f44349374030a8ecf6622.jpg?v=638567601190400000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 11 256Gb Apple",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 82,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20102834/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20102834/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647912/image-4d8cf19dcd774469ac68adf75eb221a4.jpg?v=638567600418300000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 11 256Gb Apple",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 82,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20102830/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20102830/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647908/image-d021b06b667d401dba8c489ab6823d7c.jpg?v=638567600418130000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 11 256Gb Apple",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 82,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20100494/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-11-256gb-apple-20100494/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626097/image-e991a8c392054fbd983b9cb958aad235.jpg?v=638508826858570000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro 128GB Azul pacifico",
-        "precio_oferta": "$1.099.900 COP",
-        "descuento_percent": 82,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-128gb-azul-pacifico-20100417/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-128gb-azul-pacifico-20100417/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625941/image-f8927d58f0454127a8ce4d292fa1410a.jpg?v=639166126851100000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 azul 64",
-        "precio_oferta": "$868.900 COP",
-        "descuento_percent": 82,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-azul-64-20100368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-azul-64-20100368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625849/image-e9715dedb21a4fb2bc43cad1fd928f72.jpg?v=638508825794670000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Oro 256",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 80,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-oro-256-20146583/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-oro-256-20146583/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981079/image-eeb6912e321943eaaf3c942ce7bdfac6.jpg?v=639319273004700000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Azul Pacifico 256",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 80,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-azul-pacifico-256-20146577/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-azul-pacifico-256-20146577/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981067/image-37e14278d4f84900a7aa4a7a26fcf8e1.jpg?v=639319272951200000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Grafito 256GB",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 80,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-grafito-256gb-20103617/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-grafito-256gb-20103617/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661310/image-ff23ca0d679547b4aea7e4e18de77aec.jpg?v=638608840864730000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado Iphone Xs Max 64Gb Apple",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 79,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-xs-max-64gb-apple-20100334/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-xs-max-64gb-apple-20100334/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625790/image-a5b6bc790510491cac9a2913fbb2ec95.jpg?v=638508825453500000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Azul Sierra 512",
-        "precio_oferta": "$1.899.900 COP",
-        "descuento_percent": 79,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-azul-sierra-512-20102861/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-azul-sierra-512-20102861/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647951/image-260f3e5d7632464da09f496e35a0044e.jpg?v=638567601191000000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Negro 64",
-        "precio_oferta": "$868.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-negro-64-20100335/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-negro-64-20100335/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625784/image-091b0e89d93745efab75c06afa4a6fc2.jpg?v=639166112825530000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 14  Reacondicionado  128gb Purpura",
-        "precio_oferta": "$1.349.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-purpura-20122611/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-purpura-20122611/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/758242/image-3d2212811a2147109bb1659a68ce7d62.jpg?v=639171340519500000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 14  Reacondicionado 128gb  Media Noche",
-        "precio_oferta": "$1.349.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb--media-noche-20133373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb--media-noche-20133373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/847962/image-a02291cc29144192abc12781dd5102b9.jpg?v=639171339009200000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 14  Reacondicionado  128gb Amarillo",
-        "precio_oferta": "$1.349.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-amarillo-20122617/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-amarillo-20122617/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/758295/image-60ecfc947fa54186b27d7caadb1b422c.jpg?v=639171364236000000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 14  Reacondicionado  128gb Rojo",
-        "precio_oferta": "$1.349.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-rojo-20122613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-rojo-20122613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/758263/image-36e21e3549624e5c9576ce23321b963e.jpg?v=639166141420730000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 14  Reacondicionado 128GB Azul",
-        "precio_oferta": "$1.349.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-azul-20122612/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-azul-20122612/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/758252/image-15963494259a434e9b00c18bb58f4fba.jpg?v=639166111203130000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 14  Reacondicionado  128gb Blanco",
-        "precio_oferta": "$1.349.900 COP",
-        "descuento_percent": 78,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-blanco-20122610/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-14--reacondicionado--128gb-blanco-20122610/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/758237/image-08a41222741e439ebf6d871a189f3855.jpg?v=639166114899000000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 13 Azul 128GB Reacondicionado",
-        "precio_oferta": "$1.079.900 COP",
-        "descuento_percent": 77,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-13-azul-128gb-reacondicionado-20100400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-13-azul-128gb-reacondicionado-20100400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625916/image-cff11e2354584bdf9e37f4c6c244364e.jpg?v=639166145650800000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 13 Rosa 128GB Reacondicionado",
-        "precio_oferta": "$1.079.900 COP",
-        "descuento_percent": 77,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-13-rosa-128gb-reacondicionado-20100380/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-13-rosa-128gb-reacondicionado-20100380/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625877/image-6947bbbb1ee74362984f2846c86ef5b0.jpg?v=639171344395030000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Verde 128GB",
-        "precio_oferta": "$1.079.900 COP",
-        "descuento_percent": 77,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-verde-128gb-20133449/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-verde-128gb-20133449/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/848268/image-7018fd585e8746cab02d161c9e09bb27.jpg?v=639171353357470000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Grafito 128",
-        "precio_oferta": "$1.249.900 COP",
-        "descuento_percent": 76,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-grafito-128-20100383/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-grafito-128-20100383/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625876/image-bac06212e292421b9372bc77b8136a44.jpg?v=638508825877700000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Plata 128",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 76,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-plata-128-20100479/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-plata-128-20100479/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626072/image-f0c28d731c1348fd8fe6d87caa95d014.jpg?v=639171362531600000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro 128GB Grafito",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 76,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-128gb-grafito-20100397/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-128gb-grafito-20100397/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625903/image-c77f12d2baf84c3bbbdb823f14ca4020.jpg?v=639166116731230000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone SE 2020 64Gb Apple",
-        "precio_oferta": "$449.900 COP",
-        "descuento_percent": 76,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-se-2020-64gb-apple-20099884/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-se-2020-64gb-apple-20099884/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/616386/image-5fb62dc2c1134012a0ec3c19d42978c0.jpg?v=638485405935800000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Max 256GB Grafito",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 76,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-256gb-grafito-20100474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-256gb-grafito-20100474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626047/image-df1449d956d1459aa8401366f9298557.jpg?v=638508826592900000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Max 128GB Azul Sierra",
-        "precio_oferta": "$2.099.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-128gb-azul-sierra-20101333/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-128gb-azul-sierra-20101333/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/634738/image-4ddb8e93a881416dbf0477cd52bae64d.jpg?v=638543407593570000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Max  128GB Grafito",
-        "precio_oferta": "$2.099.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max--128gb-grafito-20100394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max--128gb-grafito-20100394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625907/image-3cd3df0b60084316b67c8babe0d52ca1.jpg?v=638508825991370000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 13 Medianoche 128GB Reacondicionado",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 74,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-13-medianoche-128gb-reacondicionado-20100369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-13-medianoche-128gb-reacondicionado-20100369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625855/image-9db7a81348dc4ca7b053a81b60756707.jpg?v=639166112176930000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Rojo 128GB",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 74,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-rojo-128gb-20133468/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-rojo-128gb-20133468/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/848347/image-2fc6ee42164243a68a2a06b61c1c4d29.jpg?v=638937356081670000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 128GB Azul",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 74,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-128gb-azul-20100336/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-128gb-azul-20100336/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625785/image-95c82f03b7034c5c93604778afda319c.jpg?v=638508825452870000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Max 128 GB Plata",
-        "precio_oferta": "$1.599.900 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-128-gb-plata-20100461/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-128-gb-plata-20100461/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626035/image-ad9af8f01b2a46d1ac3b1b6e168949aa.jpg?v=638508826449400000",
-        "fecha": "2026-12-11 12:12:14"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 85\" Pulgadas Smart TV QLED 4K C85VHUGQ",
-        "precio_oferta": "$3.799.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-85-smart-tv-uhd-4k-c85vhugq-439511/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-85-smart-tv-uhd-4k-c85vhugq-439511/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975320/7708597066548-1.jpg?v=639295072339930000",
-        "fecha": "2026-12-11 12:12:14"
     }
 ]
