@@ -1,5 +1,845 @@
 [
     {
+        "comercio": "Gef",
+        "titulo": "Camiseta slim blanca niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/752630-000908?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752630-000908?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/layuyu-kd-blanco-908-752630_000908-1_849dca51-1f20-45e1-b5c2-baf4f240c12e.jpg?v=1785354151",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular algodón estampado navidad niña",
+        "precio_oferta": "$34.990 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.gef.co/products/750372-003178?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750372-003178?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/nocir-kd-rosado-3178-750372_003178-1_daf5e552-2b5b-4c6e-a6a2-5c0e7b075817.jpg?v=1761690460",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido largo flores niña",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/750822-048745?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750822-048745?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lorien-kd-crema-estampado-48745-750822_048745-3.jpg?v=1772223397",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Polo regular tejido de punto roja niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/750318-038747?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750318-038747?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/eetat-kd-rosa-38747-750318_038747-1.jpg?v=1768434725",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean wide leg tiro medio café niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749849-043873?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749849-043873?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oesim-kd-cafe-43873-749849_043873-1.jpg?v=1760652932",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa oversized manga larga índigo medio niña",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/751069-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751069-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/iacev-kd-indigo-medio-40200-751069_040200-1.jpg?v=1775588310",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto negro niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/749522-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749522-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loaluh-kd-negro-799-749522_000799-3_d577ed6d-5c8b-454d-8117-6982d30e0a4f.jpg?v=1758920783",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular algodón verde niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/749851-043877?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749851-043877?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oilin-kd-verde-43877-749851_043877-1_2fcebfa0-097a-40e1-818e-7b426908b7ef.jpg?v=1760652942",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean mom tiro medio índigo medio niña",
+        "precio_oferta": "$64.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/728075-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/728075-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lumpli-kd-indigo-medio-40200-728075_040200-3_4c43aed9-e5a2-4dd9-9192-a8678b9589dd.jpg?v=1749505208",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta oversize denim algodón gris niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/749941-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749941-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oanoy-kd-denim-gris-40239-749941_040239-1.jpg?v=1760652867",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular verde niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/746936-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746936-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lajon-kd-verde-38748-746936_038748-1.jpg?v=1738326614",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido de baño 2 piezas estampado niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749401-009295?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749401-009295?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/boxos-kd-rosado-estampado-9295-749401_009295-1_3efd9763-9f69-4d05-af2a-4bba221a3d49.jpg?v=1759517478",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga oversize algodón crema niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/744805-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744805-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodis-kd-crema-814-744805_000814-1_85e93a52-97db-4aca-906c-0294e1a480ee.jpg?v=1721260677",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular Harry Potter crema niña",
+        "precio_oferta": "$44.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747707-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747707-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/niviq-kd-000814-747707_000814-1.jpg?v=1728396688",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaleco acolchado crema niña",
+        "precio_oferta": "$64.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/743552-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/743552-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/nuluc-kd-crema-814-743552_000814-1_0070610f-e4b3-4ba8-ac8d-e6feaf970dcf.jpg?v=1721276287",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón holgado tiro medio naranja niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/746944-038839?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746944-038839?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lekih-kd-naranja-38839-746944_038839-1.jpg?v=1738326725",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Falda short tiro medio rosada niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/748796-003178?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748796-003178?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loxol-kd-rosado-3178-748796_003178-1.jpg?v=1752701271",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta crop denim índigo medio niña",
+        "precio_oferta": "$54.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/744396-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744396-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lizab-kd-indigo-medio-40200-744396_040200-1_db0559b7-586c-4be5-a140-4388e9e31a06.jpg?v=1721260556",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón recto tiro medio tejido crema niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/749939-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749939-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oesex-kd-crema-814-749939_000814-1_4a42be9e-31fa-4a26-95da-88987f9645dc.jpg?v=1760652921",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta esqueleto slim rib algodón habana niña",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/744399-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744399-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lopuz-kd-habano-8066-744399_008066-1_d2e34dbf-a34c-49b3-b322-435f83d1119c.jpg?v=1723597367",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto estampado niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/747494-039696?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747494-039696?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oodiz-kd-morado-estampado-39696-747494_039696-1_04793d61-c18b-4852-b45d-f8d2255cd483.jpg?v=1737400214",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido de baño 2 piezas estampado niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/747849-039687?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747849-039687?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bucoy-kd-naranja-estampado-39687-747849_039687-1_fb40f23c-9578-4028-bd30-c84c83a5de59.jpg?v=1741796511",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido camisero corto crema niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 75,
+        "url_product": "https://www.gef.co/products/746654-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746654-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luly-kd-crema-814-746654_000814-1_51b1bfb4-ee52-4677-96a4-887fc8525a38.jpg?v=1723597400",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta slim rosada niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/752630-003178?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752630-003178?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/layuyu-kd-rosado-3178-752630_003178-3.jpg?v=1785354208",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Falda globo tiro medio denim gris niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/748800-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748800-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lirid-kd-denim-gris-40239-748800_040239-3.jpg?v=1751400221",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular Toy Story 5 manga corta arena niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/751976-042118?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751976-042118?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/daxiza-kd-arena-42118-751976_042118-1_06e6f429-a622-4c2c-9a12-232bc997ffea.jpg?v=1775749578",
+        "fecha": "2026-12-11 10:26:35"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido bloques algodón verde niña",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/751066-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751066-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lotos-kd-verde-38748-751066_038748-4_d6810935-e198-4eea-9160-dd8ec9145125.jpg?v=1772223467",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Crop top slim rib crema niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/742368-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742368-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lojit-kd-crema-814-742368_000814-4.jpg?v=1751400275",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón negra apliques brillo niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/746938-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746938-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luvek-kd-negro-799-746938_000799-1.jpg?v=1772223542",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto drill algodón print niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/748866-039677?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748866-039677?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lazeh-kd-habano-estampado-39677-748866_039677-1_f168ef67-002a-4219-8bd9-b48de349900a.jpg?v=1752701131",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jogger cargo tiro medio café niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/750923-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750923-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lais-kd-cafe-49725-750923_049725-3.jpg?v=1768437346",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto algodón verde niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/748133-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748133-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lafux-kd-verde-38748-748133_038748-1_43532302-158b-427e-86ab-b1ed8913b1a9.jpg?v=1741796550",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Sandalia tipo pescador café niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/750589-008061?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750589-008061?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/juana-zapatos-cafe-8061-750589_008061-1.jpg?v=1769011706",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón azul niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/729408-037715?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729408-037715?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laelle-kd-azul-37715-729408_037715-1.jpg?v=1766588687",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Cargo parachute tiro medio verde niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/744237-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744237-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luxij-kd-verde-38748-744237_038748-3_327d006c-e474-4903-a97b-4de5e5ea576e.jpg?v=1751400631",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Sandalias planas crudo niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/750587-008018?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750587-008018?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/esme-sandalias-crudo-8018-750587_008018-1.jpg?v=1770072103",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta verde rayas",
+        "precio_oferta": "$34.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/753449-040292-1.jpg?v=1790372089",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón rayas niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-kd-negro-rayas-40268-746085_040268-1.jpg?v=1752701171",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta crop slim verde niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/751065-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751065-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laule-kd-verde-38748-751065_038748-3.jpg?v=1768437597",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Cargo parachute tiro medio habano niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/744237-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744237-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luxij-kd-habano-8066-744237_008066-4_bfb61bcc-772f-42b3-a8b5-07948a73e998.jpg?v=1749505069",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Medias niña extra largas algodón pack x2 rosas",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/112852-015520?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/112852-015520?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/furma-kd-x2-rosado-15520-112852_015520-1.jpg?v=1767137397",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Balaca x2unds surtidas niña",
+        "precio_oferta": "$9.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/747367-009913?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747367-009913?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/brie-balaca-x2-surtido-9913-747367_009913-1.jpg?v=1733836769",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Blusa denim regular índigo medio niña",
+        "precio_oferta": "$54.990 COP",
+        "descuento_percent": 54,
+        "url_product": "https://www.gef.co/products/749001-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749001-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/sizip-kd-indigo-medio-40200-749001_040200-4_71bf99d9-6502-4bb2-8d39-9c00744f73a0.jpg?v=1759518011",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean cargo tiro medio gris niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/743357-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/743357-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lede-kd-denim-gris-40239-743357_040239-3_efcd3685-c60e-4547-8c73-3d6df67f7609.jpg?v=1759503512",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Falda tiro medio capas estampada niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746942-048745?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746942-048745?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lefah-kd-crema-estampado-48745-746942_048745-3.jpg?v=1768437743",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón verde estampada niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/729408-003569?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729408-003569?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laelle-kd-rosado-3569-729408_003569-1.jpg?v=1751570062",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto recto estampado niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/748082-039693?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748082-039693?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lijop-kd-rojo-estampado-39693-748082_039693-1_69a9e1bc-ab44-4f5b-b769-13e08c88ef50.jpg?v=1741796596",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón amarilla estampada niña",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 70,
+        "url_product": "https://www.gef.co/products/728953-015469?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/728953-015469?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lendy-kd-amarillo-15469-728953_015469-1.jpg?v=1748976734",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta asimétrica slim rib algodón azul niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747223-016491?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747223-016491?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lofey-kd-azul-16491-747223_016491-1_a4f23f22-97c9-4e66-9c1a-7c10198404f3.jpg?v=1741796618",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto algodón estampado niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/720916-041537?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/720916-041537?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lirai-kd-crudo-estampado-41537-720916_041537-1.jpg?v=1741796608",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie algodón lavanda niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/747221-047865?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747221-047865?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/langi-kd-lavanda-47865-747221_047865-1.jpg?v=1767193738",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón loose tiro medio algodón café niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/750763-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750763-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/liami-kd-cafe-49725-750763_049725-7.jpg?v=1772223175",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Panty niña algodón x3unds surtido",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/725221-009802?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/725221-009802?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luhu-kd-x3-surtido-9802-725221_009802-1.jpg?v=1736438957",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorra morada niños niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745779-000412?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745779-000412?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/flor-gorra-morado-412-745779_000412-1.jpg?v=1752777208",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Short tiro alto morado niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/751607-028262?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751607-028262?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auwap-kd-morado-28262-751607_028262-3.jpg?v=1775836055",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Falda short tiro medio prenses crema niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/749852-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749852-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oazeh-kd-crema-814-749852_000814-3.jpg?v=1760652889",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto bloques índigo niña",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/750927-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750927-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luraw-kd-indigo-medio-40200-750927_040200-1.jpg?v=1766589321",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta esqueleto slim rib algodón verde niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744399-043877?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744399-043877?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lopuz-kd-verde-43877-744399_043877-1.jpg?v=1749841035",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean skinny tiro medio índigo oscuro niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745462-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745462-040200?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lijoy-kd-indigo-medio-40200-745462_040200-3_dc2b5b4d-584e-488f-aba1-37648e3045ea.jpg?v=1761340211",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Enterizo regular café niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/750948-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750948-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/eisuw-kd-cafe-49725-750948_049725-3.jpg?v=1772459545",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta esqueleto slim rib algodón lavanda niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744399-047865?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744399-047865?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lopuz-kd-lavanda-47865-744399_047865-3.jpg?v=1751400480",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto bloques algodón amarillo niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/746940-015081?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746940-015081?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laro-kd-amarillo-15081-746940_015081-1.jpg?v=1738326633",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Blusa regular boleros rosada estampada niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/749846-039702?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749846-039702?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oakez-kd-rosado-estampado-39702-749846_039702-1.jpg?v=1760652847",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Falda tiro medio capas verde niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746942-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746942-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lefah-kd-verde-38748-746942_038748-1_a627b3c7-e437-40f8-9122-ce8564c64e90.jpg?v=1746901151",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Conjunto vestido + camibuzo negro brillos niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749855-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749855-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oizox-kd-negro-799-749855_000799-1_488123b0-273b-4ab2-ac60-d451e5efc552.jpg?v=1760652955",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie algodón crema niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/747221-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747221-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/langi-kd-crema-814-747221_000814-1_c8f7829f-ac0c-42bc-b7c2-42664b62e9c8.jpg?v=1737390671",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto rosado niña",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 54,
+        "url_product": "https://www.gef.co/products/749522-015520?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749522-015520?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loaluh-kd-rosado-15520-749522_015520-1.jpg?v=1766589173",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pañuelo satinado amarillo estampado niña",
+        "precio_oferta": "$24.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/750601-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750601-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luka-panoleta-multicolor-11082-750601_011082-1.jpg?v=1769551030",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta + pantalón de pijama estampado niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.gef.co/products/750431-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750431-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lavinia-kd-azul-estampado-39671-750431_039671-1.jpg?v=1768436754",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Gorro tipo bucket amarillo niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 71,
+        "url_product": "https://www.gef.co/products/750600-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750600-011082?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/alba-gorro-multicolor-11082-750600_011082-4.jpg?v=1772460110",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean mom tiro medio brillos gris niña",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/749853-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749853-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ooxoz-kd-denim-gris-40239-749853_040239-4.jpg?v=1760652981",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta denim regular flecos café niña",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/748988-040463?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748988-040463?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/sohup-kd-denim-habano-40463-748988_040463-1_074e948f-50d4-4f44-a67a-0b8c6ecaccc9.jpg?v=1759518041",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Short tiro medio denim negro niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/742696-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742696-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/gabelo-2-kd-denim-negro-40246-742696_040246-5_4716657b-d56b-4371-a75b-50993938a8b8.jpg?v=1759507299",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta regular naranja niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/746936-038839?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746936-038839?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lajon-kd-naranja-38839-746936_038839-1.jpg?v=1738326572",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Legging algodón x2unds negro niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744667-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744667-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/jani-kd-x2-negro-799-744667_000799-1_3a8e6bbe-4b9b-4d42-aa6b-e784f9684297.jpg?v=1758921117",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Crop top slim rib verde niña",
+        "precio_oferta": "$14.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/742368-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742368-038748?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lojit-kd-verde-38748-742368_038748-1_f14a56db-cba6-4f02-9226-70cab065c155.jpg?v=1721260960",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta asimétrica slim rib algodón blanca niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/747223-000908?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747223-000908?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lofey-kd-blanco-908-747223_000908-3.jpg?v=1737391374",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Vestido corto algodón rayas niña",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/720916-040186?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/720916-040186?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lirai-kd-azul-rayas-40186-720916_040186-1.jpg?v=1752701203",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón habano print niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/746938-039677?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746938-039677?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luvek-kd-habano-estampado-39677-746938_039677-1.jpg?v=1772223603",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Blusa + short de pijama algodón surtida niña",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/746951-040185?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746951-040185?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ledum-kd-azul-rayas-40185-746951_040185-4.jpg?v=1750116406",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Short tiro medio denim negro niña",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/746941-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746941-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lomib-kd-denim-negro-40246-746941_040246-1.jpg?v=1737391481",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón blanca niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/729408-000910?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729408-000910?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laelle-kd-blanco-910-729408_000910-4.jpg?v=1768437189",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón rosada niña",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 64,
+        "url_product": "https://www.gef.co/products/729408-015520?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729408-015520?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laelle-kd-rosado-15520-729408_015520-1.jpg?v=1766588846",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Panty niña algodón x5unds surtido",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.gef.co/products/722082-000990?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/722082-000990?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luci-kd-x5-surtido-990-722082_000990-1.jpg?v=1736438817",
+        "fecha": "2026-12-11 10:26:34"
+    },
+    {
         "comercio": "Vélez",
         "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE ANAM",
         "precio_oferta": "$111.960 COP",
@@ -4158,845 +4998,5 @@
         "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-b550m-pro-r4-fuente-janus-850w---80-gold-monitor-ips-23-8--14-20141538/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913163/image-2f5576f1e06044be9d13b35ac75063f8.jpg?v=639116976157030000",
         "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gaming Monitor 27\" Compumax  Procesador Amd Ryzen 5 5600GT Memoria 16GB Disco Duro SSD 500GB  Sistema Operativo Linux",
-        "precio_oferta": "$3.299.700 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/computador-gaming-monitor-27--compumax--procesador-amd-ryzen-5-5600gt-memoria-16gb-disco-duro-ssd-500gb--sistema-operativo-linux-20107818/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gaming-monitor-27--compumax--procesador-amd-ryzen-5-5600gt-memoria-16gb-disco-duro-ssd-500gb--sistema-operativo-linux-20107818/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/707797/image-43417e7752e848d5a74e6a603775cc30.jpg?v=638697104458530000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus Amd Ryzen 7 5700G Memoria Ram 16Gb Rgb Ssd 1Tb M.2 Board A520M Fuente Janus 400W MONITOR 23.8\" IPS / 144Hz / FULLHD",
-        "precio_oferta": "$3.797.800 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-7-5700g-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-a520m-fuente-janus-400w-monitor-23-8--ips---144hz---fullhd-20139647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-7-5700g-memoria-ram-16gb-rgb-ssd-1tb-m-2-board-a520m-fuente-janus-400w-monitor-23-8--ips---144hz---fullhd-20139647/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903037/image-ec633650c28b43498ad940d78da90024.jpg?v=639111907584200000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Monitor Samsung  24\" IPS Plano FHD 4ms 100GHz FreeSync",
-        "precio_oferta": "$419.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/monitor-samsung--24--ips-plano-fhd-4ms-100ghz-freesync-20139404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/monitor-samsung--24--ips-plano-fhd-4ms-100ghz-freesync-20139404/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897518/image-feff72d327614b52b27d7d902499c86a.jpg?v=639084068097270000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Proyector Laser Portátil Hisense C2 Ultra 4K",
-        "precio_oferta": "$9.399.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-c2-ultra-4k-446169/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-proyector-laser-portatil-hisense-c2-ultra-4k-446169/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/969032/6942351409405-1.jpg?v=639283095676230000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gaming Amd Ryzen 7 8700F 16GB RGB Ddr4  500GB SSD RTX 3050 6GB Monitor ACER 23.8\" Windows Preinstalado",
-        "precio_oferta": "$4.849.700 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/computador-gaming-amd-ryzen-7-8700f-16gb-rgb-ddr4--500gb-ssd-rtx-3050-6gb-monitor-acer-23-8--windows-preinstalado-20139498/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gaming-amd-ryzen-7-8700f-16gb-rgb-ddr4--500gb-ssd-rtx-3050-6gb-monitor-acer-23-8--windows-preinstalado-20139498/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899070/image-b7381071a6d64a6fb277613d46d5297b.jpg?v=639092901899430000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus INTEL CORE I5 12400 Memoria RAM 16GB SSD 512GB M.2 Board H610M-A PRO Fuente Janus 400W",
-        "precio_oferta": "$3.389.800 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-intel-core-i5-12400-memoria-ram-16gb-ssd-512gb-m-2-board-h610m-a-pro-fuente-janus-400w-20139648/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-intel-core-i5-12400-memoria-ram-16gb-ssd-512gb-m-2-board-h610m-a-pro-fuente-janus-400w-20139648/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903038/image-92aa4d755be04172b9d07d26df90beb4.jpg?v=639111907589730000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Intercomunicador Inalambrico Con Bluetooth Para Moto Modelo 1",
-        "precio_oferta": "$111.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/intercomunicador-inalambrico-con-bluetooth-para-moto-modelo-1-20102753/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/intercomunicador-inalambrico-con-bluetooth-para-moto-modelo-1-20102753/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/647227/image-6bc1e4fec2104fdfbf5d8d6f9d6fc9d6.jpg?v=638566619907900000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Raton Mouse Ergonomico Mouse Vertical Usb",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/raton-mouse-ergonomico-mouse-vertical-usb-20102003/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/raton-mouse-ergonomico-mouse-vertical-usb-20102003/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/643420/image-696a3014e8af4ddfbf3b29cea818dcdc.jpg?v=638557220989000000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mouse Inalambrico Comodo y compacto",
-        "precio_oferta": "$45.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/mouse-inalambrico-comodo-y-compacto-20146694/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mouse-inalambrico-comodo-y-compacto-20146694/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981542/image-2a339fb421fe4928ae244a0c910c53b7.jpg?v=639319273619730000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Microfono Con Cable Para Parlante Y Karaoke",
-        "precio_oferta": "$86.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/microfono-con-cable-para-parlante-y-karaoke-20146549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/microfono-con-cable-para-parlante-y-karaoke-20146549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/980933/image-57d47cf66a5a4e2aba04fc1386946636.jpg?v=639319272772930000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Microfono Inalambrico Doble Para Celular Y Videos",
-        "precio_oferta": "$86.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/microfono-inalambrico-doble-para-celular-y-videos-20146474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/microfono-inalambrico-doble-para-celular-y-videos-20146474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/980515/image-95e3e57b28474cb4b4c64d21f166a45d.jpg?v=639319272291200000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teclado Y Mouse Gamer Retroiluminado Para Precision Y Estilo",
-        "precio_oferta": "$111.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teclado-y-mouse-gamer-retroiluminado-para-precision-y-estilo-20144385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teclado-y-mouse-gamer-retroiluminado-para-precision-y-estilo-20144385/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942527/image-962a40236281453280ef42ddb154ea88.jpg?v=639203292429930000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teclado Y Mouse Alambrico Escribe Y Navega Con Precision",
-        "precio_oferta": "$66.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teclado-y-mouse-alambrico-escribe-y-navega-con-precision-20144384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teclado-y-mouse-alambrico-escribe-y-navega-con-precision-20144384/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942522/image-85580a3fd93a446f8fba2af9fbae0a32.jpg?v=639203292426930000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Diadema Inalambrica Con Luces LED Y Sonido Potente",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/diadema-inalambrica-con-luces-led-y-sonido-potente-20144378/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/diadema-inalambrica-con-luces-led-y-sonido-potente-20144378/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942499/image-b9e9552c997f4755b311757a3181dc70.jpg?v=639203291160000000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Campana Extractora Electrolux  empotrable de pared 60cm 3 velocidades Negro DE6SB",
-        "precio_oferta": "$239.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/campana-extractora-electrolux--empotrable-de-pared-60cm-3-velocidades-negro-de6sb-20145256/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/campana-extractora-electrolux--empotrable-de-pared-60cm-3-velocidades-negro-de6sb-20145256/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964540/image-94a810d6eaa646c690ba3c81f5943018.jpg?v=639281001561500000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas Electrolux 20L Recetas Programadas Negro EMDZ20S8GAB",
-        "precio_oferta": "$219.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-recetas-programadas-negro-emdz20s8gab-20145114/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-recetas-programadas-negro-emdz20s8gab-20145114/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962945/image-6dc54929d0d9471cbe43e82fe77627a7.jpg?v=639279740252800000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Aspiradora Vertical con Cable Electrolux 1450W 2 en 1 Filtro HEPA Azul STK14",
-        "precio_oferta": "$119.900 COP",
-        "descuento_percent": 57,
-        "url_product": "https://www.jumbocolombia.com/aspiradora-vertical-con-cable-electrolux-1450w-2-en-1-filtro-hepa-azul-stk14-20145096/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/aspiradora-vertical-con-cable-electrolux-1450w-2-en-1-filtro-hepa-azul-stk14-20145096/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962799/image-5fce3a1b5f814861bdf019b230ef8b4e.jpg?v=639277775726130000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cepillo Voluminizador Vivitar PG7250 Alisa y Ondula Fucsia",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/cepillo-voluminizador-vivitar-pg7250-alisa-y-ondula-fucsia-20087627/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cepillo-voluminizador-vivitar-pg7250-alisa-y-ondula-fucsia-20087627/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/524785/image-a0eca0c674e34a36a08b9f06cc8453c8.jpg?v=638309998731970000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Aspiradora Vertical con Cable Electrolux 1000W 2 en 1 Filtro HEPA Negra STK12",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/aspiradora-vertical-con-cable-electrolux-1000w-2-en-1-filtro-hepa-negra-stk12-20145086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/aspiradora-vertical-con-cable-electrolux-1000w-2-en-1-filtro-hepa-negra-stk12-20145086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962714/image-729cc5da5c414dd8941de3d0d78589a9.jpg?v=639277775679900000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cava de vino Electrolux 8 botellas Negra EWW083XSLB",
-        "precio_oferta": "$419.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/cava-de-vino-electrolux-8-botellas-negra-eww083xslb-20145101/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cava-de-vino-electrolux-8-botellas-negra-eww083xslb-20145101/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962843/image-7d05a39f92ff4e788feee823df8f6220.jpg?v=639279740191330000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Dispensador De Agua DAI-3ANE Negro Indurama",
-        "precio_oferta": "$599.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/dispensador-de-agua-dai-3ane-negro-indurama-20137198/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/dispensador-de-agua-dai-3ane-negro-indurama-20137198/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/871953/image-734cf6ca536f44cf85e78adb2daace7f.jpg?v=638978695522700000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Campana Extractora  Electrolux  empotrable de pared 60cm 3 velocidades Gris DE6SS",
-        "precio_oferta": "$269.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/campana-extractora--electrolux--empotrable-de-pared-60cm-3-velocidades-gris-de6ss-20145125/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/campana-extractora--electrolux--empotrable-de-pared-60cm-3-velocidades-gris-de6ss-20145125/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963056/image-64cbdd1647134f08ac282a5094281666.jpg?v=639279740521800000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Electrolux Carga Superior 12Kg Panel Digital Premium Care Gris EWIW12F6USVS",
-        "precio_oferta": "$1.149.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-12kg-panel-digital-premium-care-gris-ewiw12f6usvs-20145115/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-12kg-panel-digital-premium-care-gris-ewiw12f6usvs-20145115/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962952/image-ba1e2f071c1a4d708dd4f23af0e55b31.jpg?v=639279740257500000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas LG 30L EasyClean MH7032JAS Negro",
-        "precio_oferta": "$529.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/horno-microonda-lg-30lt-mh7032jas-easyclean-negro/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microonda-lg-30lt-mh7032jas-easyclean-negro/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/545100/8806084127839_1.jpg?v=638355925531230000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Electrolux Carga Superior 12Kg Panel Digital Premium Care Blanca EWIW12F6USVW",
-        "precio_oferta": "$1.099.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-12kg-panel-digital-premium-care-blanca-ewiw12f6usvw-20145150/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-12kg-panel-digital-premium-care-blanca-ewiw12f6usvw-20145150/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963273/image-8bbcdfa1493244d1a601894d4f8e2654.jpg?v=639279753161530000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón LG Side by Side GS51BPP 519L Platinum Silver",
-        "precio_oferta": "$3.059.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/nevec-n-lg-508lt-gs51bpp-side-by-side-gris-multiai/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevec-n-lg-508lt-gs51bpp-side-by-side-gris-multiai/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/818292/8806091920232_1.jpg?v=638880985158300000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Electrolux Carga Superior 9.5Kg Panel Digital Premium Care Gris EWIW95F6USVG",
-        "precio_oferta": "$999.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-9-5kg-panel-digital-premium-care-gris-ewiw95f6usvg-20145087/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-9-5kg-panel-digital-premium-care-gris-ewiw95f6usvg-20145087/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962706/image-f5f03f9aaf084447af8fca46dc58cdea.jpg?v=639277775679830000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Semiautomática White Westinghouse Carga Superior 12kg doble tina Blanca WWTT12M6USUZW",
-        "precio_oferta": "$659.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/lavadora-semiautomatica-white-westinghouse-carga-superior-12kg-doble-tina-blanca-wwtt12m6usuzw-20145246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-semiautomatica-white-westinghouse-carga-superior-12kg-doble-tina-blanca-wwtt12m6usuzw-20145246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964449/image-c8f5c2e358e14fef92fb8b50155b358d.jpg?v=639281001508830000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Electrolux Carga Superior 9.5Kg Panel Digital Premium Care Blanca EWIW95F6USVW",
-        "precio_oferta": "$959.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-9-5kg-panel-digital-premium-care-blanca-ewiw95f6usvw-20145161/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-electrolux-carga-superior-9-5kg-panel-digital-premium-care-blanca-ewiw95f6usvw-20145161/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963383/image-e31c00bcfa364b7dbfb17ab844e40d1c.jpg?v=639279753780670000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Campana Extractora Electrolux Empotrable Pared 90cm Luz LED Inox CE9VX",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/campana-extractora-electrolux-empotrable-pared-90cm-luz-led-inox-ce9vx-20145204/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/campana-extractora-electrolux-empotrable-pared-90cm-luz-led-inox-ce9vx-20145204/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963788/image-f3c8372f51db44fe8169c8985cb56b8e.jpg?v=639279754963470000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Semiautomática White Westinghouse Carga Superior 10kg doble tina Blanca WWTT10M6USUZW",
-        "precio_oferta": "$559.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/lavadora-semiautomatica-white-westinghouse-carga-superior-10kg-doble-tina-blanca-wwtt10m6usuzw-20145243/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-semiautomatica-white-westinghouse-carga-superior-10kg-doble-tina-blanca-wwtt10m6usuzw-20145243/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964416/image-44a03fdf87d0402fa6ecaa2ecfab9e9c.jpg?v=639281001494370000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Semiautomática White Westinghouse Carga Superior 15kg doble tina Gris Ónix WWTT15M6USUZX",
-        "precio_oferta": "$919.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/lavadora-semiautomatica-white-westinghouse-carga-superior-15kg-doble-tina-gris-onix-wwtt15m6usuzx-20145259/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-semiautomatica-white-westinghouse-carga-superior-15kg-doble-tina-gris-onix-wwtt15m6usuzx-20145259/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964573/image-605cc42caabc4818b56ee5465521d12d.jpg?v=639281001579400000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cafetera Programable 12 Tazas Hamilton Beach 49630",
-        "precio_oferta": "$139.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/cafetera-programable-12-hamilton-beach-445207/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cafetera-programable-12-hamilton-beach-445207/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/941303/40094955718-1.jpg?v=639196592634830000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Freidora de Aire Electrolux 3.2L Digital Función Girar 1400W Gris EAF20",
-        "precio_oferta": "$219.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/freidora-de-aire-electrolux-3-2l-digital-funcion-girar-1400w-gris-eaf20-20145154/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/freidora-de-aire-electrolux-3-2l-digital-funcion-girar-1400w-gris-eaf20-20145154/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963315/image-6f1e899bd01e43e6937bcfd0f091eeac.jpg?v=639279753181270000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Freidora de Aire Electrolux 5L Family 1500W Negra EAF50",
-        "precio_oferta": "$279.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/freidora-de-aire-electrolux-5l-family-1500w-negra-eaf50-20145176/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/freidora-de-aire-electrolux-5l-family-1500w-negra-eaf50-20145176/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963520/image-33492e61232a4299a1a1485f34abc536.jpg?v=639279754067900000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Aspiradora vertical Nex ASPVPROM 600W 14.8V",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/aspiradora-vertical-nex-aspvprom-600w-14-8v-20145043/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/aspiradora-vertical-nex-aspvprom-600w-14-8v-20145043/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/955978/image-4e739e132c8a410cbe269f44dca4b582.jpg?v=639252047009070000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Mabe semi automática 11kg LMD1123HBAB0 Blanca",
-        "precio_oferta": "$629.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/lavadora-semiautomat-mabe-lmd1123hbab0-11kg-blanca/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-semiautomat-mabe-lmd1123hbab0-11kg-blanca/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/976509/757638389853-1.jpg?v=639305279810170000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas Electrolux 20L Función Elimina Olor Gris EMDO20S3GSLUG",
-        "precio_oferta": "$259.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-funcion-elimina-olor-gris-emdo20s3gslug-20145103/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-funcion-elimina-olor-gris-emdo20s3gslug-20145103/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962858/image-c450854bace84b229f5df39d8daff3aa.jpg?v=639279740197700000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Secadora Carga Frontal LG TurboSteam 22kg/48lbs DF22SFXS6BK Gris",
-        "precio_oferta": "$2.667.950 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/secadora-carga-frontal-df22sfxs6bk-394973/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/secadora-carga-frontal-df22sfxs6bk-394973/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/846411/8806096555354-1.jpg?v=638935567584830000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Secadora carga frontal LG TurboSteam 22kg/48lbs DF22BFXS6BK Negro",
-        "precio_oferta": "$2.879.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/secadora-carga-frontal-lg-turbosteam-df22bfxs6bk-394971/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/secadora-carga-frontal-lg-turbosteam-df22bfxs6bk-394971/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/846401/8806096555361-1.jpg?v=638935567292200000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Secadora Carga Frontal Eléctrica 110v 23Kg Lavado / 12 Kg Secado Diamond Gray GE Profile CPAC2312NXDG0",
-        "precio_oferta": "$5.999.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/lavadora-secadora-carga-frontal-cpac2312nxdg0-435418/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-secadora-carga-frontal-cpac2312nxdg0-435418/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/982663/757638401777-1.jpg?v=639324456420200000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Congelador Horizontal Electrolux 95L Frost Inverter Negro EFH10S3C5AB",
-        "precio_oferta": "$789.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/congelador-horizontal-electrolux-95l-frost-inverter-negro-efh10s3c5ab-20145128/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/congelador-horizontal-electrolux-95l-frost-inverter-negro-efh10s3c5ab-20145128/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963080/image-323737f6c9af42f18a2f84f615b7ba26.jpg?v=639279740535630000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Espumador de Leche Cuisinart Fr-16C",
-        "precio_oferta": "$219.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/espumador-de-leche-cuisinart-fr-16c-405121/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/espumador-de-leche-cuisinart-fr-16c-405121/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/871703/68459320421-1.jpg?v=638973510442300000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas Whirlpool 0.7 Pies WM1807B Negro",
-        "precio_oferta": "$259.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/horno-microondas-whirlpool-0-7-pies-wm1807b-negro-3406991/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microondas-whirlpool-0-7-pies-wm1807b-negro-3406991/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/340271/image-e317a318bb21456ba457fd56bca92539.jpg?v=637845210835130000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Removedor De Vello Facial Vivitar PGV046 Remueve y Exfolia Lila",
-        "precio_oferta": "$29.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/removedor-de-vello-facial-vivitar-pgv046-remueve-y-exfolia-lila-20087579/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/removedor-de-vello-facial-vivitar-pgv046-remueve-y-exfolia-lila-20087579/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/524484/image-abf27a6e629146ad8fd9591d44c0f25d.jpg?v=638309943453400000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Licuadora Portatil + Vaso 400 Ml Color Verde",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/licuadora-portatil---vaso-400-ml-color-verde-20137598/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/licuadora-portatil---vaso-400-ml-color-verde-20137598/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875365/image-22a8549063354de9b132cb318025a98e.jpg?v=638991829223000000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Plancha Alisadora Extra Ancha de 4 Cm Ceramica Rosa Dorado",
-        "precio_oferta": "$49.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/plancha-alisadora-extra-ancha-de-4-cm-ceramica-rosa-dorado-20092510/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/plancha-alisadora-extra-ancha-de-4-cm-ceramica-rosa-dorado-20092510/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/578740/image-260b938138cd421a836ce80ee453c9c5.jpg?v=638447311114270000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón Electrolux No Frost 522L Inverter AutoSense Gris ERS53F3C5CI",
-        "precio_oferta": "$2.849.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-522l-inverter-autosense-gris-ers53f3c5ci-20145190/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-522l-inverter-autosense-gris-ers53f3c5ci-20145190/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963660/image-e7048389b6cc4bdabe6915193a1a55ea.jpg?v=639279754387800000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón Electrolux NoFrost 522L Inverter AutoSense Negro ERS53F3C5CB",
-        "precio_oferta": "$2.929.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/nevecon-electrolux-nofrost-522l-inverter-autosense-negro-ers53f3c5cb-20145152/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevecon-electrolux-nofrost-522l-inverter-autosense-negro-ers53f3c5cb-20145152/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963287/image-a19885db48b3447f904e57ef08070459.jpg?v=639279753170270000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Play Station 5 Saros Latam",
-        "precio_oferta": "$149.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/juego-play-station-5-saros-latam-430868/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-play-station-5-saros-latam-430868/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/901875/711719022954-1.jpg?v=639105646707570000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Gran Turismo 7 Play PS5",
-        "precio_oferta": "$149.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/juego-gran-turismo-7-play-ps5-20084342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-gran-turismo-7-play-ps5-20084342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/360650/711719541400-1.jpg?v=637861710328830000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón Electrolux No frost 531L Inverter AutoSense Gris ERSA53V3HVG",
-        "precio_oferta": "$2.519.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-531l-inverter-autosense-gris-ersa53v3hvg-20145244/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-531l-inverter-autosense-gris-ersa53v3hvg-20145244/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964423/image-d9ef2907d14d40d79d41747e24c38964.jpg?v=639307220298500000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Portátil Lenovo Slim3 - Intel Core U5 IA - RAM 16GB - 512GB SSD - 14\" Oled",
-        "precio_oferta": "$2.618.000 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-u5-ia-16gb-512gb-447843/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-u5-ia-16gb-512gb-447843/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/945230/199276692870-1.jpg?v=639220501068300000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora LG Carga Superior 15 kg Doble Tina WP15BAR Gris",
-        "precio_oferta": "$999.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-15-kg-doble-tina-wp15bar-gris/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-15-kg-doble-tina-wp15bar-gris/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626949/8806096035610-1.jpg?v=638509532496530000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora LG Carga Superior 8 kg Doble Tina WP8WMR Blanco",
-        "precio_oferta": "$679.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-8-kg-doble-tina-wp8wmr-blanco/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-8-kg-doble-tina-wp8wmr-blanco/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626920/8806084696762-1.jpg?v=638509532420830000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavavajillas 70 piezas Electrolux Higienizador de Compras Gris EHFE14T6MSBUS",
-        "precio_oferta": "$1.899.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/lavavajillas-70-piezas-electrolux-higienizador-de-compras-gris-ehfe14t6msbus-20145134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavavajillas-70-piezas-electrolux-higienizador-de-compras-gris-ehfe14t6msbus-20145134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963129/image-594f22f6edc042868358e34f365a1580.jpg?v=639279752590300000",
-        "fecha": "2026-12-11 10:20:00"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 85\" Pulgadas Smart TV QLED 4K C85VHUGQ",
-        "precio_oferta": "$3.799.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-85-smart-tv-uhd-4k-c85vhugq-439511/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-85-smart-tv-uhd-4k-c85vhugq-439511/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975320/7708597066548-1.jpg?v=639295072339930000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 55\" Smart TV UHD 4K + Barra de sonido incorporada C55VSUG",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/televisor-smart-tv-uhd-4k-55-barra-incorpo-caixun-c55vsug/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-smart-tv-uhd-4k-55-barra-incorpo-caixun-c55vsug/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/872853/Smart-Tv-UHD-4K-55--barra-incorpo-CAIXUN-C55VSUG.webp.jpg?v=639003923540830000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 50\" Smart TV Qled 4K C50KAUGQ",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978384/7708597066722-1.jpg?v=639313967183430000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 55\" Pulgadas MiniLed 4K Smart TV 55U6ESV",
-        "precio_oferta": "$1.999.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/televisor-hisense-55-pulgadas-miniled-4k-smart-tv-55u6esv-3742195/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-hisense-55-pulgadas-miniled-4k-smart-tv-55u6esv-3742195/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/976241/Smart-Tv-Miniled-4K-55-HISENSE-55U6ESV.jpg?v=639301927833230000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra de Sonido Tcl S45H",
-        "precio_oferta": "$299.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-tcl-s45h/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-tcl-s45h/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960031/6921732887322-1.jpg?v=639263642134630000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlante TCL TP300K 340 Watts Negro",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/parlante-tcl-tp300k-340-watts-negro-431693/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlante-tcl-tp300k-340-watts-negro-431693/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960022/6921732889012-1.jpg?v=639263641722170000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 65\" Pulgadas Smart TV UHD C65KAUG",
-        "precio_oferta": "$1.999.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-65-pulgadas-smart-tv-uhd-c65kaug-3714613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-65-pulgadas-smart-tv-uhd-c65kaug-3714613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975310/7708597066074-1.jpg?v=639295072139430000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 100\" Pulgadas Smart TV QLED C100VAUGQ",
-        "precio_oferta": "$6.699.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-100-pulgadas-smart-tv-qled-c100vaugq-3735324/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-100-pulgadas-smart-tv-qled-c100vaugq-3735324/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975352/7708597066845-1.jpg?v=639295072972470000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 50\" Pulgadas Smart TV QLED C50VAUGQ",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897446/Televisor-Caixun-50-Smart-TV-QLED-C50VAUGQ.jpg?v=639083153355800000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV QLED FHD 43\" Pulgadas CAIXUN C43KAFZQ",
-        "precio_oferta": "$829.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-43-smart-tv-qled-4k-c43kafzq-450264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-43-smart-tv-qled-4k-c43kafzq-450264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978395/7709562439206-1.jpg?v=639313967498500000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart Smart TV TCL 98\" Pulgadas 98P8K QLED 4K UHD",
-        "precio_oferta": "$6.999.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-98-pulgadas-98p8k-qled-4k-uhd-3687368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-98-pulgadas-98p8k-qled-4k-uhd-3687368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978268/6921732899479-1.jpg?v=639313964496700000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 32\" Pulgadas Smart TV QLED HD C32KAHGQ",
-        "precio_oferta": "$649.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-32-smart-tv-qled-4k-c32kahgq-450268/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-32-smart-tv-qled-4k-c32kahgq-450268/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975396/7709562439268-1.jpg?v=639295074118100000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra de Sonido Samsung HW-B400F/ZL",
-        "precio_oferta": "$299.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-samsung-hw-b400fzl-396589/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-samsung-hw-b400fzl-396589/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/846903/8806097046462-1.jpg?v=638936260538730000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor TCL 65\" Pulgadas LED 4K UHD 65V6C",
-        "precio_oferta": "$1.999.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/televisor-tcl-65-pulgadas-led-4k-uhd-65v6c-3744223/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-tcl-65-pulgadas-led-4k-uhd-65v6c-3744223/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943259/6921732899394-1.jpg?v=639207635226900000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra de Sonido Hisense HS1000",
-        "precio_oferta": "$229.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-hisense-hs1000-451778/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-hisense-hs1000-451778/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/949517/6942351422640-1.jpg?v=639227481454170000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 40\" Pulgadas Smart TV QLED FHD C40KAFGQ",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-40-smart-tv-qled-4k-c40kafgq-450266/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-40-smart-tv-qled-4k-c40kafgq-450266/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975363/7709492639271-1.jpg?v=639295073430800000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 40'' Pulgadas LED Smart TV FHD TV UN40F6000FKXZL",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-40-pulgadas-led-smart-tv-fhd-tv-un40f6000fkxzl-3701381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-40-pulgadas-led-smart-tv-fhd-tv-un40f6000fkxzl-3701381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/945600/8806095967806-1.jpg?v=639221476726570000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 55\" Smart TV Qled 4K C55KAUZQ",
-        "precio_oferta": "$1.279.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975385/7709562439244-1.jpg?v=639295073914030000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Realme Air 7 Pro Rojo",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-rojo-378278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-rojo-378278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794826/6941764461543-1.jpg?v=638838904698000000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Realme Air 7 Pro Verde",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-verde-378264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-verde-378264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794838/6941764466999-1.jpg?v=638838905111800000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Realme Air 7 Pro Beige",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-beige-378263/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-beige-378263/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794820/6941764461536-1.jpg?v=638838904473200000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor TCL 75\" Pulgadas QLED 4K UHD 75P7L",
-        "precio_oferta": "$3.199.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/televisor-tcl-75-pulgadas-qled-4k-uhd-75p7l-3744220/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-tcl-75-pulgadas-qled-4k-uhd-75p7l-3744220/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943188/6937574837098-1.jpg?v=639207630864670000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart Smart TV TCL 55\" Pulgadas 55V6C 4K UHD",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-55-pulgadas-55v6c-4k-uhd-3687369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-55-pulgadas-55v6c-4k-uhd-3687369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943250/6921732899387-1.jpg?v=639207634898230000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Minicomponente LG XBOOM RNC7 Negro Torre de Sonido",
-        "precio_oferta": "$1.099.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom-lg--rnc7-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom-lg--rnc7-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952018/8806091958907_1.jpg?v=639237904832330000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Minicomponente LG XBOOM RNC9 Negro Torre de Sonido",
-        "precio_oferta": "$1.299.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952028/8806091958914_1.jpg?v=639237905099670000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 55\" Pulgadas QLED 4K Smart TV 55QD5ESV + Barra de Sonido HS1000",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/televisor-hisense-55-qled-4k-smart-tv-55qd5esv-437662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-hisense-55-qled-4k-smart-tv-55qd5esv-437662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978278/6942351441283-1.jpg?v=639313964863570000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV TCL 75\" Pulgadas 4K UHD 75V6C",
-        "precio_oferta": "$2.799.000 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/982593/6921732899400-1.jpg?v=639322442252600000",
-        "fecha": "2026-12-11 10:19:59"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 75\" Pulgadas Mini LED 4K Smart TV UN75M75HAKXZL",
-        "precio_oferta": "$3.299.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975643/8806097960874-1.jpg?v=639298454586970000",
-        "fecha": "2026-12-11 10:19:59"
     }
 ]
