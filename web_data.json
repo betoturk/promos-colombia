@@ -1,5 +1,255 @@
 [
     {
+        "comercio": "Falabella",
+        "titulo": "Grip Altavoz Bluetooth",
+        "precio_oferta": "$189.900 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/73704116/jbl-grip-btspeaker-naranja?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/73704116/jbl-grip-btspeaker-naranja?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/73704116_1/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Radio Parlante 5 Bandas Alta Sensibilidad AM FM SW",
+        "precio_oferta": "$73.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/123103457/Radio-Parlante-5-Bandas-Alta-Sensibilidad-AM-FM-SW?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/123103457/Radio-Parlante-5-Bandas-Alta-Sensibilidad-AM-FM-SW?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/123103458_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Radio de Bolsillo AMFM Alta Sensibilidad",
+        "precio_oferta": "$60.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/126434670/Radio-de-Bolsillo-AMFM-Alta-Sensibilidad?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/126434670/Radio-de-Bolsillo-AMFM-Alta-Sensibilidad?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/126434674_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Bocina Trek Bluetooth + Audifonos Elio Bluetooth",
+        "precio_oferta": "$79.900 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159263805/bocina-trek-maxell-bluetooth-audifonos-elio-bluetooth?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159263805/bocina-trek-maxell-bluetooth-audifonos-elio-bluetooth?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159263806_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843391/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843391/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843398_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843462/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843462/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843471_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Morral Pechera Bolso Con Parlante Bluetooth Luces Led",
+        "precio_oferta": "$149.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/152670340/morral-pechera-bolso-con-parlante-bluetooth-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/152670340/morral-pechera-bolso-con-parlante-bluetooth-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/152670341_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante inalámbrico GM-05",
+        "precio_oferta": "$99.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/160238704/parlante-inalambrico-igoma-gm-05?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/160238704/parlante-inalambrico-igoma-gm-05?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/160238706_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Compacto Hf-f105 Luces Rgb 10w Fm",
+        "precio_oferta": "$109.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153085479/parlante-bluetooth-compacto-hf-f105-luces-rgb-10w-fm?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153085479/parlante-bluetooth-compacto-hf-f105-luces-rgb-10w-fm?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153085480_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth Kawaii con Luces LED",
+        "precio_oferta": "$17.000 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159402963/mini-parlante-bluetooth-kawaii-con-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159402963/mini-parlante-bluetooth-kawaii-con-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159402965_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Kit Parlante Y Micrófono Karaoke Para Niños Bluetooth Led",
+        "precio_oferta": "$47.900 COP",
+        "descuento_percent": 52,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/125420150/kit-parlante-y-microfono-karaoke-para-ninos-bluetooth-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/125420150/kit-parlante-y-microfono-karaoke-para-ninos-bluetooth-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/125420152_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Reloj Despertador Cargador Inalámbrico 15w Luz Led",
+        "precio_oferta": "$149.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153074682/parlante-reloj-despertador-cargador-inalambrico-15w-luz-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153074682/parlante-reloj-despertador-cargador-inalambrico-15w-luz-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153074683_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Conduccion Osea Bluetooth Recargable Portatil",
+        "precio_oferta": "$69.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153388910/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153388910/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153388911_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Inalámbrico Bluetooth Luz Rgb Radio Fm Usb Tf",
+        "precio_oferta": "$59.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159682959/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159682959/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159682960_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Portátil Okop KP-309 Con Luces LED 5W",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/151883476/parlante-bluetooth-portatil-okop-kp-309-con-luces-led-5w?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/151883476/parlante-bluetooth-portatil-okop-kp-309-con-luces-led-5w?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/151883478_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843567/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843567/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843568_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843738/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843738/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843745_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843306/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843306/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843314_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth OKOP KP-859 Portátil 8W USB MicroSD",
+        "precio_oferta": "$44.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159324485/parlante-bluetooth-okop-kp-859-portatil-8w-usb-microsd?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159324485/parlante-bluetooth-okop-kp-859-portatil-8w-usb-microsd?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159324487_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Conduccion Osea Bluetooth Recargable Portatil",
+        "precio_oferta": "$69.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153409630/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153409630/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153409631_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Conduccion Osea Bluetooth Recargable Portatil",
+        "precio_oferta": "$69.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153409654/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153409654/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153409655_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Inalámbrico Bluetooth Luz Rgb Radio Fm Usb Tf",
+        "precio_oferta": "$59.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159682945/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159682945/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159682946_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante BabyBoom XL Bluetooth Hasta 6 Hrs",
+        "precio_oferta": "$69.000 COP",
+        "descuento_percent": 54,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/124320948/Parlante-Altec-Lansing-BabyBoom-XL-Bluetooth-Hasta-6-Hrs?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/124320948/Parlante-Altec-Lansing-BabyBoom-XL-Bluetooth-Hasta-6-Hrs?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/124320949_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Perfume Delilah Pour Femme 100ml",
+        "precio_oferta": "$129.900 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/121707999/Perfume-Delilah-Pour-Femme-100ml?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/121707999/Perfume-Delilah-Pour-Femme-100ml?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/121708000_01/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Oracle Red Bull Racing",
+        "precio_oferta": "$99.900 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/73397252/PARLANTE-REDBULL-15W?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/73397252/PARLANTE-REDBULL-15W?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/73397252_1/public",
+        "fecha": "2026-12-11 10:31:35"
+    },
+    {
         "comercio": "Olímpica",
         "titulo": "Colchon Queen 1.6 m Essenza Medallon Resorte Bonell - Better",
         "precio_oferta": "$1.479.920 COP",
@@ -4747,256 +4997,6 @@
         "url_product": "https://www.olimpica.com/suspension-tenedor-27-5-roadmaster-1-3-100mm-vbrake-y-disco-1002348127/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/suspension-tenedor-27-5-roadmaster-1-3-100mm-vbrake-y-disco-1002348127/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1448654/image-7d1d2fe3527144beae7fa53a2a8ecff7.jpg?v=638537331829270000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Overall Largo Mujer Azul Medio Mp 100395",
-        "precio_oferta": "$87.900 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.olimpica.com/overall-largo-mujer-azul-medio-mp-100395-1002358276/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/overall-largo-mujer-azul-medio-mp-100395-1002358276/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1526614/image-4df4fcfdae584f5f91455c610fb92517.jpg?v=638648880442070000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bermuda Para Hombre Azul MP",
-        "precio_oferta": "$54.600 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.olimpica.com/bermuda-para-hombre-azul-mp-1002323851/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bermuda-para-hombre-azul-mp-1002323851/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1208792/image-cf4230c76443488eb2236bd6e55e3416.jpg?v=638344581722800000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Bermuda Azul MP 72544",
-        "precio_oferta": "$54.600 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.olimpica.com/bermuda-azul-mp-72544-1002323597/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/bermuda-azul-mp-72544-1002323597/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1207052/image-1275ecb0aeff41c6b197e3d6c461ccbf.jpg?v=638344375889500000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Semidoble Easy Life Colchones Relax 120x190x22cm  Resortado Firmeza Suave + 1 Almohada + 1 Protector",
-        "precio_oferta": "$599.900 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.olimpica.com/colchon-semidoble-easy-life-colchones-relax-120x190x22cm-resortado-firmeza-suave---1-almohada---1-protector-1002326010/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-semidoble-easy-life-colchones-relax-120x190x22cm-resortado-firmeza-suave---1-almohada---1-protector-1002326010/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226071/image-78ba3c961c0e4395ac7c5aef58bce562.jpg?v=638918366475070000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo 2 mesas de noche Con Puerta Essen - Blanco",
-        "precio_oferta": "$230.990 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.olimpica.com/combo-2-mesas-de-noche-con-puerta-essen---blanco-1002378786/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-2-mesas-de-noche-con-puerta-essen---blanco-1002378786/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1847546/image-e4c76e86b780415aae040ce7a42c8274.jpg?v=638816223452670000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cabecera Doble Phoenix Nogal",
-        "precio_oferta": "$244.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cabecera-doble-phoenix-nogal-1002319287/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cabecera-doble-phoenix-nogal-1002319287/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1150887/image-480e420b59ab43858d8569cfac53d7ce.jpg?v=638296908500200000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cabecera Doble Phoenix Blanco",
-        "precio_oferta": "$244.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cabecera-doble-phoenix-blanco-1002318697/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cabecera-doble-phoenix-blanco-1002318697/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1147485/image-d7d4a589ee354ffba8168f397da6a2a2.jpg?v=638296144387200000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Essen Almendra/Blanco",
-        "precio_oferta": "$112.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-essen-almendra-blanco-1002319353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-essen-almendra-blanco-1002319353/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1151357/image-6eed64177a0849b0924e3858b0466e68.jpg?v=638296912206700000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Queen Sleep Sense Colchones Relax 160x190x35cm  Resortado Firmeza Intermedia",
-        "precio_oferta": "$1.149.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-queen-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325987/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-queen-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325987/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1225822/image-f4d8f64dd5a34ce494152c962b2113c7.jpg?v=638352535908430000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Escritorio Bonn - Almendra",
-        "precio_oferta": "$128.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/escritorio-bonn---almendra-1002378782/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/escritorio-bonn---almendra-1002378782/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1847510/image-5f24df30ff174dd8aef779259037cc6a.jpg?v=638816217195100000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Doble Easy Life Colchones Relax 140x190x22cm  Resortado Firmeza Suave",
-        "precio_oferta": "$619.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-doble-easy-life-colchones-relax-140x190x22cm-resortado-firmeza-suave-1002326030/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-easy-life-colchones-relax-140x190x22cm-resortado-firmeza-suave-1002326030/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226284/image-9648761f15014ed5ac4a8c6c8ab5847b.jpg?v=638352547616170000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Parlante Lg Xboom Bounce 30 Watts Bluetooth Altavoz",
-        "precio_oferta": "$506.961 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/parlante-lg-xboom-bounce-bluetooth-altavoz-30-watts/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/parlante-lg-xboom-bounce-bluetooth-altavoz-30-watts/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2354559/8806096327234_1.jpg?v=639071070358070000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Micrófonos Set X2 K9 Para Celular 30541",
-        "precio_oferta": "$22.971 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/microfonos-set-x2-k9-para-celular-30541-1002384193/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/microfonos-set-x2-k9-para-celular-30541-1002384193/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2147120/image-ceb33e3cfd3140839db1e0b324cabc25.jpg?v=638907842484930000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Colchones Relax Sleep Sense Doble con Base Cama 140 x 190 x 35 Cm",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-doble-con-base-cama-sleep-sense-colchones-relax-140x190x35cm-resortado-firmeza-intermedia-1002326601/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble-con-base-cama-sleep-sense-colchones-relax-140x190x35cm-resortado-firmeza-intermedia-1002326601/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1236005/image-61304ad2c01b4751a3e39034effad368.jpg?v=638360880835400000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Sofacama  Sabath Tela Azul",
-        "precio_oferta": "$859.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/sofacama--sabath-tela-azul-1002316676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/sofacama--sabath-tela-azul-1002316676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1130331/image-f38449ae53a145459eb07d4eba78e37e.jpg?v=638264018581970000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Sofacama  Sabath Tela Rojo",
-        "precio_oferta": "$859.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/sofacama--sabath-tela-rojo-1002312620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/sofacama--sabath-tela-rojo-1002312620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1111040/image-5b8333ff9f7a41e393d4b902340ff4ad.jpg?v=638219490650430000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Sofacama  Sabath Tela Gris",
-        "precio_oferta": "$859.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/sofacama--sabath-tela-gris-1002312588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/sofacama--sabath-tela-gris-1002312588/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1110884/image-868e1ba126834344916aa0b6edb5aaf9.jpg?v=638219490122170000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón King Sleep Sense Colchones Relax 200x200x35cm  Resortado Firmeza Intermedia + 2 Almohadas",
-        "precio_oferta": "$1.429.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-king-sleep-sense-colchones-relax-200x200x35cm-resortado-firmeza-intermedia---2-almohadas-1002326016/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-king-sleep-sense-colchones-relax-200x200x35cm-resortado-firmeza-intermedia---2-almohadas-1002326016/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226123/image-977f4cda6ea64fd6bc48ceb26da02c51.jpg?v=638352543107200000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Queen con Base Cama Sleep Sense Colchones Relax 160x190x35cm  Resortado Firmeza Intermedia",
-        "precio_oferta": "$1.599.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-queen-con-base-cama-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325997/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-queen-con-base-cama-sleep-sense-colchones-relax-160x190x35cm-resortado-firmeza-intermedia-1002325997/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1225930/image-83e67b4fce634723b811fc5b30db5546.jpg?v=638352538092270000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuna + Cómoda Luna Blanco",
-        "precio_oferta": "$548.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/cuna---comoda-luna-blanco-1002412014/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuna---comoda-luna-blanco-1002412014/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2455024/image-df14648832db42669741d6e2016360f1.jpg?v=639245604879600000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Colchón Doble  Vital Air Colchones Relax 140x190x22cm  Resortado Firmeza Suave + 2 Almohadas + 1 Protector",
-        "precio_oferta": "$749.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/colchon-doble--vital-air-colchones-relax-140x190x22cm-resortado-firmeza-suave---2-almohadas---1-protector-1002326035/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/colchon-doble--vital-air-colchones-relax-140x190x22cm-resortado-firmeza-suave---2-almohadas---1-protector-1002326035/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1226334/image-3a417f5911be4f91884a43721bd5bd3c.jpg?v=638352548533200000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Automóvil Eléctrico Tipo BMW Montable Eléctrico Niños",
-        "precio_oferta": "$588.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/automovil-electrico-tipo-bmw-montable-electrico-niños-1002348229/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/automovil-electrico-tipo-bmw-montable-electrico-niños-1002348229/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1449089/image-f47addf8f9fa4b0aa6367867ac3262de.jpg?v=638537414976600000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Essen - Blanco/Almendra",
-        "precio_oferta": "$113.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-essen---blanco-almendra-1002409039/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-essen---blanco-almendra-1002409039/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2417174/image-939e7b8e0f614ebcbd5929208566ae27.jpg?v=639180882328330000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Mesa de Noche Essen Almendra",
-        "precio_oferta": "$117.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/mesa-de-noche-essen-almendra-1002319284/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/mesa-de-noche-essen-almendra-1002319284/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1150860/image-7eb7a43014cd47ce9601255090dc89e2.jpg?v=638296908497470000",
-        "fecha": "2026-12-11 10:29:57"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Combo 2 mesas de noche con puerta Essen - Almendra",
-        "precio_oferta": "$235.990 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.olimpica.com/combo-2-mesas-de-noche-con-puerta-essen---almendra-1002378785/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/combo-2-mesas-de-noche-con-puerta-essen---almendra-1002378785/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1847538/image-aa1fce972e8646528d133cc5f48238a2.jpg?v=638816222502530000",
         "fecha": "2026-12-11 10:29:57"
     }
 ]
