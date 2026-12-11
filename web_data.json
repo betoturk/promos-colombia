@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 08:47:58"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 08:47:58"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 08:47:58"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BOTAS PARA NIÑA MOANA",
         "precio_oferta": "$80.000 COP",
@@ -967,36 +997,6 @@
         "url_product": "https://www.bosi.com.co/botines-para-mujer-juliette-bf1i/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.bosi.com.co/botines-para-mujer-juliette-bf1i/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2279913/Calzado-BF1ICF-CAFE_1.png?v=639258837277030000",
-        "fecha": "2026-12-11 08:46:30"
-    },
-    {
-        "comercio": "Bosi",
-        "titulo": "BILLETERA PARA MUJER GLYNNA",
-        "precio_oferta": "$74.360 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.bosi.com.co/billetera-para-mujer-glynna-bmop/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.bosi.com.co/billetera-para-mujer-glynna-bmop/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2288435/Billetera-BMOPML-MIEL_1.png?v=639258882931600000",
-        "fecha": "2026-12-11 08:46:30"
-    },
-    {
-        "comercio": "Bosi",
-        "titulo": "TARJETERO PARA MUJER DONNY",
-        "precio_oferta": "$54.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.bosi.com.co/tarjetero-para-mujer-donny-bmnh/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.bosi.com.co/tarjetero-para-mujer-donny-bmnh/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2288419/Billetera-BMNHML-MIEL_1.png?v=639258882820400000",
-        "fecha": "2026-12-11 08:46:30"
-    },
-    {
-        "comercio": "Bosi",
-        "titulo": "MORRAL PORTA CASCO LID",
-        "precio_oferta": "$99.950 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.bosi.com.co/morral-porta-casco-lid-rhac/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.bosi.com.co/morral-porta-casco-lid-rhac/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://bosico.vteximg.com.br/arquivos/ids/2093373/Accesorio-RHACAM-AMARILLO_1.jpg?v=638691114507070000",
         "fecha": "2026-12-11 08:46:30"
     }
 ]
