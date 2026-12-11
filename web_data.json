@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 13:45:27"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 13:45:27"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 13:45:27"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "SANDALIAS PARA NIÑA NICOLE",
         "precio_oferta": "$89.950 COP",
@@ -4968,35 +4998,5 @@
         "url_final": "https://www.patprimo.com/pantalon-clasico-estampado/30071773-60.html?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwc7b1e009/images/hi-res/modelo/pantalones-para-mujer-30071773-10_1.jpg?sw=600&sh=720",
         "fecha": "2026-12-11 13:38:04"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Bermuda a Rayas",
-        "precio_oferta": "$47.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.patprimo.com/bermuda-a-rayas/30100367-60.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/bermuda-a-rayas/30100367-60.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw84bd00ed/images/hi-res/modelo/Bermudas-Para-Mujer-30100367-51_2.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 13:38:04"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Pantalon Para Mujer",
-        "precio_oferta": "$41.970 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.patprimo.com/pantalon-para-mujer/30071900-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/pantalon-para-mujer/30071900-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dwaadafd73/images/hi-res/modelo/Pantalones-Para-Mujer-30071900-197_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 13:38:03"
-    },
-    {
-        "comercio": "Patprimo",
-        "titulo": "Chaleco estampado con botones martillados para mujer",
-        "precio_oferta": "$47.970 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.patprimo.com/chaleco-estampado-con-botones-martillados-para-mujer/30250037-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.patprimo.com/chaleco-estampado-con-botones-martillados-para-mujer/30250037-70.html?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://www.patprimo.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw4dd0621e/images/hi-res/modelo/Chaquetas-Para-Mujer-30250037-8868_1.jpg?sw=600&sh=720",
-        "fecha": "2026-12-11 13:38:03"
     }
 ]
