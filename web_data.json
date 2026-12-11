@@ -1,5 +1,675 @@
 [
     {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga regular corduroy algodón negra hombre",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/745395-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745395-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aofox-negro-799-745395_000799-1_eec82231-0bac-4bbe-9042-e09bef0f8572.jpg?v=1732805272",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bóxer deportivo largo gris hombre",
+        "precio_oferta": "$19.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/747783-018281?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747783-018281?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/activete-gris-18281-747783_018281-4_5fd06079-3dc3-4916-b455-154c0ea9d344.jpg?v=1790957438",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa regular manga larga blanca hombre",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/745834-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745834-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aofoxy-blanco-900-745834_000900-2_fb0086a3-1b9b-4441-82d4-36b6a857b231.jpg?v=1781801801",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda tipo jort oversize negro hombre",
+        "precio_oferta": "$84.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/753025-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/753025-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/morat-bermuda-negro-799-753025_000799-3_9704a424-23bb-46b4-af58-0956437004be.jpg?v=1790006376",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón oversize negro hombre",
+        "precio_oferta": "$119.990 COP",
+        "descuento_percent": 52,
+        "url_product": "https://www.gef.co/products/752528-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752528-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/morat-pant-negro-799-752528_000799-4_31cf3225-44a3-4c42-8c5a-05f249c04eb0.jpg?v=1790009342",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Blazer regular algodón verde hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/749957-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749957-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/nosavy-cafe-16558-749957_016558-1_ac040c16-f280-4884-ab55-11dec179a3db.jpg?v=1759520283",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta bomber regular cierre doble gris hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/750352-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750352-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fuxaly-gris-jaspe-7880-750352_007880-5.jpg?v=1776286575",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda denim regular negra hombre",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744276-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744276-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fozul-denim-negro-40246-744276_040246-3_bacba981-1d57-44e8-bb78-d0f1d9f5ae92.jpg?v=1767192948",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga regular algodón cuadros hombre",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/746910-041101?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746910-041101?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/new-modri-azul-cuadros-41101-746910_041101-1_62eb2309-fed4-4ad0-8459-801c5c96428f.jpg?v=1781908182",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón chino regular algodón azul hombre",
+        "precio_oferta": "$89.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/749962-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749962-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/nuduw-azul-5758-749962_005758-4.jpg?v=1760998742",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Polo regular tejido de punto algodón azul hombre",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 59,
+        "url_product": "https://www.gef.co/products/748660-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748660-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aisox-azul-5758-748660_005758-1.jpg?v=1764094487",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular agodón arena hombre",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/745394-015212?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745394-015212?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aekab-arena-15212-745394_015212-4.jpg?v=1733860220",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta de baño estampada hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749274-040813?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749274-040813?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aedep-verde-estampado-40813-749274_040813-8.jpg?v=1759266613",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón cargo slim algodón café hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/658158-008355?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/658158-008355?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/parsons-cargo-cafe-8355-658158_008355-4_11de1bd2-c9b2-4bef-843d-8df0a2fff944.jpg?v=1738873028",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda relax chocolate hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/749218-008892?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749218-008892?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/paliwo-chocolate-8892-749218_008892-7.jpg?v=1764108218",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta deportiva secado rápido azul para hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/745935-034074?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745935-034074?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aofas-azul-34074-745935_034074-4.jpg?v=1733836644",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta deportiva control humedad naranja hombre",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/744785-015935?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744785-015935?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fayed-naranja-15935-744785_015935-3.jpg?v=1764089020",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta bomber regular caqui hombre",
+        "precio_oferta": "$154.990 COP",
+        "descuento_percent": 52,
+        "url_product": "https://www.gef.co/products/748657-008250?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748657-008250?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aomuryd-khaki-8250-748657_008250-3.jpg?v=1750369904",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta boxy algodón café hombre",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/749126-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749126-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aikido-cafe-16558-749126_016558-8.jpg?v=1767192511",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaleco regular alcolchado verde hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/749330-040401?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749330-040401?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aexek-verde-40401-749330_040401-4_d22b4e70-6b75-490f-ba2a-8519f2c14b76.jpg?v=1759266982",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón vainilla estampada hombre",
+        "precio_oferta": "$24.990 COP",
+        "descuento_percent": 75,
+        "url_product": "https://www.gef.co/products/749554-043998?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749554-043998?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/adison-vainilla-estampado-43998-749554_043998-3_38edf732-fe35-44be-8adf-2ec208588d33.jpg?v=1766086858",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular tejido de punto algodón azul hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/748658-050757?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748658-050757?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/acamur-azul-50757-748658_050757-3.jpg?v=1766094033",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular caramelo hombre",
+        "precio_oferta": "$34.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/742388-008048?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742388-008048?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/otomariny-caramelo-8048-742388_008048-3_e1a88cda-88e7-4f5b-bdd0-44ac855c4773.jpg?v=1757449792",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular algodón blanca hombre",
+        "precio_oferta": "$54.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/730674-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/730674-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fitonia-blanco-900-730674_000900-1.jpg?v=1746295905",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón de pijama algodón rayas hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/745950-041669?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745950-041669?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aozot-azul-rayas-41669-745950_041669-3_0fbb19c5-e95f-47d5-a5e1-d9c8ca36e47e.jpg?v=1759790921",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga slim algodón azul hombre",
+        "precio_oferta": "$54.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/727499-015784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/727499-015784?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/modri-azul-15784-727499_015784-4_4caae450-0486-4059-84b9-6af2695df84b.jpg?v=1759416686",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón tie dye gris hombre",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 75,
+        "url_product": "https://www.gef.co/products/749131-039684?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749131-039684?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/tayover-gris-estampado-39684-749131_039684-5_006c29e4-5af9-4ca5-baf0-a3b0a686605d.jpg?v=1764093404",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón recto drill algodón café hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 74,
+        "url_product": "https://www.gef.co/products/750348-000809?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750348-000809?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fozam-cafe-809-750348_000809-5.jpg?v=1766603863",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta overshirt regular liviana verde oliva hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/751442-037633?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751442-037633?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/mosih-verde-oliva-37633-751442_037633-4.jpg?v=1774387504",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Polo regular tejido de punto algodón arena hombre",
+        "precio_oferta": "$69.990 COP",
+        "descuento_percent": 59,
+        "url_product": "https://www.gef.co/products/748660-015212?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/748660-015212?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aisox-arena-15212-748660_015212-3.jpg?v=1750369748",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular verde hombre",
+        "precio_oferta": "$34.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/742388-007004?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742388-007004?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/otomariny-verde-7004-742388_007004-3.jpg?v=1750370685",
+        "fecha": "2026-12-11 14:57:19"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda cargo regular drill algodón gris hombre",
+        "precio_oferta": "$89.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/602484-000700?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/602484-000700?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/cali-gris-700-602484_000700-3_0efdcbc6-ea6b-4cf1-bcc4-20c2f4cd2486.jpg?v=1767192619",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Zapatos oxford café hombre",
+        "precio_oferta": "$119.990 COP",
+        "descuento_percent": 59,
+        "url_product": "https://www.gef.co/products/750582-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750582-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ryan-zapatos-cafe-834-750582_000834-1.jpg?v=1773708360",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón cargo drill caqui hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/751919-008107?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751919-008107?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aisow-khaki-8107-751919_008107-3.jpg?v=1787179334",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular índigo medio hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 52,
+        "url_product": "https://www.gef.co/products/751433-046301?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751433-046301?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muyon-indigo-medio-46301-751433_046301-4.jpg?v=1776089706",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa oversize blanca hombre",
+        "precio_oferta": "$89.990 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.gef.co/products/752523-000908?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/752523-000908?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/morat-shirt-blanco-908-752523_000908-4_2674e664-065c-482e-95ac-0aa10a3704ad.jpg?v=1790007188",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga corta regular algodón negra hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/750350-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750350-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fabel-negro-799-750350_000799-3.jpg?v=1767802646",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantalón cargo regular verde hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 52,
+        "url_product": "https://www.gef.co/products/751447-037633?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751447-037633?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/mewak-verde-oliva-37633-751447_037633-6.jpg?v=1774909272",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta slim manga corta naranja hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/751476-038836?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751476-038836?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/femad-naranja-38836-751476_038836-1.jpg?v=1764716469",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaleco utilitario regular liviano azul hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 75,
+        "url_product": "https://www.gef.co/products/751446-050757?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751446-050757?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/mogah-azul-50757-751446_050757-5.jpg?v=1774387437",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular manga corta gris ada hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/742388-007813?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/742388-007813?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/otomariny-gris-jaspe-7813-742388_007813-3.jpg?v=1787180944",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta overshirt habano hombre",
+        "precio_oferta": "$119.990 COP",
+        "descuento_percent": 59,
+        "url_product": "https://www.gef.co/products/747598-028494?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747598-028494?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fiwedi-habano-28494-747598_028494-1_b7ee578d-b3a6-4d53-9682-dbd3601edb4b.jpg?v=1767192893",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo regular azul rayas hombre",
+        "precio_oferta": "$44.990 COP",
+        "descuento_percent": 72,
+        "url_product": "https://www.gef.co/products/719379-041667?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/719379-041667?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/dundee-azul-rayas-41667-719379_041667-1_11e468ba-896d-490c-a99f-a9cfd1f3387c.jpg?v=1721246713",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo polo regular tejido de punto rojo hombre",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/749456-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749456-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/rinanil-rojo-31767-749456_031767-3.jpg?v=1765974669",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta deportiva verde bloques hombre",
+        "precio_oferta": "$79.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/750896-040355?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750896-040355?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/filaz-verde-bloques-40355-750896_040355-3.jpg?v=1767791968",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón café hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/750360-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750360-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fipaly-cafe-16558-750360_016558-1_3141bf48-922f-4681-9cb6-140921cb01e2.jpg?v=1766087142",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Chaqueta liviana utilitaria estampada hombre",
+        "precio_oferta": "$109.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/749128-039684?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749128-039684?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aimace-gris-estampado-39684-749128_039684-3.jpg?v=1751412186",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda relax negra hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/749218-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749218-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/paliwo-negro-799-749218_000799-3_90170f01-1ffe-4ecc-a182-b764440e1b85.jpg?v=1758813507",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga regular algodón cuadros hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 71,
+        "url_product": "https://www.gef.co/products/746909-040296?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746909-040296?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kokete-verde-cuadros-40296-746909_040296-1_e35d90c3-d3bb-45b0-b3e0-f922b37a1cba.jpg?v=1759520215",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta slim manga corta lila hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747018-050913?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747018-050913?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aepan-lila-50913-747018_050913-1.jpg?v=1777305826",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa regular manga corta habana hombre",
+        "precio_oferta": "$74.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/751848-008153?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/751848-008153?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/751848-008153-1.jpg?v=1790217759",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Zapato caña media casual tipo gamuza hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/750003-007820?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/750003-007820?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/drei-zapatos-gris-7820-750003_007820-1.jpg?v=1757626798",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bóxer deportivo largo control humedad negro hombre",
+        "precio_oferta": "$24.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/700834-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/700834-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/700834-000799.jpg?v=1791381372",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Polo slim algodón negra hombre",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/710329-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/710329-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/josh-negro-799-710329_000799-3_e4a514bc-e68a-441d-b819-297a1d28b6b0.jpg?v=1765488402",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta regular algodón amarilla hombre",
+        "precio_oferta": "$29.990 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.gef.co/products/745423-015672?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/745423-015672?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aikid-amarillo-15672-745423_015672-3.jpg?v=1766086879",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta deportiva ciclista interno azul hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.gef.co/products/729495-034074?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729495-034074?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/speedway-azul-34074-729495_034074-4.jpg?v=1768846918",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Pantaloneta deportiva secado rápido negra hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/710861-000798?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/710861-000798?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/wayrun-negro-798-710861_000798-4.jpg?v=1768844197",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta deportiva control humedad amarilla hombre",
+        "precio_oferta": "$34.990 COP",
+        "descuento_percent": 61,
+        "url_product": "https://www.gef.co/products/660161-039699?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/660161-039699?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/camo-amarillo-estampado-39699-660161_039699-3_4e875a14-dd24-4f5e-a9db-e400b2d83e35.jpg?v=1753131521",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camibuzo regular algodón rayas hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/747704-027749?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/747704-027749?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aosonti-verde-rayas-27749-747704_027749-4_ba2c4baa-a3fa-4b25-93b8-0b590a0227ad.jpg?v=1762973730",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bermuda regular drill algodón roja hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 62,
+        "url_product": "https://www.gef.co/products/743542-003767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/743542-003767?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/mikelzy-rojo-3767-743542_003767-5.jpg?v=1758816981",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga regular lino caqui hombre",
+        "precio_oferta": "$59.990 COP",
+        "descuento_percent": 63,
+        "url_product": "https://www.gef.co/products/743037-042083?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/743037-042083?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/new-alton-kaki-42083-743037_042083-1_ef6eb493-81c0-44bc-b6a1-620b5e6fb616.jpg?v=1736279434",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camiseta oversize algodón amarilla hombre",
+        "precio_oferta": "$39.990 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.gef.co/products/729457-015469?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/729457-015469?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aplo-amarillo-15469-729457_015469-3.jpg?v=1751412568",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Polo regular algodón caramelo hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 58,
+        "url_product": "https://www.gef.co/products/749864-008048?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/749864-008048?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aventto-caramelo-8048-749864_008048-5.jpg?v=1759958717",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Buzo tipo hoddie café hombre",
+        "precio_oferta": "$89.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/746996-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/746996-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/airox-cafe-16558-746996_016558-1_b51e6305-3bd4-41d7-99c7-c2eb9a81a798.jpg?v=1785342685",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Bóxer medio x3",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 55,
+        "url_product": "https://www.gef.co/products/652257-009806?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/652257-009806?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/morrison-x3-surtido-9806-652257_009806-10_7b7611c7-e7ba-4da9-b852-381119e00452.jpg?v=1791380802",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Jean cargo vainilla hombre",
+        "precio_oferta": "$99.990 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.gef.co/products/744281-015014?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/744281-015014?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/fimac-vainilla-15014-744281_015014-2_ff9b8a11-2448-438f-8bc6-e59dcd8631ce.jpg?v=1759507478",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
+        "comercio": "Gef",
+        "titulo": "Camisa manga larga regular lino rayas hombre",
+        "precio_oferta": "$49.990 COP",
+        "descuento_percent": 69,
+        "url_product": "https://www.gef.co/products/743037-040194?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.gef.co/products/743037-040194?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/new-alton-blanco-rayas-40194-743037_040194-6.jpg?v=1766162197",
+        "fecha": "2026-12-11 14:57:18"
+    },
+    {
         "comercio": "Vélez",
         "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
         "precio_oferta": "$111.960 COP",
@@ -4328,675 +4998,5 @@
         "url_final": "https://www.jumbocolombia.com/lavadora-semiautomat-mabe-lmd1123hbab0-11kg-blanca/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/976509/757638389853-1.jpg?v=639305279810170000",
         "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas Electrolux 20L Función Elimina Olor Gris EMDO20S3GSLUG",
-        "precio_oferta": "$259.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-funcion-elimina-olor-gris-emdo20s3gslug-20145103/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microondas-electrolux-20l-funcion-elimina-olor-gris-emdo20s3gslug-20145103/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962858/image-c450854bace84b229f5df39d8daff3aa.jpg?v=639279740197700000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevera Lg No Frost 334Lt VT34KPM Negra",
-        "precio_oferta": "$2.099.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/nevera-lg-no-frost-334lt-vt34kpm-negra/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevera-lg-no-frost-334lt-vt34kpm-negra/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/865737/8806096042700-1.jpg?v=638957126429730000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Secadora Carga Frontal LG TurboSteam 22kg/48lbs DF22SFXS6BK Gris",
-        "precio_oferta": "$2.667.950 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/secadora-carga-frontal-df22sfxs6bk-394973/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/secadora-carga-frontal-df22sfxs6bk-394973/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/846411/8806096555354-1.jpg?v=638935567584830000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Secadora carga frontal LG TurboSteam 22kg/48lbs DF22BFXS6BK Negro",
-        "precio_oferta": "$2.879.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/secadora-carga-frontal-lg-turbosteam-df22bfxs6bk-394971/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/secadora-carga-frontal-lg-turbosteam-df22bfxs6bk-394971/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/846401/8806096555361-1.jpg?v=638935567292200000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Carga Superior Automática 13 kg LG WT13NVTB Negro",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lavadora-carga-superior-automatica-13-kg-lg-wt13nvtb-negro-421247/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-carga-superior-automatica-13-kg-lg-wt13nvtb-negro-421247/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/967379/8806096671344-1.jpg?v=639282198980870000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Secadora Carga Frontal Eléctrica 110v 23Kg Lavado / 12 Kg Secado Diamond Gray GE Profile CPAC2312NXDG0",
-        "precio_oferta": "$5.999.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/lavadora-secadora-carga-frontal-cpac2312nxdg0-435418/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-secadora-carga-frontal-cpac2312nxdg0-435418/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/982663/757638401777-1.jpg?v=639324456420200000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Congelador Horizontal Electrolux 95L Frost Inverter Negro EFH10S3C5AB",
-        "precio_oferta": "$789.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/congelador-horizontal-electrolux-95l-frost-inverter-negro-efh10s3c5ab-20145128/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/congelador-horizontal-electrolux-95l-frost-inverter-negro-efh10s3c5ab-20145128/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963080/image-323737f6c9af42f18a2f84f615b7ba26.jpg?v=639279740535630000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Espumador de Leche Cuisinart Fr-16C",
-        "precio_oferta": "$219.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/espumador-de-leche-cuisinart-fr-16c-405121/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/espumador-de-leche-cuisinart-fr-16c-405121/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/871703/68459320421-1.jpg?v=638973510442300000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Horno Microondas Whirlpool 0.7 Pies WM1807B Negro",
-        "precio_oferta": "$259.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/horno-microondas-whirlpool-0-7-pies-wm1807b-negro-3406991/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/horno-microondas-whirlpool-0-7-pies-wm1807b-negro-3406991/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/340271/image-e317a318bb21456ba457fd56bca92539.jpg?v=637845210835130000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Removedor De Vello Facial Vivitar PGV046 Remueve y Exfolia Lila",
-        "precio_oferta": "$29.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/removedor-de-vello-facial-vivitar-pgv046-remueve-y-exfolia-lila-20087579/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/removedor-de-vello-facial-vivitar-pgv046-remueve-y-exfolia-lila-20087579/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/524484/image-abf27a6e629146ad8fd9591d44c0f25d.jpg?v=638309943453400000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Licuadora Portatil + Vaso 400 Ml Color Verde",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/licuadora-portatil---vaso-400-ml-color-verde-20137598/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/licuadora-portatil---vaso-400-ml-color-verde-20137598/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875365/image-22a8549063354de9b132cb318025a98e.jpg?v=638991829223000000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Plancha Alisadora Extra Ancha de 4 Cm Ceramica Rosa Dorado",
-        "precio_oferta": "$49.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/plancha-alisadora-extra-ancha-de-4-cm-ceramica-rosa-dorado-20092510/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/plancha-alisadora-extra-ancha-de-4-cm-ceramica-rosa-dorado-20092510/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/578740/image-260b938138cd421a836ce80ee453c9c5.jpg?v=638447311114270000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Plancha de ropa a vapor y seco Electrolux power vapour Verde Lino ESI51",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/plancha-de-ropa-a-vapor-y-seco-electrolux-power-vapour-verde-lino-esi51-20145182/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/plancha-de-ropa-a-vapor-y-seco-electrolux-power-vapour-verde-lino-esi51-20145182/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963578/image-7648f5548a244c46b34f8f7deab6585a.jpg?v=639279754099270000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Olla Multicooker Black+Decker Pr100B 11 Funciones 5.7 Litros",
-        "precio_oferta": "$299.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/olla-multicooker-black-decker-pr100b-11-funciones-5-7-litros-3546947/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/olla-multicooker-black-decker-pr100b-11-funciones-5-7-litros-3546947/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/636206/50875829022-1.jpg?v=638548326153630000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Vaporizador de Ropa Electrolux con Mesa de Planchar Ajustable Azul EGS20",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/vaporizador-de-ropa-electrolux-con-mesa-de-planchar-ajustable-azul-egs20-20145113/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/vaporizador-de-ropa-electrolux-con-mesa-de-planchar-ajustable-azul-egs20-20145113/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/962942/image-576376432b384779ab9fd9c9b2dda99e.jpg?v=639279740250870000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Arenero Gato Higienico Facil Limpieza",
-        "precio_oferta": "$118.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/arenero-gato-higienico-facil-limpieza-20102924/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/arenero-gato-higienico-facil-limpieza-20102924/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649349/image-129ecd8aa90a4acf9049c239f310b622.jpg?v=638573600364700000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Tapete Entrenador Sanitario Para Perros Facil De Limpiar",
-        "precio_oferta": "$119.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/tapete-entrenador-sanitario-para-perros-facil-de-limpiar-20142344/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/tapete-entrenador-sanitario-para-perros-facil-de-limpiar-20142344/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/928400/image-f54050fe5b3b4b3c83d5c9b9388d8429.jpg?v=639160145755870000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Plato Antiderrame Para Mascotas Agua Siempre Fresca",
-        "precio_oferta": "$73.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/plato-antiderrame-para-mascotas-agua-siempre-fresca-20142254/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/plato-antiderrame-para-mascotas-agua-siempre-fresca-20142254/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/926410/image-11780a8331f047379668e8f12ed0104b.jpg?v=639150542096400000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Recogedor De Heces Con Filtro Y Contenedor De Desechos",
-        "precio_oferta": "$77.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/recogedor-de-heces-con-filtro-y-contenedor-de-desechos-20133717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/recogedor-de-heces-con-filtro-y-contenedor-de-desechos-20133717/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/850444/image-688fd65a4e1546dcbd711bd330219dcb.jpg?v=638942378881600000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Collar Para Perro Con Luz LED, Retractil Y Diseño Moderno",
-        "precio_oferta": "$75.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/collar-para-perro-con-luz-led-retractil-y-diseño-moderno-20132964/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/collar-para-perro-con-luz-led-retractil-y-diseño-moderno-20132964/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/845668/image-7807bc7ed0f04b86afeca40e75cbcaaf.jpg?v=638931173033970000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cepillo Vapor Mascotas Quita Pelo Facil y Suaviza el Pelaje",
-        "precio_oferta": "$34.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cepillo-vapor-mascotas-quita-pelo-facil-y-suaviza-el-pelaje-20130624/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cepillo-vapor-mascotas-quita-pelo-facil-y-suaviza-el-pelaje-20130624/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/809949/image-313b7750f3c945789bfa5c081eff6611.jpg?v=638860338772330000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cepillo Removedor De Pelo Para Gatos Con Boton Autolimpiante",
-        "precio_oferta": "$43.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cepillo-removedor-de-pelo-para-gatos-con-boton-autolimpiante-20128206/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cepillo-removedor-de-pelo-para-gatos-con-boton-autolimpiante-20128206/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/793028/image-44189988bc9b4dcd8898c8af394d16ad.jpg?v=638827447771630000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Maquina Mascotas Recorta Y Aspira El Pelo Facilmente",
-        "precio_oferta": "$201.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/maquina-mascotas-recorta-y-aspira-el-pelo-facilmente-20103030/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/maquina-mascotas-recorta-y-aspira-el-pelo-facilmente-20103030/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649803/image-3f0bffd8979046c6b8f0d28c2ac24d7e.jpg?v=638573606421130000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Carga Superior 17 kg LG WT17OVTB Negro Brillante",
-        "precio_oferta": "$1.599.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lavadora-carga-superior-17-lg-wt17ovtb-negro-433930/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-carga-superior-17-lg-wt17ovtb-negro-433930/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/967401/8806096771488-1.jpg?v=639282201060170000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora Carga Superior Automática 19 kg LG WT19OVTB Negro",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/lavadora-carga-superior-automatica-19-kg-lg-wt19ovtb-negro-421245/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-carga-superior-automatica-19-kg-lg-wt19ovtb-negro-421245/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/967414/8806096625446-1.jpg?v=639282213676500000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevera LG Top Freezer 264 Litros Multi Air Flow VT26KPM Negro Mate",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/nevera-lg-top-freezer-264-litros-multi-air-flow-vt26kpm-negro-mate-394981/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevera-lg-top-freezer-264-litros-multi-air-flow-vt26kpm-negro-mate-394981/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/876273/8806096042748-1.jpg?v=638993236603970000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón Electrolux No Frost 522L Inverter AutoSense Gris ERS53F3C5CI",
-        "precio_oferta": "$2.849.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-522l-inverter-autosense-gris-ers53f3c5ci-20145190/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-522l-inverter-autosense-gris-ers53f3c5ci-20145190/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963660/image-e7048389b6cc4bdabe6915193a1a55ea.jpg?v=639279754387800000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón Electrolux NoFrost 522L Inverter AutoSense Negro ERS53F3C5CB",
-        "precio_oferta": "$2.929.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/nevecon-electrolux-nofrost-522l-inverter-autosense-negro-ers53f3c5cb-20145152/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevecon-electrolux-nofrost-522l-inverter-autosense-negro-ers53f3c5cb-20145152/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963287/image-a19885db48b3447f904e57ef08070459.jpg?v=639279753170270000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevecón Electrolux No frost 531L Inverter AutoSense Gris ERSA53V3HVG",
-        "precio_oferta": "$2.519.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-531l-inverter-autosense-gris-ersa53v3hvg-20145244/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevecon-electrolux-no-frost-531l-inverter-autosense-gris-ersa53v3hvg-20145244/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/964423/image-d9ef2907d14d40d79d41747e24c38964.jpg?v=639307220298500000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Freidora de aire Electrolux 5.6L Cocción 360 Grados negro EAF45",
-        "precio_oferta": "$249.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/freidora-de-aire-electrolux-5-6l-coccion-360-grados-negro-eaf45-20145153/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/freidora-de-aire-electrolux-5-6l-coccion-360-grados-negro-eaf45-20145153/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963300/image-c46b1f96125147e590495a6a5d8e36dc.jpg?v=639279753175270000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Portátil Lenovo Slim3 - Intel Core U5 IA - RAM 16GB - 512GB SSD - 14\" Oled",
-        "precio_oferta": "$2.618.000 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-u5-ia-16gb-512gb-447843/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/portatil-lenovo-slim3-intel-core-u5-ia-16gb-512gb-447843/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/945230/199276692870-1.jpg?v=639220501068300000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Nevera - 394 lts - VT40SPM - Negro Mate - Door Cooling",
-        "precio_oferta": "$2.449.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/nevera-394-lts-vt40spm-negro-mate-door-cooling-364933/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/nevera-394-lts-vt40spm-negro-mate-door-cooling-364933/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/865756/8806096042618-1.jpg?v=638957127275670000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora LG Carga Superior 15 kg Doble Tina WP15BAR Gris",
-        "precio_oferta": "$999.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-15-kg-doble-tina-wp15bar-gris/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-15-kg-doble-tina-wp15bar-gris/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626949/8806096035610-1.jpg?v=638509532496530000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavadora LG Carga Superior 8 kg Doble Tina WP8WMR Blanco",
-        "precio_oferta": "$679.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-8-kg-doble-tina-wp8wmr-blanco/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavadora-lg-carga-superior-8-kg-doble-tina-wp8wmr-blanco/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626920/8806084696762-1.jpg?v=638509532420830000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Lavavajillas 70 piezas Electrolux Higienizador de Compras Gris EHFE14T6MSBUS",
-        "precio_oferta": "$1.899.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/lavavajillas-70-piezas-electrolux-higienizador-de-compras-gris-ehfe14t6msbus-20145134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/lavavajillas-70-piezas-electrolux-higienizador-de-compras-gris-ehfe14t6msbus-20145134/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/963129/image-594f22f6edc042868358e34f365a1580.jpg?v=639279752590300000",
-        "fecha": "2026-12-11 14:51:09"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Max 256GB Grafito",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 76,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-256gb-grafito-20100474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-256gb-grafito-20100474/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626047/image-df1449d956d1459aa8401366f9298557.jpg?v=638508826592900000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Max 128GB Azul Sierra",
-        "precio_oferta": "$2.099.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-128gb-azul-sierra-20101333/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-128gb-azul-sierra-20101333/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/634738/image-4ddb8e93a881416dbf0477cd52bae64d.jpg?v=638543407593570000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Max  128GB Grafito",
-        "precio_oferta": "$2.099.900 COP",
-        "descuento_percent": 75,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max--128gb-grafito-20100394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max--128gb-grafito-20100394/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625907/image-3cd3df0b60084316b67c8babe0d52ca1.jpg?v=638508825991370000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular iPhone 13 Medianoche 128GB Reacondicionado",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 74,
-        "url_product": "https://www.jumbocolombia.com/celular-iphone-13-medianoche-128gb-reacondicionado-20100369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-iphone-13-medianoche-128gb-reacondicionado-20100369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625855/image-9db7a81348dc4ca7b053a81b60756707.jpg?v=639166112176930000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Rojo 128GB",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 74,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-rojo-128gb-20133468/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-rojo-128gb-20133468/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/848347/image-2fc6ee42164243a68a2a06b61c1c4d29.jpg?v=638937356081670000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 128GB Azul",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 74,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-128gb-azul-20100336/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-128gb-azul-20100336/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/625785/image-95c82f03b7034c5c93604778afda319c.jpg?v=638508825452870000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 12 Pro Max 128 GB Plata",
-        "precio_oferta": "$1.599.900 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-128-gb-plata-20100461/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-12-pro-max-128-gb-plata-20100461/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626035/image-ad9af8f01b2a46d1ac3b1b6e168949aa.jpg?v=638508826449400000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 85\" Pulgadas Smart TV QLED 4K C85VHUGQ",
-        "precio_oferta": "$3.799.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-85-smart-tv-uhd-4k-c85vhugq-439511/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-85-smart-tv-uhd-4k-c85vhugq-439511/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975320/7708597066548-1.jpg?v=639295072339930000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 55\" Smart TV UHD 4K + Barra de sonido incorporada C55VSUG",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/televisor-smart-tv-uhd-4k-55-barra-incorpo-caixun-c55vsug/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-smart-tv-uhd-4k-55-barra-incorpo-caixun-c55vsug/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/872853/Smart-Tv-UHD-4K-55--barra-incorpo-CAIXUN-C55VSUG.webp.jpg?v=639003923540830000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 50\" Smart TV Qled 4K C50KAUGQ",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978384/7708597066722-1.jpg?v=639313967183430000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 55\" Pulgadas MiniLed 4K Smart TV 55U6ESV",
-        "precio_oferta": "$1.999.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/televisor-hisense-55-pulgadas-miniled-4k-smart-tv-55u6esv-3742195/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-hisense-55-pulgadas-miniled-4k-smart-tv-55u6esv-3742195/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/976241/Smart-Tv-Miniled-4K-55-HISENSE-55U6ESV.jpg?v=639301927833230000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra de Sonido Tcl S45H",
-        "precio_oferta": "$299.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-tcl-s45h/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-tcl-s45h/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960031/6921732887322-1.jpg?v=639263642134630000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlante TCL TP300K 340 Watts Negro",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/parlante-tcl-tp300k-340-watts-negro-431693/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlante-tcl-tp300k-340-watts-negro-431693/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960022/6921732889012-1.jpg?v=639263641722170000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 65\" Pulgadas Smart TV UHD C65KAUG",
-        "precio_oferta": "$1.999.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-65-pulgadas-smart-tv-uhd-c65kaug-3714613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-65-pulgadas-smart-tv-uhd-c65kaug-3714613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975310/7708597066074-1.jpg?v=639295072139430000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 100\" Pulgadas Smart TV QLED C100VAUGQ",
-        "precio_oferta": "$6.699.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-100-pulgadas-smart-tv-qled-c100vaugq-3735324/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-100-pulgadas-smart-tv-qled-c100vaugq-3735324/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975352/7708597066845-1.jpg?v=639295072972470000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 50\" Pulgadas Smart TV QLED C50VAUGQ",
-        "precio_oferta": "$1.199.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897446/Televisor-Caixun-50-Smart-TV-QLED-C50VAUGQ.jpg?v=639083153355800000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV QLED FHD 43\" Pulgadas CAIXUN C43KAFZQ",
-        "precio_oferta": "$829.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-43-smart-tv-qled-4k-c43kafzq-450264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-43-smart-tv-qled-4k-c43kafzq-450264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978395/7709562439206-1.jpg?v=639313967498500000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart Smart TV TCL 98\" Pulgadas 98P8K QLED 4K UHD",
-        "precio_oferta": "$6.999.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-98-pulgadas-98p8k-qled-4k-uhd-3687368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-98-pulgadas-98p8k-qled-4k-uhd-3687368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978268/6921732899479-1.jpg?v=639313964496700000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 32\" Pulgadas Smart TV QLED HD C32KAHGQ",
-        "precio_oferta": "$649.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-32-smart-tv-qled-4k-c32kahgq-450268/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-32-smart-tv-qled-4k-c32kahgq-450268/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975396/7709562439268-1.jpg?v=639295074118100000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra de Sonido Samsung HW-B400F/ZL",
-        "precio_oferta": "$299.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-samsung-hw-b400fzl-396589/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-samsung-hw-b400fzl-396589/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/846903/8806097046462-1.jpg?v=638936260538730000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor TCL 65\" Pulgadas LED 4K UHD 65V6C",
-        "precio_oferta": "$1.999.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/televisor-tcl-65-pulgadas-led-4k-uhd-65v6c-3744223/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-tcl-65-pulgadas-led-4k-uhd-65v6c-3744223/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943259/6921732899394-1.jpg?v=639207635226900000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra de Sonido Hisense HS1000",
-        "precio_oferta": "$229.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-hisense-hs1000-451778/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-hisense-hs1000-451778/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/949517/6942351422640-1.jpg?v=639227481454170000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 40\" Pulgadas Smart TV QLED FHD C40KAFGQ",
-        "precio_oferta": "$799.900 COP",
-        "descuento_percent": 58,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-40-smart-tv-qled-4k-c40kafgq-450266/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-40-smart-tv-qled-4k-c40kafgq-450266/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975363/7709492639271-1.jpg?v=639295073430800000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 40'' Pulgadas LED Smart TV FHD TV UN40F6000FKXZL",
-        "precio_oferta": "$899.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-40-pulgadas-led-smart-tv-fhd-tv-un40f6000fkxzl-3701381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-40-pulgadas-led-smart-tv-fhd-tv-un40f6000fkxzl-3701381/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/945600/8806095967806-1.jpg?v=639221476726570000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Caixun 55\" Smart TV Qled 4K C55KAUZQ",
-        "precio_oferta": "$1.279.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975385/7709562439244-1.jpg?v=639295073914030000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Realme Air 7 Pro Rojo",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-rojo-378278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-rojo-378278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794826/6941764461543-1.jpg?v=638838904698000000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Realme Air 7 Pro Verde",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-verde-378264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-verde-378264/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794838/6941764466999-1.jpg?v=638838905111800000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Realme Air 7 Pro Beige",
-        "precio_oferta": "$399.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-beige-378263/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-realme-air-7-pro-beige-378263/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794820/6941764461536-1.jpg?v=638838904473200000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor TCL 75\" Pulgadas QLED 4K UHD 75P7L",
-        "precio_oferta": "$3.199.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/televisor-tcl-75-pulgadas-qled-4k-uhd-75p7l-3744220/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-tcl-75-pulgadas-qled-4k-uhd-75p7l-3744220/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943188/6937574837098-1.jpg?v=639207630864670000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart Smart TV TCL 55\" Pulgadas 55V6C 4K UHD",
-        "precio_oferta": "$1.449.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-55-pulgadas-55v6c-4k-uhd-3687369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-55-pulgadas-55v6c-4k-uhd-3687369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943250/6921732899387-1.jpg?v=639207634898230000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Minicomponente LG XBOOM RNC7 Negro Torre de Sonido",
-        "precio_oferta": "$1.099.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom-lg--rnc7-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom-lg--rnc7-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952018/8806091958907_1.jpg?v=639237904832330000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Minicomponente LG XBOOM RNC9 Negro Torre de Sonido",
-        "precio_oferta": "$1.299.900 COP",
-        "descuento_percent": 54,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952028/8806091958914_1.jpg?v=639237905099670000",
-        "fecha": "2026-12-11 14:51:08"
     }
 ]
