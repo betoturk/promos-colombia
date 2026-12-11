@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 10:40:52"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 10:40:52"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 10:40:52"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BOTINES PARA MUJER JULIETTE",
         "precio_oferta": "$217.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/kit-construye-tu-propia-moto-black-decker-1002353375/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/kit-construye-tu-propia-moto-black-decker-1002353375/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489741/image-619426d2f9a34d3ebecea02ae156d932.jpg?v=638628916797800000",
-        "fecha": "2026-12-11 10:30:02"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propia Grua Black+Decker",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propia-grua-black-decker-1002353374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propia-grua-black-decker-1002353374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489733/image-8afeeea5a81b407685e64e742a874dfb.jpg?v=638628916565630000",
-        "fecha": "2026-12-11 10:30:02"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Construye Tu Propia Cuatrimoto Black+Decker",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-construye-tu-propia-cuatrimoto-black-decker-1002353373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-construye-tu-propia-cuatrimoto-black-decker-1002353373/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489725/image-fe07e24927304678ac57b60840a48e62.jpg?v=638628916197130000",
-        "fecha": "2026-12-11 10:30:02"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Accesorios para el Cabello Toy Logic",
-        "precio_oferta": "$34.360 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-accesorios-para-el-cabello-toy-logic-1002353369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-accesorios-para-el-cabello-toy-logic-1002353369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1489711/image-1f8321652bb34393a202d483eb0f2afc.jpg?v=638628914754730000",
         "fecha": "2026-12-11 10:30:02"
     }
 ]
