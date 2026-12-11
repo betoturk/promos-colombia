@@ -1,5 +1,255 @@
 [
     {
+        "comercio": "Falabella",
+        "titulo": "Grip Altavoz Bluetooth",
+        "precio_oferta": "$189.900 COP",
+        "descuento_percent": 73,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/73704116/jbl-grip-btspeaker-naranja?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/73704116/jbl-grip-btspeaker-naranja?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/73704116_1/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Radio Parlante 5 Bandas Alta Sensibilidad AM FM SW",
+        "precio_oferta": "$73.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/123103457/Radio-Parlante-5-Bandas-Alta-Sensibilidad-AM-FM-SW?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/123103457/Radio-Parlante-5-Bandas-Alta-Sensibilidad-AM-FM-SW?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/123103458_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Radio de Bolsillo AMFM Alta Sensibilidad",
+        "precio_oferta": "$60.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/126434670/Radio-de-Bolsillo-AMFM-Alta-Sensibilidad?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/126434670/Radio-de-Bolsillo-AMFM-Alta-Sensibilidad?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/126434674_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Bocina Trek Bluetooth + Audifonos Elio Bluetooth",
+        "precio_oferta": "$79.900 COP",
+        "descuento_percent": 56,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159263805/bocina-trek-maxell-bluetooth-audifonos-elio-bluetooth?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159263805/bocina-trek-maxell-bluetooth-audifonos-elio-bluetooth?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159263806_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843391/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843391/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843398_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843462/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843462/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843471_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Morral Pechera Bolso Con Parlante Bluetooth Luces Led",
+        "precio_oferta": "$149.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/152670340/morral-pechera-bolso-con-parlante-bluetooth-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/152670340/morral-pechera-bolso-con-parlante-bluetooth-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/152670341_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante inalámbrico GM-05",
+        "precio_oferta": "$99.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/160238704/parlante-inalambrico-igoma-gm-05?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/160238704/parlante-inalambrico-igoma-gm-05?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/160238706_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Compacto Hf-f105 Luces Rgb 10w Fm",
+        "precio_oferta": "$109.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153085479/parlante-bluetooth-compacto-hf-f105-luces-rgb-10w-fm?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153085479/parlante-bluetooth-compacto-hf-f105-luces-rgb-10w-fm?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153085480_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth Kawaii con Luces LED",
+        "precio_oferta": "$17.000 COP",
+        "descuento_percent": 53,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159402963/mini-parlante-bluetooth-kawaii-con-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159402963/mini-parlante-bluetooth-kawaii-con-luces-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159402965_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Kit Parlante Y Micrófono Karaoke Para Niños Bluetooth Led",
+        "precio_oferta": "$47.900 COP",
+        "descuento_percent": 52,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/125420150/kit-parlante-y-microfono-karaoke-para-ninos-bluetooth-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/125420150/kit-parlante-y-microfono-karaoke-para-ninos-bluetooth-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/125420152_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Reloj Despertador Cargador Inalámbrico 15w Luz Led",
+        "precio_oferta": "$149.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153074682/parlante-reloj-despertador-cargador-inalambrico-15w-luz-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153074682/parlante-reloj-despertador-cargador-inalambrico-15w-luz-led?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153074683_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Conduccion Osea Bluetooth Recargable Portatil",
+        "precio_oferta": "$69.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153388910/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153388910/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153388911_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Inalámbrico Bluetooth Luz Rgb Radio Fm Usb Tf",
+        "precio_oferta": "$59.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159682959/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159682959/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159682960_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Portátil Okop KP-309 Con Luces LED 5W",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/151883476/parlante-bluetooth-portatil-okop-kp-309-con-luces-led-5w?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/151883476/parlante-bluetooth-portatil-okop-kp-309-con-luces-led-5w?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/151883478_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843567/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843567/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843568_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843738/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843738/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843745_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Bluetooth 5.3 Cápsula Kawaii Con Lector Tf",
+        "precio_oferta": "$39.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159843306/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159843306/mini-parlante-bluetooth-5-3-capsula-kawaii-con-lector-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159843314_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth OKOP KP-859 Portátil 8W USB MicroSD",
+        "precio_oferta": "$44.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159324485/parlante-bluetooth-okop-kp-859-portatil-8w-usb-microsd?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159324485/parlante-bluetooth-okop-kp-859-portatil-8w-usb-microsd?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159324487_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Conduccion Osea Bluetooth Recargable Portatil",
+        "precio_oferta": "$69.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153409630/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153409630/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153409631_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Mini Parlante Conduccion Osea Bluetooth Recargable Portatil",
+        "precio_oferta": "$69.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/153409654/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/153409654/mini-parlante-conduccion-osea-bluetooth-recargable-portatil?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/153409655_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Inalámbrico Bluetooth Luz Rgb Radio Fm Usb Tf",
+        "precio_oferta": "$59.900 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/159682945/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/159682945/parlante-inalambrico-bluetooth-luz-rgb-radio-fm-usb-tf?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/159682946_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante BabyBoom XL Bluetooth Hasta 6 Hrs",
+        "precio_oferta": "$69.000 COP",
+        "descuento_percent": 54,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/124320948/Parlante-Altec-Lansing-BabyBoom-XL-Bluetooth-Hasta-6-Hrs?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/124320948/Parlante-Altec-Lansing-BabyBoom-XL-Bluetooth-Hasta-6-Hrs?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/124320949_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Perfume Delilah Pour Femme 100ml",
+        "precio_oferta": "$129.900 COP",
+        "descuento_percent": 57,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/121707999/Perfume-Delilah-Pour-Femme-100ml?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/121707999/Perfume-Delilah-Pour-Femme-100ml?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/121708000_01/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
+        "comercio": "Falabella",
+        "titulo": "Parlante Bluetooth Oracle Red Bull Racing",
+        "precio_oferta": "$99.900 COP",
+        "descuento_percent": 67,
+        "url_product": "https://www.falabella.com.co/falabella-co/product/73397252/PARLANTE-REDBULL-15W?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.falabella.com.co/falabella-co/product/73397252/PARLANTE-REDBULL-15W?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://media.falabella.com.co/falabellaCO/73397252_1/public",
+        "fecha": "2026-12-11 07:50:50"
+    },
+    {
         "comercio": "Olímpica",
         "titulo": "Peluche Hello Kitty Llavero De Coleccion 10Cm My Melody Rosa",
         "precio_oferta": "$21.960 COP",
@@ -747,256 +997,6 @@
         "url_product": "https://www.olimpica.com/cuadro-diy-diamantiny-noche-de-ciudad-brillante-1002386617/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/cuadro-diy-diamantiny-noche-de-ciudad-brillante-1002386617/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160386/image-38ae25c13a9744b7816205e1028d2ab5.jpg?v=638919833728400000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuadro DIY Diamantiny Gorila DJ con Marco Infantil",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cuadro-diy-diamantiny-gorila-dj-con-marco-infantil-1002386616/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuadro-diy-diamantiny-gorila-dj-con-marco-infantil-1002386616/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160378/image-43ae07ceafe8485e9a93b0d5c61a836b.jpg?v=638919833431900000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuadro DIY Diamantiny Girasol con Marco Infantil",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cuadro-diy-diamantiny-girasol-con-marco-infantil-1002386615/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuadro-diy-diamantiny-girasol-con-marco-infantil-1002386615/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160373/image-19fab049f53a4119acb71f6103bac173.jpg?v=638919833154370000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuadro DIY Diamantiny Burano Colorido con Marco",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cuadro-diy-diamantiny-burano-colorido-con-marco-1002386614/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuadro-diy-diamantiny-burano-colorido-con-marco-1002386614/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160371/image-87e4baed6e9a4fc99d0e0dbe7cbcefc6.jpg?v=638919832552900000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuadro DIY Diamantiny Bulldog Francés para Decorar",
-        "precio_oferta": "$15.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cuadro-diy-diamantiny-bulldog-frances-para-decorar-1002386613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuadro-diy-diamantiny-bulldog-frances-para-decorar-1002386613/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160366/image-d744401fce3a4cac970733f98b726985.jpg?v=638919832374300000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Cuadro DIY Diamantiny Bosque de Cerezos Infantil",
-        "precio_oferta": "$15.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/cuadro-diy-diamantiny-bosque-de-cerezos-infantil-1002386612/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/cuadro-diy-diamantiny-bosque-de-cerezos-infantil-1002386612/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160358/image-4ddbd9762c354598922929d2b545f3ee.jpg?v=638919832034630000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Huevo Sorpresa con Plastilina de Colores para Niños",
-        "precio_oferta": "$14.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/huevo-sorpresa-con-plastilina-de-colores-para-niños-1002386611/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/huevo-sorpresa-con-plastilina-de-colores-para-niños-1002386611/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160357/image-501dc313eaa7431eb8d06a36979c475c.jpg?v=638919831802430000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Doctor Infantil en Maletín Plástico 8 Piezas",
-        "precio_oferta": "$11.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-doctor-infantil-en-maletin-plastico-8-piezas-1002386601/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-doctor-infantil-en-maletin-plastico-8-piezas-1002386601/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160318/image-0c5e4539fc1d4885aa590ab47080abc4.jpg?v=638919829136400000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Dinosaurio Brachiosaurus con Luces y Sonidos para Niños",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/dinosaurio-brachiosaurus-con-luces-y-sonidos-para-niños-1002386596/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/dinosaurio-brachiosaurus-con-luces-y-sonidos-para-niños-1002386596/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160303/image-e600c6d8a3904e01a8769ae48236aa01.jpg?v=638919827089400000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Vehículos de construcción de Juguete Set Surtido",
-        "precio_oferta": "$13.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/vehiculos-de-construccion-de-juguete-set-surtido-1002386595/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/vehiculos-de-construccion-de-juguete-set-surtido-1002386595/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160299/image-aec9b928e65c433a9f3caeda3419d3ec.jpg?v=638919826413830000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Grúa Excavadora de Juguete para Niños con Sonido Realista",
-        "precio_oferta": "$27.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/grua-excavadora-de-juguete-para-niños-con-sonido-realista-1002386591/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/grua-excavadora-de-juguete-para-niños-con-sonido-realista-1002386591/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160279/image-69eac784e59544b5b8432a01effee2f8.jpg?v=638919825722970000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Carro Catapulta Rojo con Señales de Tránsito",
-        "precio_oferta": "$21.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/carro-catapulta-rojo-con-señales-de-transito-1002386590/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/carro-catapulta-rojo-con-señales-de-transito-1002386590/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160277/image-d8479acce7f54c25996e8f87106e09f7.jpg?v=638919825536170000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de 2 Pistolas Láser de Juguete con Luces",
-        "precio_oferta": "$71.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-2-pistolas-laser-de-juguete-con-luces-1002386587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-2-pistolas-laser-de-juguete-con-luces-1002386587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160267/image-d2ccee18c4974cd99785a6f8916de252.jpg?v=638919824894030000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador de Dardos Infantil en Forma de Dinosaurio Color Café",
-        "precio_oferta": "$9.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-dardos-infantil-en-forma-de-dinosaurio-color-cafe-1002386586/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-dardos-infantil-en-forma-de-dinosaurio-color-cafe-1002386586/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160263/image-163feaf50008442e99cd90e7852d71fa.jpg?v=638919824710600000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador de Bolas de Gel con Diseño Grafiti",
-        "precio_oferta": "$57.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-bolas-de-gel-con-diseño-grafiti-1002386585/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-bolas-de-gel-con-diseño-grafiti-1002386585/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160260/image-dddbc1b0250a46cf9f5260074e58658b.jpg?v=638919824558300000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Avión Planeador de Juguete en Espuma Gigante 83 Cm",
-        "precio_oferta": "$35.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/avion-planeador-de-juguete-en-espuma-gigante-83-cm-1002386583/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/avion-planeador-de-juguete-en-espuma-gigante-83-cm-1002386583/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160254/image-5c3079a1a6af44c887ef9322db448a90.jpg?v=638919824213200000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Juego de Mesa Good Games Diversión Familiar",
-        "precio_oferta": "$18.360 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/juego-de-mesa-good-games-diversion-familiar-1002386580/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/juego-de-mesa-good-games-diversion-familiar-1002386580/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2160246/image-b2c681b3720245f9b3d2db5a5f3be8d9.jpg?v=638919823599170000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Cocina Barbie: ¡Cocinando Juntos!",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-cocina-barbie--¡cocinando-juntos--1002386460/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-cocina-barbie--¡cocinando-juntos--1002386460/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159597/image-64189e9a33c74cc7a98ddd3f5fe79321.jpg?v=638919255696200000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Té Barbie: ¡Crea, Juega y Comparte Momentos!",
-        "precio_oferta": "$19.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-te-barbie--¡crea-juega-y-comparte-momentos--1002386459/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-te-barbie--¡crea-juega-y-comparte-momentos--1002386459/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159593/image-22ccedbe988e4d1092c08de94b5da1ad.jpg?v=638919255690430000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Súper Set 2 en 1 de Belleza y Pulseras para Niñas",
-        "precio_oferta": "$51.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/super-set-2-en-1-de-belleza-y-pulseras-para-niñas-1002386436/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/super-set-2-en-1-de-belleza-y-pulseras-para-niñas-1002386436/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159479/image-dacfc1d713404b738bfbd2538192100f.jpg?v=638919240148570000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Joyería para Niñas con Dijes Metálicos",
-        "precio_oferta": "$18.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-joyeria-para-niñas-con-dijes-metalicos-1002386433/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-joyeria-para-niñas-con-dijes-metalicos-1002386433/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159468/image-5cc7c07a7f794fa89af06f08aa048100.jpg?v=638919237331870000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Juego de Té Infantil Juguete de Imitación para Niñas",
-        "precio_oferta": "$15.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-juego-de-te-infantil-juguete-de-imitacion-para-niñas-1002386431/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-juego-de-te-infantil-juguete-de-imitacion-para-niñas-1002386431/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159461/image-170fca54a8914d4ea8905d7591b74c49.jpg?v=638919237321370000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Té Infantil con Donas",
-        "precio_oferta": "$25.560 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-te-infantil-con-donas-1002386430/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-te-infantil-con-donas-1002386430/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159459/image-857cd84a976f4380b213eafbc86f9624.jpg?v=638919237316530000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Joyería Infantil We Love Jewelry Pulseras y Accesorios",
-        "precio_oferta": "$51.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-joyeria-infantil-we-love-jewelry-pulseras-y-accesorios-1002386429/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-joyeria-infantil-we-love-jewelry-pulseras-y-accesorios-1002386429/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159456/image-ef537db30f204899bff9baf47f68935a.jpg?v=638919237312300000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Kit Aplicador de Gemas y Joyas para decorar Creatividad Infantil",
-        "precio_oferta": "$30.760 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/kit-aplicador-de-gemas-y-joyas-para-decorar-creatividad-infantil-1002386423/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/kit-aplicador-de-gemas-y-joyas-para-decorar-creatividad-infantil-1002386423/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159419/image-ead90fe366e3413fae07138f32847be7.jpg?v=638919206188300000",
-        "fecha": "2026-12-11 07:47:33"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set de Cuentas de Madera en Carterita para Crear Joyería Infantil",
-        "precio_oferta": "$21.160 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-de-cuentas-de-madera-en-carterita-para-crear-joyeria-infantil-1002386422/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-de-cuentas-de-madera-en-carterita-para-crear-joyeria-infantil-1002386422/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/2159415/image-0f5f777946104aae86cc8ccdc33b75e8.jpg?v=638919206183730000",
         "fecha": "2026-12-11 07:47:33"
     }
 ]
