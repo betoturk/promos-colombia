@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Arturo Calle",
+        "titulo": "Camiseta Estampada para Hombre 13366",
+        "precio_oferta": "$19.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13366/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13366/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/667289/HOMBRE-CAMISETA-80013366-AZUL-790_1.jpg?v=638666115723300000",
+        "fecha": "2026-12-11 08:52:40"
+    },
+    {
+        "comercio": "Arturo Calle",
+        "titulo": "Camiseta Estampada para Hombre 13218",
+        "precio_oferta": "$19.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/667232/HOMBRE-CAMISETA-80013218-BLANCO-000_1.jpg?v=638666115470800000",
+        "fecha": "2026-12-11 08:52:40"
+    },
+    {
+        "comercio": "Arturo Calle",
+        "titulo": "Camiseta Estampada para Hombre 13225",
+        "precio_oferta": "$19.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/690779/HOMBRE-CAMISETA-80013225-VERDE-830_1.jpg?v=638744003751100000",
+        "fecha": "2026-12-11 08:52:40"
+    },
+    {
         "comercio": "Pepe Ganga",
         "titulo": "Camiseta Manga Corta Azul Niños - Carter's",
         "precio_oferta": "$44.991 COP",
@@ -967,36 +997,6 @@
         "url_product": "https://www.pepeganga.com/blusa-manga-sisa-rosado-bebes-ninas-carters-1q993810/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.pepeganga.com/blusa-manga-sisa-rosado-bebes-ninas-carters-1q993810/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1094656-300-300?v=638475866473400000&width=300&height=300&aspect=true",
-        "fecha": "2026-12-11 08:52:18"
-    },
-    {
-        "comercio": "Pepe Ganga",
-        "titulo": "Camiseta Manga Corta Aguamarina Niñas - Carter's",
-        "precio_oferta": "$44.991 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.pepeganga.com/camiseta-manga-corta-aguamarina-ninas-carters-2q535210/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.pepeganga.com/camiseta-manga-corta-aguamarina-ninas-carters-2q535210/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1093786-300-300?v=638465626767100000&width=300&height=300&aspect=true",
-        "fecha": "2026-12-11 08:52:18"
-    },
-    {
-        "comercio": "Pepe Ganga",
-        "titulo": "Camiseta Manga Corta Fucsia Niñas - Carter's",
-        "precio_oferta": "$44.991 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.pepeganga.com/camiseta-manga-corta-fucsia-ninas-carters-2q535310/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.pepeganga.com/camiseta-manga-corta-fucsia-ninas-carters-2q535310/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1093799-300-300?v=638465626817730000&width=300&height=300&aspect=true",
-        "fecha": "2026-12-11 08:52:18"
-    },
-    {
-        "comercio": "Pepe Ganga",
-        "titulo": "Short Estampado Verde Niñas - Carter's",
-        "precio_oferta": "$44.991 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.pepeganga.com/short-estampado-verde-ninas-carters-2q535710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.pepeganga.com/short-estampado-verde-ninas-carters-2q535710/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://pepeganga.vtexassets.com/arquivos/ids/1093825-300-300?v=638465626923170000&width=300&height=300&aspect=true",
         "fecha": "2026-12-11 08:52:18"
     }
 ]
