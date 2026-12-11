@@ -1,5 +1,35 @@
 [
     {
+        "comercio": "Easy",
+        "titulo": "Sillón Reclinable 73x88x100Cm Pr1802",
+        "precio_oferta": "$599.900 COP",
+        "descuento_percent": 51,
+        "url_product": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/sillon-reclinable-73x88x100cm-pr1802/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/1116142/7800155012278-01.jpg?v=639204337425230000",
+        "fecha": "2026-12-11 11:08:20"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Escalera de tijeras 2 Pisos aluminio 150kg Mc Carthy",
+        "precio_oferta": "$105.495 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/escalera-aluminio-tijera-2-esc/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/220016/7800155007298-1.jpg?v=638368878505030000",
+        "fecha": "2026-12-11 11:08:20"
+    },
+    {
+        "comercio": "Easy",
+        "titulo": "Puerta Plegable Elite 90x200 cm Maxhaus",
+        "precio_oferta": "$164.995 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.easy.com.co/puerta-plegable-elite-90x200-cm-maxhaus-1253074/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://easycolombia.vteximg.com.br/arquivos/ids/232072/7800155006512-1.jpg?v=638551765173900000",
+        "fecha": "2026-12-11 11:08:20"
+    },
+    {
         "comercio": "Bosi",
         "titulo": "BALETAS PARA NIÑA LUREN",
         "precio_oferta": "$104.950 COP",
@@ -4967,36 +4997,6 @@
         "url_product": "https://www.olimpica.com/peluche-coleccionable-hello-kitty-red-punks-20-cm-moño-rojo-1002378366/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.olimpica.com/peluche-coleccionable-hello-kitty-red-punks-20-cm-moño-rojo-1002378366/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843640/image-13e1676e5c584bedb6c48292a3c80d79.jpg?v=638810341923200000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Peluche Hello Kitty Llavero De Coleccion 10Cm My Melody Rosa",
-        "precio_oferta": "$21.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-coleccion-10cm-my-melody-rosa-1002378358/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/peluche-hello-kitty-llavero-de-coleccion-10cm-my-melody-rosa-1002378358/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1843580/image-023514f753f34bc38aa158f82cba582d.jpg?v=638810341881500000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Set Manillas y Accesorios para Cabello Barbie",
-        "precio_oferta": "$31.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/set-manillas-y-accesorios-para-cabello-barbie-1002376620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/set-manillas-y-accesorios-para-cabello-barbie-1002376620/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1828516/image-4d8729ff50414727a2694422cb07bf45.jpg?v=638786158188500000",
-        "fecha": "2026-12-11 10:55:54"
-    },
-    {
-        "comercio": "Olímpica",
-        "titulo": "Lanzador De Dardos Xshot Demon Slayer Menace 8 Dardos",
-        "precio_oferta": "$23.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.olimpica.com/lanzador-de-dardos-xshot-demon-slayer-menace-8-dardos-1002375278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.olimpica.com/lanzador-de-dardos-xshot-demon-slayer-menace-8-dardos-1002375278/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://olimpica.vteximg.com.br/arquivos/ids/1791262/image-2c91761ef0b94977b1a0c564336f948c.jpg?v=638774924559000000",
         "fecha": "2026-12-11 10:55:54"
     }
 ]
