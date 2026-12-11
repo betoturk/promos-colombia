@@ -1,5 +1,525 @@
 [
     {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
+        "precio_oferta": "$111.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO MANGA CORTA EN TEJIDO CON TEXTURA PARA HOMBRE CAYENA",
+        "precio_oferta": "$144.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/polo-1041043-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1041043-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318040/1041043-32-01-Polo-tejida.jpg?v=639203291152100000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/polo-1037850-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288459/1037850-23-01-Polo.jpg?v=638760063838400000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
+        "precio_oferta": "$719.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
+        "precio_oferta": "$1.099.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041322-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305772/1041322-00-01-Tenis-deportivos.jpg?v=639112655398800000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS DE CUERO PARA HOMBRE HALO",
+        "precio_oferta": "$211.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300604/1040333-02-01-Tenis-de-cuero.jpg?v=639032275117730000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
+        "precio_oferta": "$239.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
+        "precio_oferta": "$264.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/322822/1040886-11-01.jpg?v=639226660245070000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
+        "precio_oferta": "$679.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
+        "precio_oferta": "$949.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318089/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295561070000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EBRO DE CUERO PARA HOMBRE SILUETA TRUCKER",
+        "precio_oferta": "$1.799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/290162/1035983-02-01-Chaqueta-de-cuero.jpg?v=638790363332370000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO ENVEJECIDO PARA HOMBRE",
+        "precio_oferta": "$999.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307827/1041861-11-01-Chaqueta-de-cuero.jpg?v=639149072700930000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$559.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310377/1040362-58-01-Chaqueta-de-cuero.jpg?v=639177402098400000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA ARON EN GAMUZA PARA HOMBRE DETALLE CUERO",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/326833/1036543-33-01.jpg?v=639255919288100000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS CABERNET 2.0 EN CUERO PARA HOMBRE",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/313333/1040110-23-01-Tenis-de-cuero.jpg?v=639185352048830000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
+        "precio_oferta": "$199.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+        "precio_oferta": "$699.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300924/1040362-00-01-Chaqueta-de-cuero.jpg?v=639035672995200000",
+        "fecha": "2026-12-11 14:57:04"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
+        "precio_oferta": "$907.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
+        "precio_oferta": "$1.349.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
+        "precio_oferta": "$583.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA EN CUERO PELO PRINT VENADO PARA MUJER",
+        "precio_oferta": "$999.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041308-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304100/1041308-02-02-Chaqueta-de-cuero.jpg?v=639276044288370000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
+        "precio_oferta": "$1.749.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA TAROA EN CUERO METALIZADO Y CORDÓN TEJIDO PARA MUJER",
+        "precio_oferta": "$1.439.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040207-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305150/1040207-36-01-Chaqueta-de-cuero.jpg?v=639276045304300000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
+        "precio_oferta": "$639.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
+        "precio_oferta": "$115.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA ATACAMA MANGA LARGA PARA MUJER FIT HOLGADA",
+        "precio_oferta": "$107.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308106/1040295-32-01-Camisa-manga-larga.jpg?v=639153244291500000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA TIPO GLOBO PARA MUJER BILA",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041121-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/321880/1041121-32-01.jpg?v=639222297009870000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA CORTA PARA MUJER SERENO",
+        "precio_oferta": "$79.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040392-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308207/1040392-32-01-Camisa-manga-corta.jpg?v=639154907806600000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
+        "precio_oferta": "$155.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA OVERSIZE PARA MUJER SAVIA",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041076-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041076-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324368/1041076-23-01.jpg?v=639237830846000000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
+        "precio_oferta": "$139.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
+        "precio_oferta": "$119.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
+        "precio_oferta": "$184.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA MUJER SAVANNA GRAIN STITCH",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041305-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041305-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308892/1041305-00-01-Tenis-de-cuero.jpg?v=639162678798900000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
+        "precio_oferta": "$224.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
+        "precio_oferta": "$219.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN LONA Y CARNAZA PARA MUJER CLASSIC 1.0",
+        "precio_oferta": "$209.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041558-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309350/1041558-31-01-Tenis-deportivos.jpg?v=639168874435800000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CHAQUETA BOMBER DE GAMUZA PARA MUJER SERRANO",
+        "precio_oferta": "$799.960 COP",
+        "descuento_percent": 60,
+        "url_product": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/chaqueta-1040278-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302656/1040278-02-01.jpg?v=639276048002030000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
+        "precio_oferta": "$149.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
+        "comercio": "Vélez",
+        "titulo": "TENIS EN CUERO PARA MUJER FLAIR",
+        "precio_oferta": "$234.950 COP",
+        "descuento_percent": 50,
+        "url_product": "https://www.velez.com.co/tenis-1041477-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "url_final": "https://www.velez.com.co/tenis-1041477-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+        "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308608/1041477-32-01-Tenis-de-cuero.jpg?v=639155821563000000",
+        "fecha": "2026-12-11 14:57:03"
+    },
+    {
         "comercio": "Jumbo",
         "titulo": "Lampara Mata Mosquitos Electrica Para Hogar",
         "precio_oferta": "$57.900 COP",
@@ -4477,526 +4997,6 @@
         "url_product": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "url_final": "https://www.jumbocolombia.com/torre-de-sonido-xboom--lg-rnc9-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
         "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/952028/8806091958914_1.jpg?v=639237905099670000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 55\" Pulgadas QLED 4K Smart TV 55QD5ESV + Barra de Sonido HS1000",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/televisor-hisense-55-qled-4k-smart-tv-55qd5esv-437662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-hisense-55-qled-4k-smart-tv-55qd5esv-437662/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/978278/6942351441283-1.jpg?v=639313964863570000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV TCL 75\" Pulgadas 4K UHD 75V6C",
-        "precio_oferta": "$2.799.000 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/982593/6921732899400-1.jpg?v=639322442252600000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 75\" Pulgadas Mini LED 4K Smart TV UN75M75HAKXZL",
-        "precio_oferta": "$3.299.900 COP",
-        "descuento_percent": 53,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975643/8806097960874-1.jpg?v=639298454586970000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audífonos Esenses Bt HP 8000 Negro",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 52,
-        "url_product": "https://www.jumbocolombia.com/audifonos-esenses-bt-hp-8000-anc-negro-388459/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-esenses-bt-hp-8000-anc-negro-388459/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/834725/7707409101866-1.jpg?v=638918401009570000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV Qned 4K 55\" LG GALLERY AI 55LX7BPSAAWCQ",
-        "precio_oferta": "$2.799.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-qned-4k-55-lg-gallery-ai-55lx7bpsaawcq-438713/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-qned-4k-55-lg-gallery-ai-55lx7bpsaawcq-438713/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/976258/Smart-TV-Qned-4K-55-LG-GALLERY-AI-55LX7BPSAAWCQ.jpg?v=639301931147500000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Hisense 50\" Pulgadas QLED FHD Smart TV 50Q4SV",
-        "precio_oferta": "$1.129.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-qled-fhd-50-pulgadas-hisense-50q4sv-3742197/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-qled-fhd-50-pulgadas-hisense-50q4sv-3742197/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/969170/6942351427751-1.jpg?v=639283102873130000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart TV Qned UHD 4K 65\" Pulgadas LG Gallery AI 65LX7BPSAAWCQ",
-        "precio_oferta": "$3.799.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/smart-tv-qned-uhd-4k-65-pulgadas-lg-gallery-ai-65lx7bpsaawcq-3748551/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-tv-qned-uhd-4k-65-pulgadas-lg-gallery-ai-65lx7bpsaawcq-3748551/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/970879/8806096819319-1.jpg?v=639286243635830000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlantes Gentek Tws 3w Luz Led 2 Piezas",
-        "precio_oferta": "$39.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/parlantes-gentek-tws-3w-luz-led-2-piezas-20089856/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlantes-gentek-tws-3w-luz-led-2-piezas-20089856/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/543594/image-fd9a8a3bbe8d4e75b22ef8a43dc3f6f4.jpg?v=638345716978600000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Smart Smart TV TCL 43\" Pulgadas 43S5K QLED FHD",
-        "precio_oferta": "$949.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/smart-smart-tv-tcl-43-pulgadas-43s5k-qled-fhd-3687365/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/smart-smart-tv-tcl-43-pulgadas-43s5k-qled-fhd-3687365/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/943214/6921732899356-1.jpg?v=639207631963770000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlante Inalambrico Alexa Bluetooth Con Reloj",
-        "precio_oferta": "$108.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/parlante-inalambrico-alexa-bluetooth-con-reloj-20142259/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlante-inalambrico-alexa-bluetooth-con-reloj-20142259/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/926492/image-9f342ee7e7d84d6eb00e53a5bc3a988b.jpg?v=639313181133600000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cabina De Sonido Portatil Con Microfono Y Luces",
-        "precio_oferta": "$686.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cabina-de-sonido-portatil-con-microfono-y-luces-20144366/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cabina-de-sonido-portatil-con-microfono-y-luces-20144366/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942428/image-372c836fca414c35bc79f3385978ff37.jpg?v=639203289201600000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Antena Tdt Digital Para Tv Hd Señal Clara  Facil De Instalar",
-        "precio_oferta": "$48.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/antena-tdt-digital-para-tv-hd-señal-clara--facil-de-instalar-20131574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/antena-tdt-digital-para-tv-hd-señal-clara--facil-de-instalar-20131574/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/828894/image-3f99f2691fcf417c8005175c98ef0563.jpg?v=639098880101700000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Barra De Sonido Parlante Bluetooth Torre De Sonido 7000 Watt",
-        "precio_oferta": "$481.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/barra-de-sonido-parlante-bluetooth-torre-de-sonido-7000-watt-20102929/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/barra-de-sonido-parlante-bluetooth-torre-de-sonido-7000-watt-20102929/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/649339/image-cce82dc204f745e198a84a0e0b275cc8.jpg?v=638573600364300000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Bluetooth Deportivos Con Diseño Tipo Gancho",
-        "precio_oferta": "$86.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/audifonos-bluetooth-deportivos-con-diseño-tipo-gancho-20144375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-bluetooth-deportivos-con-diseño-tipo-gancho-20144375/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942484/image-3ae06794b3044e02ae99b56775309a5f.jpg?v=639203291144300000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Bluetooth Inalambricos Con Sonido Estereo HD",
-        "precio_oferta": "$99.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-sonido-estereo-hd-20144374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-sonido-estereo-hd-20144374/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942479/image-1146212ddd474113ab2f7e7864cbc74d.jpg?v=639203291140130000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Audifonos Bluetooth Inalambricos Con Estuche Y Pantalla",
-        "precio_oferta": "$93.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-estuche-y-pantalla-20144372/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/audifonos-bluetooth-inalambricos-con-estuche-y-pantalla-20144372/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942473/image-480bb8c8beed4922bb406e235ed0513d.jpg?v=639203291131200000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teatro En Casa De Sonido USB Con Control Remoto",
-        "precio_oferta": "$282.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teatro-en-casa-de-sonido-usb-con-control-remoto-20144371/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teatro-en-casa-de-sonido-usb-con-control-remoto-20144371/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942449/image-8c5dcb6f25e144c2a8fc2719e8f5bb91.jpg?v=639203289226700000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Torre De Sonido Recargable 12 Pulgadas Para Fiesta",
-        "precio_oferta": "$1.101.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/torre-de-sonido-recargable-12-pulgadas-para-fiesta-20144370/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-de-sonido-recargable-12-pulgadas-para-fiesta-20144370/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942448/image-fb347814c32a4cf7882564904a80f56b.jpg?v=639203289221000000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Hub Gamer Usb Kotion Jaltech 11211",
-        "precio_oferta": "$25.107 COP",
-        "descuento_percent": 73,
-        "url_product": "https://www.jumbocolombia.com/hub-gamer-usb-kotion-jaltech-11211-20137549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/hub-gamer-usb-kotion-jaltech-11211-20137549/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875180/image-2b9f9e0cb30446b5965ae2f264415101.jpg?v=638991825039070000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Laptop Stand X1 Jaltech",
-        "precio_oferta": "$12.597 COP",
-        "descuento_percent": 70,
-        "url_product": "https://www.jumbocolombia.com/laptop-stand-x1-jaltech-20137501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/laptop-stand-x1-jaltech-20137501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/874972/image-64461112f03741778fba5eeacf278d46.jpg?v=638991824233730000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil ASUS Vivobook Go 15 E1504FA-BQ5405W - AMD Ryzen 5 - RAM 8GB - 512GB SSD Military Grade - Negro - 15,6\"",
-        "precio_oferta": "$1.699.900 COP",
-        "descuento_percent": 64,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504fa-bq5405w-438246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-go-15-e1504fa-bq5405w-438246/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/950345/4711636573627-1.jpg?v=639234520420030000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 7 5700G Memoria RAM 16GB SSD 512GB M.2 Board A520M PRO4 Fuente Janus 400W Monitor 23.8\" 144HZ Windows Preinst",
-        "precio_oferta": "$3.295.800 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-5700g-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-23-8--144hz-windows-preinst-20141703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-5700g-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-23-8--144hz-windows-preinst-20141703/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/919805/image-970afa3558b84b839792fd82f5640338.jpg?v=639142193217870000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "PC GAMER AMD R5 5600GT MONITOR ASUS 25 FHD 120HZ 16GB SSD 500GB M.2 Windows Preinstalado",
-        "precio_oferta": "$2.897.859 COP",
-        "descuento_percent": 63,
-        "url_product": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-asus-25-fhd-120hz-16gb-ssd-500gb-m-2-windows-preinstalado-20139401/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-asus-25-fhd-120hz-16gb-ssd-500gb-m-2-windows-preinstalado-20139401/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897469/image-1c58a84b427344259994cbb4b57f017c.jpg?v=639083381104530000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "COMPUTADOR GAMER GAMER AMD RYZEN 5 5600GT 16GB SSD 500GB MONITOR ASUS TUF 146HZ GAMING 23.8 Windows Preintalado",
-        "precio_oferta": "$2.899.990 COP",
-        "descuento_percent": 62,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-gamer-amd-ryzen-5-5600gt-16gb-ssd-500gb-monitor-asus-tuf-146hz-gaming-23-8-windows-preintalado-20139400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-gamer-amd-ryzen-5-5600gt-16gb-ssd-500gb-monitor-asus-tuf-146hz-gaming-23-8-windows-preintalado-20139400/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/897458/image-28013ce3d429463c8f70fad69edd5b84.jpg?v=639083272506530000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 27\" 144hz Windows Prein",
-        "precio_oferta": "$3.695.900 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-27--144hz-windows-prein-20141528/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-27--144hz-windows-prein-20141528/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913153/image-6b7b7737152c4e1b9d8ed6489727305a.jpg?v=639116976104300000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor Gamer 27\" 200HZ Windows",
-        "precio_oferta": "$3.895.800 COP",
-        "descuento_percent": 61,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-27--200hz-windows-20141532/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-27--200hz-windows-20141532/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913157/image-357359ceb10547ea9bcd03ffeae43447.jpg?v=639116976131470000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor GAMER 24\" 200hz",
-        "precio_oferta": "$3.685.900 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-24--200hz-20141527/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-gamer-24--200hz-20141527/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913152/image-b79ba3f850714cdbb59d1e237ecf7027.jpg?v=639116976100200000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "PC GAMER AMD R5 5600GT MONITOR 21.5 FHD 100HZ 16GB RGB SSD 512GB M.2 Windows Preinstalado",
-        "precio_oferta": "$2.699.800 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-21-5-fhd-100hz-16gb-rgb-ssd-512gb-m-2-windows-preinstalado-20139499/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/pc-gamer-amd-r5-5600gt-monitor-21-5-fhd-100hz-16gb-rgb-ssd-512gb-m-2-windows-preinstalado-20139499/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899071/image-c0a75c2c506546f0917a0bd5a6f5b0a8.jpg?v=639092901909300000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Mini Mouse Jaltech Usb Led 706 10328",
-        "precio_oferta": "$9.960 COP",
-        "descuento_percent": 60,
-        "url_product": "https://www.jumbocolombia.com/mini-mouse-jaltech-usb-led-706-10328-20146676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/mini-mouse-jaltech-usb-led-706-10328-20146676/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/981447/image-0d9af9d486bf4e8f84058667e1a27599.jpg?v=639319273521030000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador PowerGroup Monitor 22 Pulgadas Procesador AMD RYZEN 5 5600G MEMORIA 16GB Duro SSD 512GB  Sistema Operativo Windows 11 Preinstalado",
-        "precio_oferta": "$2.759.900 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-5-5600g-memoria-16gb-duro-ssd-512gb--sistema-operativo-windows-11-preinstalado-20102135/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-5-5600g-memoria-16gb-duro-ssd-512gb--sistema-operativo-windows-11-preinstalado-20102135/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/643974/image-d928bcd8eff34fd1aa6fe040ce1d9c86.jpg?v=638557242385930000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 23.8\" 144hz",
-        "precio_oferta": "$3.548.800 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-23-8--144hz-20141533/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-23-8--144hz-20141533/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913158/image-da4e83ef34e84903b277533d994c27f6.jpg?v=639116976132800000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador PowerGroup Monitor 22 Pulgadas Procesador AMD RYZEN 8500G MEMORIA 16GB Disco Duro SSD 1TB  Sistema Operativo Windows 11 Preinstalado",
-        "precio_oferta": "$3.579.800 COP",
-        "descuento_percent": 59,
-        "url_product": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-8500g-memoria-16gb-disco-duro-ssd-1tb--sistema-operativo-windows-11-preinstalado-20100078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-powergroup-monitor-22-pulgadas-procesador-amd-ryzen-8500g-memoria-16gb-disco-duro-ssd-1tb--sistema-operativo-windows-11-preinstalado-20100078/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/794427/574298279797-1.png?v=638835343566230000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Play Station 5 Lost Soul Aside - Latam",
-        "precio_oferta": "$79.900 COP",
-        "descuento_percent": 72,
-        "url_product": "https://www.jumbocolombia.com/juego-play-station-5-lost-soul-aside-latam-394892/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-play-station-5-lost-soul-aside-latam-394892/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/842474/711719567424-1.jpg?v=638929487187470000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus Amd Ryzen 5 5600Gt Memoria Ram 16Gb Rgb Ssd 512Gb M.2 Board A520M Fuente Janus 400W Monitor Gamer 27\" 200hz",
-        "precio_oferta": "$3.395.700 COP",
-        "descuento_percent": 57,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-512gb-m-2-board-a520m-fuente-janus-400w-monitor-gamer-27--200hz-20139501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-rgb-ssd-512gb-m-2-board-a520m-fuente-janus-400w-monitor-gamer-27--200hz-20139501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899073/image-993d44caa19e487da90f01b30da9aaa5.jpg?v=639092901923730000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Caja Sata 2.5\" Usb 3.0 BJ2518",
-        "precio_oferta": "$32.076 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/caja-sata-2-5--usb-3-0-bj2518-20137536/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/caja-sata-2-5--usb-3-0-bj2518-20137536/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/875126/image-55ce0d38aeba40c183a9e141b68ba135.jpg?v=638991824877530000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "COMPUTADOR GAMER AMD RYZEN 5 5600GT MONITOR 32\" FHD 165HZ 16GB RGB  SSD 500GB M.2 WINDOWS PREINSTALADO",
-        "precio_oferta": "$3.895.900 COP",
-        "descuento_percent": 56,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-amd-ryzen-5-5600gt-monitor-32--fhd-165hz-16gb-rgb--ssd-500gb-m-2-windows-preinstalado-20139502/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-amd-ryzen-5-5600gt-monitor-32--fhd-165hz-16gb-rgb--ssd-500gb-m-2-windows-preinstalado-20139502/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/899074/image-0ed638b23e46421c95ed92ff64127e7d.jpg?v=639092901937300000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Portátil ASUS Vivobook 15 X1504VA-BQ4607W - Intel Core 3 - RAM 8GB - 512GB SSD - Military Grade - Naranjo - 15,6\"",
-        "precio_oferta": "$1.549.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-15-x1504va-bq4607w-439086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-portatil-asus-vivobook-15-x1504va-bq4607w-439086/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/950354/4711636530170-1.jpg?v=639234521097500000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 5 5600GT Memoria RAM 16GB SSD 512GB M.2 Board A520M PRO4 Fuente Janus 400W Monitor IPS 27\" 144HZ",
-        "precio_oferta": "$3.298.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-ips-27--144hz-20139643/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-5-5600gt-memoria-ram-16gb-ssd-512gb-m-2-board-a520m-pro4-fuente-janus-400w-monitor-ips-27--144hz-20139643/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903033/image-6f45f0647dd54719b5619434ffd4f9aa.jpg?v=639111907559600000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador de Escritorio Janus AMD RYZEN 7 8700G Memoria RAM 16GB RGB DDR5 SSD 512GB M.2 Board B650M-H/M.2 Disipador ARGB Fuente Janus 850W + 80 Gold",
-        "precio_oferta": "$3.799.800 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-8700g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b650m-h-m-2-disipador-argb-fuente-janus-850w---80-gold-20139642/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-de-escritorio-janus-amd-ryzen-7-8700g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-m-2-board-b650m-h-m-2-disipador-argb-fuente-janus-850w---80-gold-20139642/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/903032/image-acac72a201c54158b7ed0b84c367a0bd.jpg?v=639111907554500000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Computador Gamer Janus AMD RYZEN 5 8500G MEMORIA RAM 16GB RGB DDR5 SSD 512GB SATA Board A620M-HDV-M2 FUENTE Janus 400W Monitor 21.5\" 100hz",
-        "precio_oferta": "$3.498.000 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-21-5--100hz-20141530/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/computador-gamer-janus-amd-ryzen-5-8500g-memoria-ram-16gb-rgb-ddr5-ssd-512gb-sata-board-a620m-hdv-m2-fuente-janus-400w-monitor-21-5--100hz-20141530/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/913155/image-d737eedd7b0f4a6091d4b185d315b7aa.jpg?v=639116976117000000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Monitor Aoc 24 Pulgadas Full Hd Va 75hz 24b3hm Hdmi",
-        "precio_oferta": "$499.800 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/monitor-aoc-24-pulgadas-full-hd-va-75hz-24b3hm-hdmi-20103587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/monitor-aoc-24-pulgadas-full-hd-va-75hz-24b3hm-hdmi-20103587/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/661141/image-716d5871dd0a450dabf7d7a84239e967.jpg?v=638606280795800000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Torre Parlante Con Bajos Para Karaoke",
-        "precio_oferta": "$686.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/torre-parlante-con-bajos-para-karaoke-20144369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-parlante-con-bajos-para-karaoke-20144369/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942443/image-cd30f005f0bd4c11b97a29f8e1d06099.jpg?v=639203289216100000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Teatro En Casa Con Luces Y Control",
-        "precio_oferta": "$282.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/teatro-en-casa-con-luces-y-control-20144368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/teatro-en-casa-con-luces-y-control-20144368/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942438/image-1a2cf103854b44c4a49f4d792294292a.jpg?v=639203289212930000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Parlante Portatil Bluetooth Con Luces Y Ruedas",
-        "precio_oferta": "$501.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/parlante-portatil-bluetooth-con-luces-y-ruedas-20144367/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/parlante-portatil-bluetooth-con-luces-y-ruedas-20144367/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942434/image-b02d3f6ac12b408aa75e8ff643fd9940.jpg?v=639203289211630000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Play Station 5 Saros Latam",
-        "precio_oferta": "$149.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/juego-play-station-5-saros-latam-430868/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-play-station-5-saros-latam-430868/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/901875/711719022954-1.jpg?v=639105646707570000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Juego Gran Turismo 7 Play PS5",
-        "precio_oferta": "$149.900 COP",
-        "descuento_percent": 55,
-        "url_product": "https://www.jumbocolombia.com/juego-gran-turismo-7-play-ps5-20084342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/juego-gran-turismo-7-play-ps5-20084342/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/360650/711719541400-1.jpg?v=637861710328830000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Torre Parlante Bluetooth Sonido Potente Para Fiestas",
-        "precio_oferta": "$457.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/torre-parlante-bluetooth-sonido-potente-para-fiestas-20144365/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/torre-parlante-bluetooth-sonido-potente-para-fiestas-20144365/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942423/image-57651b92d349461c92c37e49c1749570.jpg?v=639203289199770000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Cabina Portatil Bluetooth Con Tripode Y Microfono",
-        "precio_oferta": "$1.079.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/cabina-portatil-bluetooth-con-tripode-y-microfono-20144364/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/cabina-portatil-bluetooth-con-tripode-y-microfono-20144364/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/942421/image-1915a2eb47ec44b0a38c56d2c59a8b25.jpg?v=639203289192270000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 55'' Pulgadas Mini LED Smart TV UN55M75HAKXZL",
-        "precio_oferta": "$1.899.900 COP",
-        "descuento_percent": 51,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-mini-led-smart-tv-un55m75hakxzl-3746501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-mini-led-smart-tv-un55m75hakxzl-3746501/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/960324/8806097960843-1.jpg?v=639264678820800000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Televisor Samsung 75\" Pulgadas LED UHD 4K Smart TV UN75U8500HKXZL",
-        "precio_oferta": "$2.899.900 COP",
-        "descuento_percent": 50,
-        "url_product": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-led-uhd-4k-smart-tv-un75u8500hkxzl-3749789/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-led-uhd-4k-smart-tv-un75u8500hkxzl-3749789/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/975699/8806099123215-1.jpg?v=639298456628470000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Max Azul Sierra 256",
-        "precio_oferta": "$2.299.900 COP",
-        "descuento_percent": 72,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-azul-sierra-256-20100472/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-azul-sierra-256-20100472/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/626058/image-1beda75db25e487da9f63c435ba9d905.jpg?v=638508826594400000",
-        "fecha": "2026-12-11 14:51:08"
-    },
-    {
-        "comercio": "Jumbo",
-        "titulo": "Celular Reacondicionado iPhone 13 Pro Max Grafito 256",
-        "precio_oferta": "$2.299.900 COP",
-        "descuento_percent": 72,
-        "url_product": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-grafito-256-20099826/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "url_final": "https://www.jumbocolombia.com/celular-reacondicionado-iphone-13-pro-max-grafito-256-20099826/p?utm_source=afiliados&utm_medium=canal_ofertas",
-        "imagen_url": "https://jumbocolombiaio.vteximg.com.br/arquivos/ids/615247/image-0f16f9d8f95a4834acc0f73f1eb85278.jpg?v=638485280955470000",
         "fecha": "2026-12-11 14:51:08"
     }
 ]
