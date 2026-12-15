@@ -1,5 +1,25 @@
 [
   {
+    "comercio": "Arturo Calle",
+    "titulo": "Camiseta Estampada para Hombre 13218",
+    "precio_oferta": "$19.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/667232/HOMBRE-CAMISETA-80013218-BLANCO-000_1.jpg?v=638666115470800000",
+    "fecha": "2026-12-15 08:49:00"
+  },
+  {
+    "comercio": "Arturo Calle",
+    "titulo": "Camiseta Estampada para Hombre 13225",
+    "precio_oferta": "$19.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/690779/HOMBRE-CAMISETA-80013225-VERDE-830_1.jpg?v=638744003751100000",
+    "fecha": "2026-12-15 08:49:00"
+  },
+  {
     "comercio": "Pepe Ganga",
     "titulo": "Botella Acero Multicolor 500ml - Ikhome",
     "precio_oferta": "$17.910 COP",
@@ -7168,26 +7188,6 @@
     "url_final": "https://www.homecenter.com.co/homecenter-co/product/550389/silla-escritorio-gris-bl-con-cabecero-atlantis-inter/550389?utm_source=afiliados&utm_medium=canal_ofertas",
     "imagen_url": null,
     "fecha": "2026-12-15 08:12:00"
-  },
-  {
-    "comercio": "Arturo Calle",
-    "titulo": "Camiseta Estampada para Hombre 13218",
-    "precio_oferta": "$19.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13218/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/667232/HOMBRE-CAMISETA-80013218-BLANCO-000_1.jpg?v=638666115470800000",
-    "fecha": "2026-12-15 08:10:36"
-  },
-  {
-    "comercio": "Arturo Calle",
-    "titulo": "Camiseta Estampada para Hombre 13225",
-    "precio_oferta": "$19.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.arturocalle.com/camiseta-estampada-para-hombre-13225/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://arturocalle.vteximg.com.br/arquivos/ids/690779/HOMBRE-CAMISETA-80013225-VERDE-830_1.jpg?v=638744003751100000",
-    "fecha": "2026-12-15 08:10:36"
   },
   {
     "comercio": "Homecenter",
