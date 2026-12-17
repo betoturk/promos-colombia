@@ -1,5 +1,35 @@
 [
   {
+    "comercio": "Gef",
+    "titulo": "Gorro beanie tejido azul niños",
+    "precio_oferta": "$24.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
+    "fecha": "2026-12-16 23:11:48"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón negra niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
+    "fecha": "2026-12-16 23:11:48"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Tenis gris niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auri-tenis-gris-702-750619_000702-2.jpg?v=1773708297",
+    "fecha": "2026-12-16 23:11:48"
+  },
+  {
     "comercio": "Vélez",
     "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
     "precio_oferta": "$264.950 COP",
@@ -6871,26 +6901,6 @@
   },
   {
     "comercio": "Gef",
-    "titulo": "Gorro beanie tejido azul niños",
-    "precio_oferta": "$24.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta regular algodón negra niño",
-    "precio_oferta": "$29.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
     "titulo": "Pantalón regular tiro medio crudo estampado mujer",
     "precio_oferta": "$59.990 COP",
     "descuento_percent": 50,
@@ -7077,16 +7087,6 @@
     "url_product": "https://www.gef.co/products/750506-000799?utm_source=afiliados&utm_medium=canal_ofertas",
     "url_final": "https://www.gef.co/products/750506-000799?utm_source=afiliados&utm_medium=canal_ofertas",
     "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/agata-sandalias-negro-799-750506_000799-2.jpg?v=1769550343",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Tenis gris niño",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auri-tenis-gris-702-750619_000702-2.jpg?v=1773708297",
     "fecha": "2026-12-16 22:22:36"
   },
   {
