@@ -1,5 +1,295 @@
 [
   {
+    "comercio": "Gef",
+    "titulo": "Gorro beanie tejido azul niños",
+    "precio_oferta": "$24.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
+    "fecha": "2026-12-17 10:45:05"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Suéter tipo polo tejido de punto habano mujer",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 65,
+    "url_product": "https://www.gef.co/products/750404-042145?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750404-042145?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leniq-arena-42145-750404_042145-5.jpg?v=1776289014",
+    "fecha": "2026-12-17 10:45:05"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Botas café hombre",
+    "precio_oferta": "$139.990 COP",
+    "descuento_percent": 52,
+    "url_product": "https://www.gef.co/products/750574-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750574-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/levi-botas-cafe-834-750574_000834-1.jpg?v=1773708320",
+    "fecha": "2026-12-17 10:45:05"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón negra niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón regular tiro medio crudo estampado mujer",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/752642-045093?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/752642-045093?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/752642-045093-4.jpg?v=1789570783",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón tiro alto verde mujer",
+    "precio_oferta": "$89.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/748035-050755?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748035-050755?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laoa-verde-50755-748035_050755-5.jpg?v=1767137457",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camisa regular azul mujer",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 52,
+    "url_product": "https://www.gef.co/products/730552-049694?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/730552-049694?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lelis-azul-49694-730552_049694-4.jpg?v=1785433094",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón cargo drill caqui hombre",
+    "precio_oferta": "$99.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/751919-008107?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/751919-008107?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aisow-khaki-8107-751919_008107-3.jpg?v=1787179334",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camisa manga corta regular índigo medio hombre",
+    "precio_oferta": "$99.990 COP",
+    "descuento_percent": 52,
+    "url_product": "https://www.gef.co/products/751433-046301?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/751433-046301?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muyon-indigo-medio-46301-751433_046301-4.jpg?v=1776089706",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Body cuello redondo verde mujer",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/751693-046754?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/751693-046754?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oasix-body-verde-46754-751693_046754-1.jpg?v=1783185222",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Body asimétrico cut out chocolate mujer",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/749921-008892?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749921-008892?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/749921-008892_c4a4bb03-c043-4d02-9ba3-c9d1ef94853d.jpg?v=1795207121",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta relaxed manga corta vinotinto rayas mujer",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/743254-040358?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/743254-040358?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-vinotinto-rayas-40358-743254_040358-1_e63c8d8e-0cfd-4d8d-b6a0-6410004a2797.jpg?v=1783718154",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular manga corta gris ada hombre",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/742388-007813?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/742388-007813?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/otomariny-gris-jaspe-7813-742388_007813-3.jpg?v=1787180944",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular manga corta verde rayas",
+    "precio_oferta": "$34.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/753449-040292-1.jpg?v=1790372089",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta oversize algodón rayas niña",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-kd-negro-rayas-40268-746085_040268-1.jpg?v=1752701171",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Buzo tipo hoddie café hombre",
+    "precio_oferta": "$89.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746996-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746996-016558?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/airox-cafe-16558-746996_016558-1_b51e6305-3bd4-41d7-99c7-c2eb9a81a798.jpg?v=1785342685",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta slim algodón negra mujer",
+    "precio_oferta": "$34.990 COP",
+    "descuento_percent": 54,
+    "url_product": "https://www.gef.co/products/749573-016323?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749573-016323?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/letak-cafe-16323-749573_016323-3.jpg?v=1769699955",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón regular habano hombre",
+    "precio_oferta": "$74.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/752426-028494?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/752426-028494?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ezanit-habano-28494-752426_028494-3.jpg?v=1785519591",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Correa doble hebilla",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/752321-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/752321-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/752321-000799-1.jpg?v=1789764389",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Baleta tipo gamuza café niña",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 54,
+    "url_product": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/cher-baletas-cafe-834-750604_000834-1.jpg?v=1770072080",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Tenis retro blancos hombre",
+    "precio_oferta": "$89.990 COP",
+    "descuento_percent": 55,
+    "url_product": "https://www.gef.co/products/750570-000901?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750570-000901?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/theo-tenis-blanco-901-750570_000901-2.jpg?v=1772726332",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Sandalias mule de tacón ancho negras mujer",
+    "precio_oferta": "$79.990 COP",
+    "descuento_percent": 53,
+    "url_product": "https://www.gef.co/products/750506-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750506-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/agata-sandalias-negro-799-750506_000799-2.jpg?v=1769550343",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Tenis gris niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auri-tenis-gris-702-750619_000702-2.jpg?v=1773708297",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Conjunto de pijama rayas",
+    "precio_oferta": "$74.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/753106-041669?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/753106-041669?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/pipote-azul-rayas-41669-753106_041669-1.jpg?v=1786470696",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camisa regular azul hombre",
+    "precio_oferta": "$79.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/745834-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745834-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/745834-005758-1.jpg?v=1791218246",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón tiro medio baggy barrel drill café mujer",
+    "precio_oferta": "$99.990 COP",
+    "descuento_percent": 52,
+    "url_product": "https://www.gef.co/products/751696-042117?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/751696-042117?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/jusem-cafe-42117-751696_042117-3.jpg?v=1786730010",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón tiro alto café mujer",
+    "precio_oferta": "$89.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/748035-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748035-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laoa-cafe-49725-748035_049725-6.jpg?v=1758897717",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta deportiva slim control humedad",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/747018-015647?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/747018-015647?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aepan-amarillo-15647-747018_015647-1.jpg?v=1787262848",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Buzo relax tacto suave café mujer",
+    "precio_oferta": "$89.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/747648-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/747648-049725?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laoa-buzo-cafe-49725-747648_049725-4_a98c8a3c-c3a7-4388-a362-4a62a4e29226.jpg?v=1758898301",
+    "fecha": "2026-12-17 10:45:04"
+  },
+  {
     "comercio": "Vélez",
     "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
     "precio_oferta": "$79.960 COP",
@@ -7250,36 +7540,6 @@
     "fecha": "2026-12-17 05:16:15"
   },
   {
-    "comercio": "Gef",
-    "titulo": "Gorro beanie tejido azul niños",
-    "precio_oferta": "$24.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
-    "fecha": "2026-12-17 04:51:54"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta regular algodón negra niño",
-    "precio_oferta": "$29.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
-    "fecha": "2026-12-17 04:51:54"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Tenis gris niño",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auri-tenis-gris-702-750619_000702-2.jpg?v=1773708297",
-    "fecha": "2026-12-17 04:51:54"
-  },
-  {
     "comercio": "Homecenter",
     "titulo": "Just Home Collection Silla de Escritorio Matrix Gamer Giratoria Masajeadora Reposapiés 53,5x129x64 cm Azul/Negro Just Home Collection",
     "precio_oferta": "$349.900 COP",
@@ -7358,266 +7618,6 @@
     "url_final": "https://www.homecenter.com.co/homecenter-co/product/3014794/espejo-adhesivo-pared-acrilico-ovalado-40x90-cm/3014794?utm_source=afiliados&utm_medium=canal_ofertas",
     "imagen_url": null,
     "fecha": "2026-12-17 00:43:33"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Pantalón regular tiro medio crudo estampado mujer",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/752642-045093?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/752642-045093?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/752642-045093-4.jpg?v=1789570783",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Pantalón tiro alto verde mujer",
-    "precio_oferta": "$89.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/748035-050755?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/748035-050755?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laoa-verde-50755-748035_050755-5.jpg?v=1767137457",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camisa regular azul mujer",
-    "precio_oferta": "$69.990 COP",
-    "descuento_percent": 52,
-    "url_product": "https://www.gef.co/products/730552-049694?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/730552-049694?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lelis-azul-49694-730552_049694-4.jpg?v=1785433094",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Pantalón cargo drill caqui hombre",
-    "precio_oferta": "$99.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/751919-008107?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/751919-008107?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aisow-khaki-8107-751919_008107-3.jpg?v=1787179334",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camisa manga corta regular índigo medio hombre",
-    "precio_oferta": "$99.990 COP",
-    "descuento_percent": 52,
-    "url_product": "https://www.gef.co/products/751433-046301?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/751433-046301?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muyon-indigo-medio-46301-751433_046301-4.jpg?v=1776089706",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Body cuello redondo verde mujer",
-    "precio_oferta": "$49.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/751693-046754?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/751693-046754?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oasix-body-verde-46754-751693_046754-1.jpg?v=1783185222",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Body asimétrico cut out chocolate mujer",
-    "precio_oferta": "$49.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/749921-008892?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/749921-008892?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/749921-008892_c4a4bb03-c043-4d02-9ba3-c9d1ef94853d.jpg?v=1795207121",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta relaxed manga corta vinotinto rayas mujer",
-    "precio_oferta": "$39.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/743254-040358?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/743254-040358?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-vinotinto-rayas-40358-743254_040358-1_e63c8d8e-0cfd-4d8d-b6a0-6410004a2797.jpg?v=1783718154",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta regular manga corta gris ada hombre",
-    "precio_oferta": "$49.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/742388-007813?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/742388-007813?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/otomariny-gris-jaspe-7813-742388_007813-3.jpg?v=1787180944",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta regular manga corta verde rayas",
-    "precio_oferta": "$34.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/753449-040292-1.jpg?v=1790372089",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta oversize algodón rayas niña",
-    "precio_oferta": "$29.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-kd-negro-rayas-40268-746085_040268-1.jpg?v=1752701171",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Suéter tipo polo tejido de punto habano mujer",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 65,
-    "url_product": "https://www.gef.co/products/750404-042145?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750404-042145?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leniq-arena-42145-750404_042145-5.jpg?v=1776289014",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Buzo tipo hoddie café hombre",
-    "precio_oferta": "$89.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/746996-016558?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/746996-016558?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/airox-cafe-16558-746996_016558-1_b51e6305-3bd4-41d7-99c7-c2eb9a81a798.jpg?v=1785342685",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta slim algodón negra mujer",
-    "precio_oferta": "$34.990 COP",
-    "descuento_percent": 54,
-    "url_product": "https://www.gef.co/products/749573-016323?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/749573-016323?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/letak-cafe-16323-749573_016323-3.jpg?v=1769699955",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Pantalón regular habano hombre",
-    "precio_oferta": "$74.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/752426-028494?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/752426-028494?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ezanit-habano-28494-752426_028494-3.jpg?v=1785519591",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Correa doble hebilla",
-    "precio_oferta": "$29.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/752321-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/752321-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/752321-000799-1.jpg?v=1789764389",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Baleta tipo gamuza café niña",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 54,
-    "url_product": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/cher-baletas-cafe-834-750604_000834-1.jpg?v=1770072080",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Tenis retro blancos hombre",
-    "precio_oferta": "$89.990 COP",
-    "descuento_percent": 55,
-    "url_product": "https://www.gef.co/products/750570-000901?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750570-000901?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/theo-tenis-blanco-901-750570_000901-2.jpg?v=1772726332",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Sandalias mule de tacón ancho negras mujer",
-    "precio_oferta": "$79.990 COP",
-    "descuento_percent": 53,
-    "url_product": "https://www.gef.co/products/750506-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750506-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/agata-sandalias-negro-799-750506_000799-2.jpg?v=1769550343",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Conjunto de pijama rayas",
-    "precio_oferta": "$74.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/753106-041669?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/753106-041669?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/pipote-azul-rayas-41669-753106_041669-1.jpg?v=1786470696",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camisa regular azul hombre",
-    "precio_oferta": "$79.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/745834-005758?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/745834-005758?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/745834-005758-1.jpg?v=1791218246",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Pantalón tiro medio baggy barrel drill café mujer",
-    "precio_oferta": "$99.990 COP",
-    "descuento_percent": 52,
-    "url_product": "https://www.gef.co/products/751696-042117?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/751696-042117?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/jusem-cafe-42117-751696_042117-3.jpg?v=1786730010",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Pantalón tiro alto café mujer",
-    "precio_oferta": "$89.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/748035-049725?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/748035-049725?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laoa-cafe-49725-748035_049725-6.jpg?v=1758897717",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta deportiva slim control humedad",
-    "precio_oferta": "$49.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/747018-015647?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/747018-015647?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/aepan-amarillo-15647-747018_015647-1.jpg?v=1787262848",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Botas café hombre",
-    "precio_oferta": "$139.990 COP",
-    "descuento_percent": 52,
-    "url_product": "https://www.gef.co/products/750574-000834?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750574-000834?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/levi-botas-cafe-834-750574_000834-1.jpg?v=1773708320",
-    "fecha": "2026-12-16 22:22:36"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Buzo relax tacto suave café mujer",
-    "precio_oferta": "$89.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/747648-049725?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/747648-049725?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laoa-buzo-cafe-49725-747648_049725-4_a98c8a3c-c3a7-4388-a362-4a62a4e29226.jpg?v=1758898301",
-    "fecha": "2026-12-16 22:22:36"
   },
   {
     "comercio": "Patprimo",
