@@ -1,5 +1,745 @@
 [
   {
+    "comercio": "Vélez",
+    "titulo": "TENIS DE CUERO PARA HOMBRE HALO",
+    "precio_oferta": "$211.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300604/1040333-02-01-Tenis-de-cuero.jpg?v=639032275117730000",
+    "fecha": "2026-12-17 22:31:25"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
+    "precio_oferta": "$239.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
+    "fecha": "2026-12-17 22:31:25"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
+    "precio_oferta": "$264.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/322822/1040886-11-01.jpg?v=639226660245070000",
+    "fecha": "2026-12-17 22:31:25"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS CABERNET 2.0 EN CUERO PARA HOMBRE",
+    "precio_oferta": "$224.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/313323/1040110-23-01-Tenis-de-cuero.jpg?v=639185351854800000",
+    "fecha": "2026-12-17 22:31:25"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
+    "precio_oferta": "$907.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
+    "precio_oferta": "$999.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
+    "precio_oferta": "$1.079.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
+    "precio_oferta": "$583.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
+    "precio_oferta": "$1.749.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
+    "precio_oferta": "$639.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
+    "precio_oferta": "$115.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
+    "precio_oferta": "$155.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
+    "precio_oferta": "$119.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA ATACAMA MANGA LARGA PARA MUJER FIT HOLGADA",
+    "precio_oferta": "$107.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308106/1040295-32-01-Camisa-manga-larga.jpg?v=639153244291500000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
+    "precio_oferta": "$149.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
+    "precio_oferta": "$79.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+    "precio_oferta": "$149.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
+    "precio_oferta": "$155.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
+    "precio_oferta": "$139.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
+    "precio_oferta": "$119.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
+    "precio_oferta": "$119.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
+    "precio_oferta": "$184.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
+    "precio_oferta": "$224.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
+    "precio_oferta": "$219.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
+    "precio_oferta": "$111.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
+    "precio_oferta": "$111.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE XINCA",
+    "precio_oferta": "$111.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312437/1040565-02-01-Polo-tejida.jpg?v=639185253873170000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE ANAM",
+    "precio_oferta": "$111.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312353/1040564-16-01-Polo-tejida.jpg?v=639185252014130000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO MANGA CORTA TEJUDA PARA HOMBRE CIENAGA",
+    "precio_oferta": "$115.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327950/1041062-16-01.jpg?v=639257049331230000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
+    "precio_oferta": "$719.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
+    "precio_oferta": "$949.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
+    "precio_oferta": "$879.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
+    "precio_oferta": "$199.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
+    "precio_oferta": "$224.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
+    "precio_oferta": "$119.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "JEAN CONFORT SILUETA BARREL PARA MUJER SOLARIS",
+    "precio_oferta": "$139.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/jeans-1039858-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/jeans-1039858-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327150/1039858-00-01.jpg?v=639256861437030000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "SWEATER TEJIDO OVERSIZED PARA MUJER NÁCAR",
+    "precio_oferta": "$131.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/sweater-1039465-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1039465-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/297241/1039465-00-01-Sweater-tejido.jpg?v=638937347995070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CARDIGAN TEJIDO PARA MUJER AURELIA",
+    "precio_oferta": "$115.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/sweater-1039464-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1039464-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302965/1039464-19-01.jpg?v=639063490638830000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHALECO TEJIDO PARA MUJER QUIMERA",
+    "precio_oferta": "$159.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/sweater-1040584-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1040584-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307607/1040584-32-01-Chaleco-tejido.jpg?v=639148183051330000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CARDIGAN TEJIDO EN ALGODÓN PARA MUJER SINÚ",
+    "precio_oferta": "$174.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/sweater-1042028-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1042028-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/332818/1042028-32-01.jpg?v=639275993914400000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "SWEATER OVERSIZED TEJIDO EN ALGODÓN PARA MUJER CUMA",
+    "precio_oferta": "$124.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/sweater-1042029-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1042029-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/332895/1042029-32-01.jpg?v=639275995578070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "SWEATER TEJIDO TAROA PARA MUJER SEMI CROPPED",
+    "precio_oferta": "$99.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/sweater-1040308-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1040308-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304023/1040308-32-01-Sweater-tejido.jpg?v=639083386896200000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO MANGA CORTA DRACO 2.0 TEJIDA PARA HOMBRE TEXTURIZADA",
+    "precio_oferta": "$115.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306198/1037846-23-01-Polo-tejida.jpg?v=639126531540900000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
+    "precio_oferta": "$849.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
+    "precio_oferta": "$949.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318096/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295638400000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA EBRO DE CUERO PARA HOMBRE SILUETA TRUCKER",
+    "precio_oferta": "$1.799.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/290162/1035983-02-01-Chaqueta-de-cuero.jpg?v=638790363332370000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA BOMBER EN CUERO ENVEJECIDO PARA HOMBRE",
+    "precio_oferta": "$999.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307827/1041861-11-01-Chaqueta-de-cuero.jpg?v=639149072700930000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA ARON EN GAMUZA PARA HOMBRE DETALLE CUERO",
+    "precio_oferta": "$639.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/326833/1036543-33-01.jpg?v=639255919288100000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA CROPPED EN ALGODÓN PARA HOMBRE I LOVE LATINAS 2.0",
+    "precio_oferta": "$79.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1042006-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1042006-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306945/1042006-32-01-Camiseta.jpg?v=639137773942100000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA TEJIDA PARA HOMBRE SERRANO",
+    "precio_oferta": "$99.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1040267-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1040267-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312185/1040267-32-01-Camiseta-tejida.jpg?v=639185246828870000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA EN ALGODÓN PARA HOMBRE LUMA",
+    "precio_oferta": "$79.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1041227-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1041227-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318250/1041227-23-01-Camiseta.jpg?v=639203300050800000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA EN ALGODÓN PARA HOMBRE ARIZONA 2.0",
+    "precio_oferta": "$67.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1041871-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1041871-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328450/1041871-22-01.jpg?v=639257065533700000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA MANGA CORTA TEJIDA PARA HOMBRE BRISA",
+    "precio_oferta": "$91.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1041067-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1041067-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327992/1041067-16-01.jpg?v=639257050402070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA CORTA EN LINO PARA HOMBRE MÁLAGA",
+    "precio_oferta": "$127.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040040-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040040-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300850/1040040-00-01-Camisa-manga-corta.jpg?v=639035052258370000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA CORTA TEJIDA PARA HOMBRE LUMBRE",
+    "precio_oferta": "$115.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1041047-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1041047-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318124/1041047-32-01-Camisa-tejida.jpg?v=639203296763070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA LARGA REGULAR FIT PARA HOMBRE FARO",
+    "precio_oferta": "$131.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1039837-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1039837-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/299023/1039837-31-01-Camisa-manga-larga.jpg?v=638973489841630000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO LUCCA MANGA CORTA PARA HOMBRE TEXTURIZADA",
+    "precio_oferta": "$87.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/349588/1037318-25-02.jpg?v=639313135925530000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
+    "precio_oferta": "$199.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
+    "precio_oferta": "$699.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300924/1040362-00-01-Chaqueta-de-cuero.jpg?v=639035672995200000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
+    "precio_oferta": "$107.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/polo-1037850-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/polo-1037850-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/311665/1037850-22-01-Polo.jpg?v=639185207861470000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA CROPPED EN ALGODÓN PARA HOMBRE I LOVE LATINAS",
+    "precio_oferta": "$75.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1042004-07/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1042004-07/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306932/1042004-07-01-Camiseta.jpg?v=639137699909700000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISETA RELAXED FIT PARA HOMBRE",
+    "precio_oferta": "$79.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camiseta-1041946-27/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camiseta-1041946-27/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/315327/1041946-27-01-Camiseta.jpg?v=639185956761130000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA LARGA TEJIDA DE HOMBRE ICA",
+    "precio_oferta": "$131.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040263-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040263-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312150/1040263-32-01-Camisa-manga-larga.jpg?v=639185245850300000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA CORTA TEJIDA PARA HOMBRE IKAL",
+    "precio_oferta": "$107.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1041188-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1041188-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310660/1041188-23-01-Camisa-tejida.jpg?v=639177418923230000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA CORTA PARA HOMBRE GAEL",
+    "precio_oferta": "$107.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1042743-66/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1042743-66/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/347157/1042743-66-01.jpg?v=639310588533400000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA CORTA EN ALGODÓN PARA HOMBRE MONTARIA",
+    "precio_oferta": "$189.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/camisa-1042011-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1042011-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/349773/1042011-23-02.jpg?v=639313147626000000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA MANGA LARGA DE LINO PARA HOMBRE SILOLI",
+    "precio_oferta": "$143.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040264-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040264-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310336/1040264-20-01-Camisa-manga-larga.jpg?v=639177400058670000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA LOA MANGA LARGA PARA HOMBRE",
+    "precio_oferta": "$163.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1040254-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1040254-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/311931/1040254-58-01-Camisa-manga-larga.jpg?v=639185239687000000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "CAMISA PARA HOMBRE RUIBARBO",
+    "precio_oferta": "$107.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/camisa-1041212-40/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/camisa-1041212-40/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/337325/1041212-40-01.jpg?v=639293289146070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "JEAN CONFORT ALCOR PARA HOMBRE SEMI FITTED",
+    "precio_oferta": "$149.950 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.velez.com.co/jeans-1037631-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/jeans-1037631-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/284177/1037631-19-01-Jean.jpg?v=638677325487300000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "JEAN REGULAR FIT PARA HOMBRE BRISA",
+    "precio_oferta": "$127.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/jeans-1041048-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/jeans-1041048-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327824/1041048-20-01.jpg?v=639257044750070000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "JEANS FIT REGULAR PARA HOMBRE SUMMER",
+    "precio_oferta": "$119.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/jeans-1040266-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/jeans-1040266-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/333250/1040266-20-01.jpg?v=639276667950000000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "JEAN REGULAR FIT PARA HOMBRE NATIVA",
+    "precio_oferta": "$119.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/jeans-1041049-01/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/jeans-1041049-01/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327866/1041049-01-01.jpg?v=639257045507730000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
+    "comercio": "Vélez",
+    "titulo": "SWEATER TEJIDO PARA HOMBRE RAICES",
+    "precio_oferta": "$139.960 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.velez.com.co/sweater-1040571-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.velez.com.co/sweater-1040571-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312521/1040571-32-01-Sweater-tejido.jpg?v=639185255655970000",
+    "fecha": "2026-12-17 22:31:24"
+  },
+  {
     "comercio": "Jumbo",
     "titulo": "Wonder Factory Set Masa y Arena Moldeable Multicolor con Herramienta 4 en 1",
     "precio_oferta": "$9.950 COP",
@@ -6150,526 +6890,6 @@
     "fecha": "2026-12-17 22:09:19"
   },
   {
-    "comercio": "Vélez",
-    "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
-    "precio_oferta": "$184.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1041541-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/309104/1041541-00-01-Tenis-deportivos.jpg?v=639168859807070000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS FREEDOM 3 1.0 PARA MUJER FLY UP",
-    "precio_oferta": "$224.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1041323-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305785/1041323-09-01-Tenis-deportivos.jpg?v=639112661019630000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS EN CUERO PELO PARA MUJER TULUM",
-    "precio_oferta": "$219.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1040484-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304367/1040484-09-01-Tenis-de-cuero.jpg?v=639088516407000000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE DUNAS",
-    "precio_oferta": "$111.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1040262-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312107/1040262-32-01-Polo-tejida.jpg?v=639185244572200000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO MANGA CORTA EN TEJIIDO PARA HOMBRE SILOLI",
-    "precio_oferta": "$111.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1040251-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/317920/1040251-31-01-Polo-tejida.jpg?v=639203256961700000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE XINCA",
-    "precio_oferta": "$111.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1040565-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312437/1040565-02-01-Polo-tejida.jpg?v=639185253873170000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO MANGA CORTA TEJIDA PARA HOMBRE ANAM",
-    "precio_oferta": "$111.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1040564-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312353/1040564-16-01-Polo-tejida.jpg?v=639185252014130000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO MANGA CORTA TEJUDA PARA HOMBRE CIENAGA",
-    "precio_oferta": "$115.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1041062-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327950/1041062-16-01.jpg?v=639257049331230000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA DE CUERO PARA HOMBRE NILA 2",
-    "precio_oferta": "$719.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1039655-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300369/1039655-00-01-Chaqueta-de-cuero.jpg?v=639023514519330000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BOMBER EN CUERO TEXTURIZADO PARA HOMBRE CALYPSO",
-    "precio_oferta": "$949.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1041919-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/334099/1041919-00-01-Chaqueta-de-cuero.jpg?v=639276765469100000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BOMBER EN GAMUZA CROCO PARA HOMBRE",
-    "precio_oferta": "$879.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1041530-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306675/1041530-11-01-Chaqueta-de-cuero.jpg?v=639131748861570000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS SPIRITED 3 2.0 PARA HOMBRE FLY UP",
-    "precio_oferta": "$199.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1041326-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/305815/1041326-00-01-Tenis-deportivos.jpg?v=639112710947300000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS FREEDOM 2.0 TEJIDOS PARA HOMBRE FLY UP",
-    "precio_oferta": "$224.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1038864-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/288696/1038864-09-01-Tenis-deportivos.jpg?v=638763431387200000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS DE CUERO PARA HOMBRE HALO",
-    "precio_oferta": "$211.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1040333-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300604/1040333-02-01-Tenis-de-cuero.jpg?v=639032275117730000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS EN CUERO PARA HOMBRE CLIMA NACAR",
-    "precio_oferta": "$239.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1040462-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304397/1040462-02-01-Tenis-de-cuero.jpg?v=639088542310330000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS EN CUERO PARA HOMBRE TERRA",
-    "precio_oferta": "$264.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1040886-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/322822/1040886-11-01.jpg?v=639226660245070000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "SWEATER TEJIDO TAROA PARA MUJER SEMI CROPPED",
-    "precio_oferta": "$99.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/sweater-1040308-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1040308-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304023/1040308-32-01-Sweater-tejido.jpg?v=639083386896200000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO MANGA CORTA DRACO 2.0 TEJIDA PARA HOMBRE TEXTURIZADA",
-    "precio_oferta": "$115.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1037846-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306198/1037846-23-01-Polo-tejida.jpg?v=639126531540900000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA EN CUERO PARA HOMBRE TANOK",
-    "precio_oferta": "$849.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1040561-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306532/1040561-00-01-Chaqueta-de-cuero.jpg?v=639131564253230000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BOMBER EN CUERO PARA HOMBRE BRUMA",
-    "precio_oferta": "$949.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1041044-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318096/1041044-02-01-Chaqueta-de-cuero.jpg?v=639203295638400000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA EBRO DE CUERO PARA HOMBRE SILUETA TRUCKER",
-    "precio_oferta": "$1.799.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1035983-02/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/290162/1035983-02-01-Chaqueta-de-cuero.jpg?v=638790363332370000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BOMBER EN CUERO ENVEJECIDO PARA HOMBRE",
-    "precio_oferta": "$999.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1041861-11/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307827/1041861-11-01-Chaqueta-de-cuero.jpg?v=639149072700930000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA ARON EN GAMUZA PARA HOMBRE DETALLE CUERO",
-    "precio_oferta": "$639.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1036543-33/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/326833/1036543-33-01.jpg?v=639255919288100000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS CABERNET 2.0 EN CUERO PARA HOMBRE",
-    "precio_oferta": "$224.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1040110-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/313348/1040110-23-01-Tenis-de-cuero.jpg?v=639185352297500000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO LUCCA MANGA CORTA PARA HOMBRE TEXTURIZADA",
-    "precio_oferta": "$87.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1037318-25/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/349588/1037318-25-02.jpg?v=639313135925530000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TENIS EN LONA Y CARNAZA PARA HOMBRE SPIRITED CRAFT 2.0",
-    "precio_oferta": "$199.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/tenis-1042005-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/351685/1042005-00-01.jpg?v=639314848074200000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA AVIADOR DE CUERO PARA HOMBRE NILA",
-    "precio_oferta": "$699.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1040362-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300924/1040362-00-01-Chaqueta-de-cuero.jpg?v=639035672995200000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "POLO PARA HOMBRE SEMI FIT DETALLE JACQUARD",
-    "precio_oferta": "$107.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/polo-1037850-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/polo-1037850-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/311665/1037850-22-01-Polo.jpg?v=639185207861470000",
-    "fecha": "2026-12-17 22:07:30"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BOMBER DE CUERO PARA MUJER LUZIA",
-    "precio_oferta": "$907.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1040371-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303438/1040371-00-01.jpg?v=639276061511870000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BIKER EN CUERO QUIMERA PARA MUJER",
-    "precio_oferta": "$999.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1040581-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308214/1040581-00-01-Chaqueta-de-cuero.jpg?v=639276042985170000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA TRUCKER DE GAMUZA CON FLECOS PARA MUJER DAKOTA",
-    "precio_oferta": "$1.079.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1040760-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/304086/1040760-31-01-Chaqueta-de-cuero.jpg?v=639276046988070000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA DE CUERO GAMUZADO PARA MUJER GLASS",
-    "precio_oferta": "$583.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1039384-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293874/1039384-36-01-Chaqueta-de-cuero.jpg?v=639276067064300000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BOMBER EN CUERO PARA MUJER SURCO",
-    "precio_oferta": "$1.749.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1041533-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307755/1041533-23-01-Chaqueta-de-cuero.jpg?v=639148998729530000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHAQUETA BIKER DE CUERO FOLIA EFECTO CRAQUELADO PARA MUJER ROYAL INTI",
-    "precio_oferta": "$639.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/chaqueta-1040279-04/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/303988/1040279-04-01-Chaqueta-de-cuero.jpg?v=639276044716870000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA LARGA PARA MUJER BRUMA",
-    "precio_oferta": "$115.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1039428-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300228/1039428-00-01-Camisa-manga-larga.jpg?v=639017714020370000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA KUSA CON EFECTO SATINADO PARA MUJER",
-    "precio_oferta": "$155.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040298-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314088/1040298-00-01-Camisa.jpg?v=639185408703600000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA LARGA OVERSIZED PARA MUJER CLAIRE",
-    "precio_oferta": "$119.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040407-09/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307254/1040407-09-01-Camisa-manga-larga.jpg?v=639142769049100000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA ATACAMA MANGA LARGA PARA MUJER FIT HOLGADA",
-    "precio_oferta": "$107.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040295-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/308106/1040295-32-01-Camisa-manga-larga.jpg?v=639153244291500000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA CORTA EN LINO PARA MUJER FARO",
-    "precio_oferta": "$149.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1041534-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/324766/1041534-32-01.jpg?v=639237843248770000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "TOP STRAPLESS EN DENIM PARA MUJER LUMBRE",
-    "precio_oferta": "$79.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1041259-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314343/1041259-32-01-Top-strapless.jpg?v=639185419619070000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
-    "precio_oferta": "$149.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1039339-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/293860/1039339-32-01-Camisa-manga-larga.jpg?v=638863767380370000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA EN DENIM PARA MUJER MAYA",
-    "precio_oferta": "$155.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040590-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327647/1040590-32-01.jpg?v=639257037469300000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA PEONIA EN LINO CON ACABADO METALIZADO PARA MUJER OVERSIZED",
-    "precio_oferta": "$139.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040759-36/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307633/1040759-36-01-Camisa-manga-larga.jpg?v=639148200952670000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
-    "precio_oferta": "$119.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1039339-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314046/1039339-58-01-Camisa-manga-larga.jpg?v=639185407579130000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "JEAN CURVE LEG PARA MUJER PLAYA",
-    "precio_oferta": "$119.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/jeans-1041191-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/314301/1041191-00-01-Jean-curve-leg.jpg?v=639185418495370000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA LARGA FLOWER PARA MUJER",
-    "precio_oferta": "$119.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1041366-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328063/1041366-19-01.jpg?v=639257053642030000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "JEAN CONFORT SILUETA BARREL PARA MUJER SOLARIS",
-    "precio_oferta": "$139.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/jeans-1039858-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/jeans-1039858-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327150/1039858-00-01.jpg?v=639256861437030000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "SWEATER TEJIDO OVERSIZED PARA MUJER NÁCAR",
-    "precio_oferta": "$131.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/sweater-1039465-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1039465-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/297241/1039465-00-01-Sweater-tejido.jpg?v=638937347995070000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CARDIGAN TEJIDO PARA MUJER AURELIA",
-    "precio_oferta": "$115.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/sweater-1039464-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1039464-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/302965/1039464-19-01.jpg?v=639063490638830000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CHALECO TEJIDO PARA MUJER QUIMERA",
-    "precio_oferta": "$159.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/sweater-1040584-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1040584-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/307607/1040584-32-01-Chaleco-tejido.jpg?v=639148183051330000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CARDIGAN TEJIDO EN ALGODÓN PARA MUJER SINÚ",
-    "precio_oferta": "$174.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/sweater-1042028-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1042028-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/332818/1042028-32-01.jpg?v=639275993914400000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "SWEATER OVERSIZED TEJIDO EN ALGODÓN PARA MUJER CUMA",
-    "precio_oferta": "$124.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/sweater-1042029-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1042029-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/332895/1042029-32-01.jpg?v=639275995578070000",
-    "fecha": "2026-12-17 22:07:29"
-  },
-  {
     "comercio": "Homecenter",
     "titulo": "Ekonomodo Colombia Silla de escritorio Naranja/Blanco Ekonomodo Colombia",
     "precio_oferta": "$868.900 COP",
@@ -6678,226 +6898,6 @@
     "url_final": "https://www.homecenter.com.co/homecenter-co/product/452263/silla-de-escritorio-naranja-blanco-ekonomodo-colombia/452263?utm_source=afiliados&utm_medium=canal_ofertas",
     "imagen_url": null,
     "fecha": "2026-12-17 22:00:14"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA CROPPED EN ALGODÓN PARA HOMBRE I LOVE LATINAS 2.0",
-    "precio_oferta": "$79.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1042006-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1042006-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306945/1042006-32-01-Camiseta.jpg?v=639137773942100000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA TEJIDA PARA HOMBRE SERRANO",
-    "precio_oferta": "$99.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1040267-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1040267-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312185/1040267-32-01-Camiseta-tejida.jpg?v=639185246828870000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA EN ALGODÓN PARA HOMBRE LUMA",
-    "precio_oferta": "$79.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1041227-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1041227-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318250/1041227-23-01-Camiseta.jpg?v=639203300050800000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA EN ALGODÓN PARA HOMBRE ARIZONA 2.0",
-    "precio_oferta": "$67.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1041871-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1041871-22/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/328450/1041871-22-01.jpg?v=639257065533700000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA MANGA CORTA TEJIDA PARA HOMBRE BRISA",
-    "precio_oferta": "$91.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1041067-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1041067-16/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327992/1041067-16-01.jpg?v=639257050402070000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA CORTA EN LINO PARA HOMBRE MÁLAGA",
-    "precio_oferta": "$127.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040040-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040040-00/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/300850/1040040-00-01-Camisa-manga-corta.jpg?v=639035052258370000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA CORTA TEJIDA PARA HOMBRE LUMBRE",
-    "precio_oferta": "$115.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1041047-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1041047-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/318124/1041047-32-01-Camisa-tejida.jpg?v=639203296763070000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA LARGA REGULAR FIT PARA HOMBRE FARO",
-    "precio_oferta": "$131.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1039837-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1039837-31/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/299023/1039837-31-01-Camisa-manga-larga.jpg?v=638973489841630000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA CROPPED EN ALGODÓN PARA HOMBRE I LOVE LATINAS",
-    "precio_oferta": "$75.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1042004-07/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1042004-07/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/306932/1042004-07-01-Camiseta.jpg?v=639137699909700000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISETA RELAXED FIT PARA HOMBRE",
-    "precio_oferta": "$79.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camiseta-1041946-27/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camiseta-1041946-27/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/315327/1041946-27-01-Camiseta.jpg?v=639185956761130000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA LARGA TEJIDA DE HOMBRE ICA",
-    "precio_oferta": "$131.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040263-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040263-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312150/1040263-32-01-Camisa-manga-larga.jpg?v=639185245850300000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA CORTA TEJIDA PARA HOMBRE IKAL",
-    "precio_oferta": "$107.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1041188-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1041188-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310660/1041188-23-01-Camisa-tejida.jpg?v=639177418923230000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA CORTA PARA HOMBRE GAEL",
-    "precio_oferta": "$107.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1042743-66/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1042743-66/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/347157/1042743-66-01.jpg?v=639310588533400000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA CORTA EN ALGODÓN PARA HOMBRE MONTARIA",
-    "precio_oferta": "$189.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/camisa-1042011-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1042011-23/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/349773/1042011-23-02.jpg?v=639313147626000000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA MANGA LARGA DE LINO PARA HOMBRE SILOLI",
-    "precio_oferta": "$143.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040264-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040264-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/310336/1040264-20-01-Camisa-manga-larga.jpg?v=639177400058670000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA LOA MANGA LARGA PARA HOMBRE",
-    "precio_oferta": "$163.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1040254-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1040254-58/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/311931/1040254-58-01-Camisa-manga-larga.jpg?v=639185239687000000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "CAMISA PARA HOMBRE RUIBARBO",
-    "precio_oferta": "$107.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/camisa-1041212-40/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/camisa-1041212-40/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/337325/1041212-40-01.jpg?v=639293289146070000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "JEAN CONFORT ALCOR PARA HOMBRE SEMI FITTED",
-    "precio_oferta": "$149.950 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.velez.com.co/jeans-1037631-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/jeans-1037631-19/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/284177/1037631-19-01-Jean.jpg?v=638677325487300000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "JEAN REGULAR FIT PARA HOMBRE BRISA",
-    "precio_oferta": "$127.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/jeans-1041048-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/jeans-1041048-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327824/1041048-20-01.jpg?v=639257044750070000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "JEANS FIT REGULAR PARA HOMBRE SUMMER",
-    "precio_oferta": "$119.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/jeans-1040266-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/jeans-1040266-20/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/333250/1040266-20-01.jpg?v=639276667950000000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "JEAN REGULAR FIT PARA HOMBRE NATIVA",
-    "precio_oferta": "$119.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/jeans-1041049-01/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/jeans-1041049-01/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/327866/1041049-01-01.jpg?v=639257045507730000",
-    "fecha": "2026-12-17 21:43:51"
-  },
-  {
-    "comercio": "Vélez",
-    "titulo": "SWEATER TEJIDO PARA HOMBRE RAICES",
-    "precio_oferta": "$139.960 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.velez.com.co/sweater-1040571-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.velez.com.co/sweater-1040571-32/p?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cuerosvelezco.vtexassets.com/arquivos/ids/312521/1040571-32-01-Sweater-tejido.jpg?v=639185255655970000",
-    "fecha": "2026-12-17 21:43:51"
   },
   {
     "comercio": "Bosi",
