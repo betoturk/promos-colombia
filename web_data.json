@@ -1,5 +1,35 @@
 [
   {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular manga corta verde rayas",
+    "precio_oferta": "$34.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/753449-040292-1.jpg?v=1790372089",
+    "fecha": "2026-12-22 11:33:18"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta oversize algodón rayas niña",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-kd-negro-rayas-40268-746085_040268-1.jpg?v=1752701171",
+    "fecha": "2026-12-22 11:33:18"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Baleta tipo gamuza café niña",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 54,
+    "url_product": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/cher-baletas-cafe-834-750604_000834-1.jpg?v=1770072080",
+    "fecha": "2026-12-22 11:33:18"
+  },
+  {
     "comercio": "Vélez",
     "titulo": "CAMISA MAGA LARGA SILUETA GLOBO PARA MUJER CLEO",
     "precio_oferta": "$119.960 COP",
@@ -7807,36 +7837,6 @@
     "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
     "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
     "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
-    "fecha": "2026-12-17 16:56:50"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta regular manga corta verde rayas",
-    "precio_oferta": "$34.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/753449-040292?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/753449-040292-1.jpg?v=1790372089",
-    "fecha": "2026-12-17 16:56:50"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta oversize algodón rayas niña",
-    "precio_oferta": "$29.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/746085-040268?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipa-kd-negro-rayas-40268-746085_040268-1.jpg?v=1752701171",
-    "fecha": "2026-12-17 16:56:50"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Baleta tipo gamuza café niña",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 54,
-    "url_product": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750604-000834?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/cher-baletas-cafe-834-750604_000834-1.jpg?v=1770072080",
     "fecha": "2026-12-17 16:56:50"
   },
   {
