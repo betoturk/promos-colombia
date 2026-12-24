@@ -1,5 +1,595 @@
 [
   {
+    "comercio": "Gef",
+    "titulo": "Gorro beanie tejido azul niños",
+    "precio_oferta": "$24.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bermuda regular drill azul niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/744479-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-azul-5758-744479_005758-7.jpg?v=1759259254",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Jogger regular azul niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746579-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luvan-kd-azul-5758-746579_005758-4_390a7f07-f931-4bbe-85d7-84188f1e2a2c.jpg?v=1753296654",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantalón cargo niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 53,
+    "url_product": "https://www.gef.co/products/750895-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750895-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemuy-kd-habano-8066-750895_008066-5.jpg?v=1767808981",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bermuda regular algodón azul niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 57,
+    "url_product": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/725232-005844?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-azul-5844-725232_005844-7.jpg?v=1759764699",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón negra estampado niño",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 64,
+    "url_product": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/730700-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-negro-799-730700_000799-4.jpg?v=1750371670",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bermuda regular drill habano niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/744479-008066?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lodod-kd-habano-8066-744479_008066-5_8923b6cf-9165-48d7-accf-954d6743d6c2.jpg?v=1759766677",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Hoddie negro niño",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 58,
+    "url_product": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748811-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lihew-kd-negro-799-748811_000799-4.jpg?v=1767809338",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Chaqueta acolchada regular negra niño",
+    "precio_oferta": "$79.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/747010-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/loxek-kd-negro-799-747010_000799-4.jpg?v=1772457012",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Hoddie rojo niño",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 62,
+    "url_product": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748815-003315?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luxev-kd-rojo-3315-748815_003315-3.jpg?v=1753364663",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular gris niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/751963-019053?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auker-kd-gris-19053-751963_019053-1.jpg?v=1776446229",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Buzo regular estampado niño",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/745677-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745677-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lizir-kd-negro-799-745677_000799-1_0bac43fb-7fdc-4c89-8681-92dd23aad9a2.jpg?v=1759259237",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular estampada niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748816-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-negro-799-748816_000799-1.jpg?v=1748976922",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camisa regular agodón habana niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749694-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larox-kd-habano-8671-749694_008671-1_790a1035-38cf-4a46-a582-42be1e977754.jpg?v=1759259053",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bóxer niño algodón x3unds surtido",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/658441-009801?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/658441-009801?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/epoll-kd-x3-surtido-9801-658441_009801-1.jpg?v=1736437984",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón naranja niño",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/744474-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/744474-000287?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ladis-kd-naranja-287-744474_000287-1.jpg?v=1748976474",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Jean recto niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/744478-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/legus-kd-denim-negro-40246-744478_040246-3_728d3fde-969d-466e-a665-48e27937fee2.jpg?v=1759502757",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Buzo tipo hoddie verde niño",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 58,
+    "url_product": "https://www.gef.co/products/748811-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748811-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lihew-kd-verde-17239-748811_017239-4.jpg?v=1767809428",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón gris niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746651-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746651-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-gris-47866-746651_047866-1_8fbaa0eb-b342-471f-a4a7-6246fc331d0b.jpg?v=1747074096",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "3 bóxers corto surtido niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 56,
+    "url_product": "https://www.gef.co/products/658441-000002?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/658441-000002?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/epoll-kd-x3-surtido-2-658441_000002-1.jpg?v=1774540218",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular roja niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 56,
+    "url_product": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/751683-031767?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/audeg-kd-rojo-31767-751683_031767-1_f0632995-4503-4795-9dd0-0a6b4ee1ac5c.jpg?v=1775749525",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Jean cargo algodón niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748819-040239?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lufuw-kd-denim-gris-40239-748819_040239-4.jpg?v=1774466853",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Jogger regular negro niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 65,
+    "url_product": "https://www.gef.co/products/713317-007003?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/713317-007003?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/nelios-1-kd-negro-7003-713317_007003-1_bfd53a41-996d-4d9a-bfbd-4a23dee732b1.jpg?v=1721275797",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Jean baggy algodón niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749024-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/siwir-kd-indigo-oscuro-46302-749024_046302-5.jpg?v=1759519162",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta + pantalón de pijama algodón surtido niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 77,
+    "url_product": "https://www.gef.co/products/750626-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750626-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/linet-kd-gris-jaspe-7880-750626_007880-5.jpg?v=1772459458",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Conjunto algodón niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750871-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/ealag-kd-azul-5758-750871_005758-4.jpg?v=1772459686",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular estampada niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 63,
+    "url_product": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748816-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lipon-kd-blanco-900-748816_000900-3.jpg?v=1750371558",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camibuzo slim algodón negra niño",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/729707-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/729707-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/llani-kd-negro-799-729707_000799-1_66c5fe1c-4f65-47ed-8004-086b99f36380.jpg?v=1761589996",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Hoddie gris niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/726412-047866?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-gris-47866-726412_047866-1_00c1d697-97d8-41ff-bb96-cae43bbff685.jpg?v=1737390755",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Hoddie habano niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/726412-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-habano-8671-726412_008671-1.jpg?v=1723597145",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bóxer corto niño x5",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 69,
+    "url_product": "https://www.gef.co/products/715336-009807?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/715336-009807?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/uloc-kd-x5-surtido-9807-715336_009807-1.jpg?v=1736439300",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Chaqueta café niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/742202-016608?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/muzum-kd-cafe-16608-742202_016608-1_9f5972d3-91a5-4380-8ac1-cc9b37c7beda.jpg?v=1721275626",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Medias infantiles tobillera corta pack x3",
+    "precio_oferta": "$14.990 COP",
+    "descuento_percent": 57,
+    "url_product": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749208-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kuguh-kd-x3-surtido-9900-749208_009900-1.jpg?v=1751570053",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Gorra bordada infantil",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750609-039784?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/pol-gorra-multicolor-39784-750609_039784-1.jpg?v=1771429225",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pantaloneta de baño niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 56,
+    "url_product": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749432-039671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bugoy-kd-azul-estampado-39671-749432_039671-8.jpg?v=1759518772",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Chaleco regular algodón gris niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 56,
+    "url_product": "https://www.gef.co/products/744475-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/744475-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lopaq-kd-gris-jaspe-7880-744475_007880-3_dacde90a-bdbc-47de-ac19-47cc8bc332f8.jpg?v=1764088971",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camibuzo control humedad estampado niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 57,
+    "url_product": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749431-040310?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/bobax-kd-azul-bloques-40310-749431_040310-1.jpg?v=1755261466",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Pijama algodón niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/745678-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745678-005758?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lowot-kd-azul-5758-745678_005758-1_b8b42c3e-2a18-41c8-a48d-8e97624c1652.jpg?v=1759260133",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camisa regular denim algodón niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749019-046302?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/sazay-kd-indigo-oscuro-46302-749019_046302-3.jpg?v=1756482758",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta + bermuda de pijama algodón surtida niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 63,
+    "url_product": "https://www.gef.co/products/725230-031791?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/725230-031791?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larro-kd-azul-31791-725230_031791-4.jpg?v=1772459394",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Chaqueta regular algodón crudo niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/749562-015014?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749562-015014?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luhun-kd-vainilla-15014-749562_015014-4.jpg?v=1753296558",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Buzo tipo hoddie gris niño",
+    "precio_oferta": "$39.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/726412-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/726412-007880?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/larin-kd-gris-jaspe-7880-726412_007880-4_6561d4bb-0344-469c-a44f-2e3cefbcf003.jpg?v=1721955624",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bermuda regular denim negro niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/749967-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749967-040246?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oepaz-kd-denim-negro-40246-749967_040246-7.jpg?v=1768944703",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular manga corta verde niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/750905-043877?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750905-043877?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/750905-043877-1.jpg?v=1792790678",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta + bermuda de pijama algodón surtida niña niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/745678-040185?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/745678-040185?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lowot-kd-azul-rayas-40185-745678_040185-1_3dd934c7-3243-44aa-ae38-1962811d4649.jpg?v=1746728243",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular blanca niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/750905-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750905-000900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lester-kd-blanco-900-750905_000900-3.jpg?v=1767809072",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Medias niño tobillera algodón pack x3 surtido",
+    "precio_oferta": "$14.990 COP",
+    "descuento_percent": 57,
+    "url_product": "https://www.gef.co/products/730269-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/730269-009900?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kigraru-kd-x3-surtido-9900-730269_009900-1_fda33087-45f2-4452-984e-2159ec39b469.jpg?v=1721254661",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Medias niños tobillera corta pack x5 surtido",
+    "precio_oferta": "$24.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/701416-009915?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/701416-009915?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/kidel-kd-x5-surtido-9915-701416_009915-1.jpg?v=1751570034",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Morral acolchado gris niño",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/747373-000718?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/747373-000718?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luca-morral-gris-718-747373_000718-1.jpg?v=1733838656",
+    "fecha": "2026-12-24 10:07:35"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón negra niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 50,
+    "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Tenis gris niño",
+    "precio_oferta": "$59.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auri-tenis-gris-702-750619_000702-2.jpg?v=1773708297",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón estampada niño",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 60,
+    "url_product": "https://www.gef.co/products/730697-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/730697-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/laplo-kd-habano-8671-730697_008671-2_7c9595a7-cb18-4857-97f4-336209b32b7d.jpg?v=1764108739",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camisa regular algodón habana niño",
+    "precio_oferta": "$69.990 COP",
+    "descuento_percent": 61,
+    "url_product": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/750879-008671?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/oarob-kd-habano-8671-750879_008671-3.jpg?v=1771533652",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón rayas niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 57,
+    "url_product": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/748814-040207?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/labad-kd-cafe-rayas-40207-748814_040207-3.jpg?v=1753152691",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camibuzo regular algodón verde niño",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/747011-017239?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-verde-17239-747011_017239-3.jpg?v=1753363199",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camibuzo regular algodón crema niño",
+    "precio_oferta": "$19.990 COP",
+    "descuento_percent": 67,
+    "url_product": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/747011-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/leyer-kd-crema-814-747011_000814-1_325bba9e-33c4-4ef1-a6ca-68a3be1d5734.jpg?v=1737391193",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Chaqueta oversize azul niño",
+    "precio_oferta": "$49.990 COP",
+    "descuento_percent": 55,
+    "url_product": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/749562-037636?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/luhun-kd-azul-37636-749562_037636-3.jpg?v=1753364604",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Bermuda regular algodón gris niño",
+    "precio_oferta": "$29.990 COP",
+    "descuento_percent": 57,
+    "url_product": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/725232-007025?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lana-kd-gris-jaspe-7025-725232_007025-5_119c77ee-a6d8-4ca7-883d-dec9f6faeb74.jpg?v=1759259036",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
+    "comercio": "Gef",
+    "titulo": "Camiseta regular algodón estampada niño",
+    "precio_oferta": "$14.990 COP",
+    "descuento_percent": 73,
+    "url_product": "https://www.gef.co/products/730700-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+    "url_final": "https://www.gef.co/products/730700-000814?utm_source=afiliados&utm_medium=canal_ofertas",
+    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/livos-kd-crema-814-730700_000814-1_fcc33eee-9dfd-4899-bec6-bd987bfb9690.jpg?v=1737391312",
+    "fecha": "2026-12-24 10:07:34"
+  },
+  {
     "comercio": "Vélez",
     "titulo": "TENIS PARA MUJER NEOKNIT 1.0",
     "precio_oferta": "$184.950 COP",
@@ -7911,26 +8501,6 @@
   },
   {
     "comercio": "Gef",
-    "titulo": "Gorro beanie tejido azul niños",
-    "precio_oferta": "$24.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/745781-025097?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lemi-gorro-azul-25097-745781_025097-1.jpg?v=1725324987",
-    "fecha": "2026-12-23 10:49:56"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Camiseta regular algodón negra niño",
-    "precio_oferta": "$29.990 COP",
-    "descuento_percent": 50,
-    "url_product": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/746651-000799?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/lepid-kd-negro-799-746651_000799-1_e20224b3-e5a3-44e6-ae90-fb717636ee3a.jpg?v=1750371504",
-    "fecha": "2026-12-23 10:49:56"
-  },
-  {
-    "comercio": "Gef",
     "titulo": "Pantalón cargo drill caqui hombre",
     "precio_oferta": "$99.990 COP",
     "descuento_percent": 50,
@@ -7987,16 +8557,6 @@
     "url_product": "https://www.gef.co/products/750570-000901?utm_source=afiliados&utm_medium=canal_ofertas",
     "url_final": "https://www.gef.co/products/750570-000901?utm_source=afiliados&utm_medium=canal_ofertas",
     "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/theo-tenis-blanco-901-750570_000901-2.jpg?v=1772726332",
-    "fecha": "2026-12-23 10:49:56"
-  },
-  {
-    "comercio": "Gef",
-    "titulo": "Tenis gris niño",
-    "precio_oferta": "$59.990 COP",
-    "descuento_percent": 60,
-    "url_product": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
-    "url_final": "https://www.gef.co/products/750619-000702?utm_source=afiliados&utm_medium=canal_ofertas",
-    "imagen_url": "https://cdn.shopify.com/s/files/1/0657/2421/9571/files/auri-tenis-gris-702-750619_000702-2.jpg?v=1773708297",
     "fecha": "2026-12-23 10:49:56"
   },
   {
